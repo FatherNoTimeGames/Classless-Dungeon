@@ -1,0 +1,39 @@
+[Home](Home.md) > [Tuning & Validation](Tuning-&-Validation.md)
+
+# Tuning & Validation
+
+This page owns reference builds, pacing targets, upgrade feel, headroom audits, and the tuning-change protocol. Numerical targets remain provisional unless explicitly agreed.
+
+## Upgrade Feel Principles
+
+- **Relative Delta Rule:** Tune gear bonuses relative to the character stats expected at each progression bracket. Around a reference stat value of 20, a +2 upgrade is a 10% increase. The older 25–30 reference band and +1 to +4/+5 gear examples are provisional examples, not permanent caps; [Core Stats & Progression](Core-Stats-&-Progression.md) explicitly has no hard stat cap. Later variants and any larger bonuses require tuning, not a silent ceiling change.
+- **Band Discipline:** Caps sit above what typical stat-plus-gear totals reach. A character should only approach a cap with a dedicated endgame build.
+- **Cap-benefit progression:** Place cap-only increases later, when players can reasonably approach the affected stat cap. A combined direct stat/cap increase may provide an earlier meaningful choice. Check the uncapped stat before and after purchase separately from the cap; counter-attacks and movement bonuses do not themselves raise Parry or Dodge Chance. Parry Mastery and Evasion Mastery's current early cap components require review; exact redesigns remain unselected.
+- **Enemy Progression and Difficulty:** Generate enemy presets through the shared stat framework using average active-party character level at mission launch as the initial reference. Calibrate Normal first; Easy/Hard adjust challenge and rewards. Preserve the chosen baseline throughout the mission. Gear, passive effects, temporary modifiers, and player meta rewards do not enter the initial level-based reference. Test permanent-growth divergence and mixed-level parties before adding rating inputs. See [Enemy Generation](Enemy-Generation.md).
+- **Headroom Audit:** If any derived stat sits within 10% of its cap for a typical build, revisit the conversion or the cap before adding content that pushes it further.
+
+## Feel Targets
+
+- **Pacing:** Trash enemy time-to-kill is ~30 seconds under party focus. Boss fights run up to 3 minutes.
+- **Dodge Tank Survivability:** Enemies successfully hit a dodge-focused tank only 40–60% of the time.
+- **Crit Frequency:** A dedicated LCK build reaches ~60–75% crit frequency in the late game, making the sacrifice of flat damage mathematically and visually worthwhile.
+- **Resource Flow (Sustain vs. Burst):** A WIS-focused support sustains its casting rotation ~90% of a fight due to high mana regeneration. An INT-focused burst caster sustains its rotation ~40% of the time.
+
+## Tuning Protocol
+
+### Skill Point Reward Draft — Planned Validation
+
+The proportional completed-level reward formula in [Abilities & Spells](Abilities-&-Spells.md) is a **draft requiring testing**, not a validated progression curve. A flat reward per level structurally favors cheap levels; no test is needed to establish that arithmetic. Validate the replacement against these goals:
+
+- **Equal completed-level XP:** Specialist and hybrid distributions with equal qualifying XP represented by completed levels should award equal total point credit. Fractional carry must preserve this across skill switches, level boundaries, save/load, and multi-level XP awards; retain overflow XP without duplicating level rewards.
+- **Reward timing:** Also compare equal total allocated XP including unfinished levels. Measure how much point access is delayed by expensive specialist levels, and whether mission pacing leaves acceptable gaps between purchases. The formula guarantees completed-cost proportionality, not identical availability at every moment.
+- **Meaningful purchases:** Test the first Level 2 pair at 1 point per ability, increasing later prices, specialists reaching advanced thresholds, and hybrids revealing broader options. Check point income against total ability costs and the requirement that all abilities remain learnable. Do not gate further skill XP behind purchases.
+- **XP sources and eligibility:** Compare normalized auto-attack/activated-action rates and hand/armor allocations; magic routing still needs definition. Verify there is no duplicated original action budget. Starting, bought, and idle-trained levels need explicit point eligibility before their rewards can be tested. Player and Hub owners require separate progression calibration.
+- **Growth separation:** Permanent training contributions use the agreed XP-cost-weighted rule in [Core Stats & Progression](Core-Stats-&-Progression.md), with a separate strength coefficient requiring tuning. Compare total contribution for equal eligible completed-level XP and its distribution through canonical skill spreads. Also compare unfinished-level delays and contribution timing relative to general level-ups. Include 2H versus dual-1H configurations with no extra 2-Handed multiplier; shares must not be applied twice. Proportional spendable points do not by themselves validate permanent-growth pacing.
+
+### General Tuning Protocol
+
+- All constants on this page live in an exported, hot-reloadable `TuningConfig` resource per [Coding Principles](Coding-Principles.md). No hardcoded values in gameplay scripts.
+- Calibration scenarios: trash pack, miniboss, and boss encounters, run against level 10 / 30 / 50 reference parties/builds (dodge tank, INT burst caster, WIS sustain support). Establish Normal with expected equipment/skill development, then compare Easy/Hard challenge and rewards. Test differing permanent growth, equipment strengths, party level spreads, and newly recruited members.
+- The verified zero-training stat table in [Core Stats & Progression](Core-Stats-&-Progression.md) is a mathematical baseline, not an expected played build. Specify earned-skill histories and the training-strength coefficient when constructing real reference parties; do not silently substitute the historical unverified estimates.
+- Any change to this page requires either playtest evidence from those scenarios or explicit co-designer agreement.

@@ -1,0 +1,82 @@
+[Home](Home.md) > [Abilities & Spells](Abilities-&-Spells.md)
+
+# Abilities & Spells
+
+This page defines executable actions and spells. Unlike [Skills & Proficiencies](Skills-&-Proficiencies.md) (which represent broad training), Abilities are specific moves (e.g., *Strong Strike, Fireball, Mending Light*). Their power scales with the character's Stats, Gear, and the level of the associated Skill. The authored catalog, including V1 prototype test data, lives in [Ability List](Ability-List.md).
+
+## Known, Not Equipped
+
+Abilities, once learned, are permanently **known**. There is no equipping of abilities: the 10-slot hotbar is purely a quick-access convenience for real-time play, and every known ability remains usable at any time through the Pause Menu Command Menu (see [Classless Characters](Classless-Characters.md)). Learning, hotbar placement, and combat legality are separate concerns.
+
+Ability purchases cannot be undone or refunded through a respec/reset. Characters can continue training other skills and buying additional abilities; paired choices determine purchase order rather than permanently excluding their alternatives. [Classless Characters](Classless-Characters.md) owns the broader roster and lasting-build direction.
+
+## Discovery & Default Spells
+
+- **Level 1 starting function:** Skills should provide an already-known starting ability or appropriate basic function that enables use and Skill XP gain. For character skills, a starting active ability also provides variety before the first purchased choice at level 2. Player and Hub crafting skills follow this purpose through their own operations or meta passives, without inventing character combat casts.
+- **Martial/Utility Discovery:** Reaching specific milestones in a Skill *reveals* new Abilities in the character's sheet, making them available to learn. The character has proven they understand the physical concepts required to execute the skill.
+- **Universal Martial Baseline:** Every weapon skill (melee and ranged) grants **Strong Strike** at Skill Level 1: a guaranteed-hit, 1.2× damage modifier applied to the next auto-attack. It works for both melee and ranged weapons. It uses the single pending-modifier/reservation lifecycle in [Combat Timing & Actions](Combat-Timing-&-Actions.md) and earns the common GCD ability award on consumption through normal [Skill XP](Skill-XP.md) hand shares, alongside normal auto-attack XP. Thematic per-weapon upgrades arrive at later thresholds (see [Ability List](Ability-List.md)).
+- **Universal Starting Spells:** Every recruit begins knowing the Level 1 default spell of every magic skill, so magical pivots are always viable from hire and switching schools mid-campaign never strands a character.
+- **Magic Defaults & Cantrip Guideline:** In addition, every magic Skill grants at least **one Level 1 spell unlocked by default** upon hiring or learning the skill. This default spell should be designed as a low-mana-cost filler.
+  - For *damage-themed* magic schools (e.g., Fire, Frost), this default spell is a damaging cantrip.
+  - For *healing-themed* magic schools (e.g., Light, Nature), this default spell is a low-capacity, low-mana-cost heal or Heal-over-Time (HoT).
+  - This gives staff (melee magic weapon) users a reason and a means to cast from range, and gives all casters a cheap filler between high-cost casts.
+
+## Threshold Choice Structure
+
+- Skill thresholds reveal abilities **in pairs**, offering a choice of what to purchase first. Apply this structure to every skill where practical, including player-owned skills and Hub crafting skills.
+- Character skills begin purchased choices at **Skill Level 2** after their level 1 starting ability. Numeric thresholds for player and Hub skills remain to be authored. Introduce meaningful choices at the first purchased threshold rather than several automatic progression unlocks first.
+- A pair can offer an **Active ability**, a **Passive ability**, or — at thresholds beyond Level 2 — an **upgrade or modified version of an already-known ability**, as appropriate to that skill. Player skill abilities remain meta progression passives.
+- Choices determine learning order, not permanent exclusion. **Every ability must remain learnable**, subject to its availability requirements and Skill Point cost. Buying one member of a pair does not lock the other.
+- At Skill Level 2 specifically, **Strong Strike upgrades are excluded** from the choice pool.
+
+**Cap-increase progression:** Abilities whose only benefit is raising a stat cap belong later in progression, when approaching that cap is relevant. Raising a cap does not raise the underlying stat. An ability that also directly increases the affected stat can be appropriate earlier because it has immediate value; placement and magnitude still require tuning. Existing early cap components in Parry Mastery and Evasion Mastery need review under this rule. A counter-attack or movement bonus is a separate useful effect, not a direct increase to Parry or Dodge chance. No replacement threshold or new chance bonus is selected here.
+
+**Progression independence:** Purchasing a newly available ability is not required for a skill to continue earning XP or gaining levels. Revealing a pair offers a purchase decision without requiring an immediate selection. Ability availability requirements still apply when spending points. A proposed purchase requirement would change this rule; none is adopted.
+
+## Skill Points
+
+Abilities are acquired through discovery and deliberate purchases. Skill Points are the currency previously called Ability Points; they are not a second currency.
+
+- Skill Points are **general-use per owner**: an owner can spend their pool across their own skills rather than maintaining a currency for each skill.
+- Each character has a separate pool. One character cannot spend another character's points. Player-owned skills use the player's pool; Hub crafting skill purchases use the relevant NPC owner's pool. Points are not shared across these owners.
+- Character Skill Point rewards use the draft skill-level-up scale below. Eligibility for starting, bought, and idle-trained levels remains open; player and Hub point sources need their own specification. No additional general-character-level point award is selected here.
+- Learning an available ability or purchasing an upgrade costs Skill Points, except for explicitly granted starting abilities. Purchases encourage reading tooltips and weighing options.
+- The rate of point income relative to ability availability is **not determined**. Universal learnability does not yet specify how quickly an owner can afford all available abilities.
+
+### Draft Skill Point Reward Scale — Requires Testing
+
+**Status: DRAFT FOR TESTING.** Scale the point credit for a qualifying skill level-up in proportion to that level's XP cost. A flat one-point-per-level reward favors cheaper early levels for equal completed-level XP investment; it is retained as design history, not a competing baseline that must be vindicated or retested before changing it.
+
+```text
+point_credit = completed_level_xp_cost / xp_per_skill_point
+available_credit = owner_point_remainder + point_credit
+skill_points_awarded = floor(available_credit)
+owner_point_remainder = available_credit - skill_points_awarded
+```
+
+- `completed_level_xp_cost` is the incremental XP requirement for the transition just completed, not cumulative lifetime XP and not the character's general level. Use the skill XP actually allocated after hand/armor sharing; do not credit every recipient with the original unsplit action budget. If one award crosses multiple levels, account for each completed transition once and retain overflow XP in the skill.
+- `xp_per_skill_point` is a shared tuning constant for character skills, initially equal to the common XP cost of Skill Level 1 → 2. This makes that first qualifying transition worth **1 point**. Do not use a separate divisor per skill or introduce separate weapon XP-cost curves.
+- `owner_point_remainder` starts at 0 and retains fractional credit in the same owner's general-use pool across their skills. Only whole points are spendable. Never round each level independently, discard fractions when switching skills, or share credit between characters/player/Hub owners.
+- Point rewards occur on qualifying **skill level-ups**, not every XP-bearing action. Partial progress toward unfinished levels has not yet awarded points. Starting/free levels do not automatically qualify under this draft; eligibility for those, bought levels, and idle training remains explicitly unresolved.
+- Earlier abilities generally cost fewer points and later abilities generally cost more. The initial purchase test uses **1 point per Level 2 ability** so the first point offers either member of its pair. Later prices and total affordability remain tuning work. Availability thresholds still apply; buying an ability is not required for further skill XP or levels.
+- This draft scales **spendable Skill Points only**. Permanent growth separately uses the agreed XP-cost-weighted contribution rule in [Core Stats & Progression](Core-Stats-&-Progression.md), with its own strength coefficient. Point rounding, purchases, and point conversion rates do not determine training contributions.
+
+**Illustration only:** If the first transition costs 100 XP, use 100 XP per point. Four completed transitions costing 100 XP each award 4 points in total; one completed transition costing 400 XP awards 4 points. A 150-XP transition grants 1.5 point credit; carrying the fraction across two such transitions awards 3 whole points in total, not 2. These are demonstration values, not an authored XP curve.
+
+**Mathematical scope:** Starting from zero credit, total points equal `floor(sum(completed qualifying level costs) / xp_per_skill_point)`. This removes the flat-reward advantage for equal XP represented by completed levels. It does not guarantee equal point availability at every moment for equal total action XP: a specialist may have more XP tied up in an unfinished expensive level. It also does not balance unresolved melee/magic XP generation or ability prices by itself. See [Tuning & Validation](Tuning-&-Validation.md) for planned checks.
+
+## Mid-Run Leveling
+
+Character leveling and spending Skill Points can be done at any time, including during an active dungeon expedition, via a sub-menu in the Character Sheet. This allows players to adapt to dungeon threats on the fly by mastering newly discovered abilities mid-run. It does not override Salvaging's out-of-combat operation restriction or make Hub crafting available in a dungeon.
+
+## Passives
+
+Passive abilities are acquired the same way as active abilities, through discovery and Skill Points. There is no artificial limit to how many passives a character can have; spending their own Skill Points limits acquisition.
+
+## Stack-Consuming Abilities
+
+When authored, these abilities normally consume matching DoT stacks from any source to support cross-compatible builds. Damage depends on the consumed count and the user's applicable stats, not the DoT's damage or its original source's stats. Each ability must specify the affected DoT/category, all-versus-limited consumption, and any source restriction; limited consumption also needs a selection rule across source groups. No specific consumer or damage coefficient is authored yet. See [Status Stacking & Control](Status-Stacking-&-Control.md).
+
+## Related Pages
+
+[Ability List](Ability-List.md), [Ability Tags & Authoring](Ability-Tags-&-Authoring.md), [Skill XP](Skill-XP.md), [Status Stacking & Control](Status-Stacking-&-Control.md)

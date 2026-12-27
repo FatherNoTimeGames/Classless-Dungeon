@@ -1,0 +1,19 @@
+# Classless Dungeon status
+
+[Design index](Home.md) · [Prototype plan](Prototypes.md) · [Open questions](Open-Questions.md)
+
+## V1 — preproduction
+
+The first playable is awaiting scope approval. No Godot implementation yet.
+
+- **Confirmed.** [Combat direction](Design-Principles.md) follows the experience of playing one role in a dungeon party. [Direct control](Classless-Characters.md) stays with the character chosen in the Hub. [Companions](Tactical-Directives.md) have autonomous defaults so the player can focus on their own role.
+- **Next decision.** Define what a companion does without custom rules, especially healing, positioning and interrupt use. Then settle the [first encounter](Prototypes.md) and review [ability specifications](Ability-Tag-Assignments.md) before building.
+- **Provisional.** The [global cooldown](Combat-Timing-&-Actions.md) remains 1.2 seconds pending discussion. Compare pacing while playing a single character.
+- **Known gaps.** [Enemy fixtures](Enemy-Catalog.md) lack full numbers. [Threat](Threat-&-Targeting.md) grace refresh and interrupt delivery are open. The [seed affixes](Affixes-&-Modularity.md) provide no eligible Minor for T1 armor or jewelry under the [loot budget](Loot-Generation.md).
+- **Deferred goal.** Revisit a web theorycrafting tool inspired by GrimTools once classless build rules stabilize. A possible first test is comparing one build’s derived stats in the game and browser using the same versioned data. Scope, hosting and implementation remain open.
+
+## Documentation and verification
+
+Use this repository’s docs as the source of truth. Record each agreed decision and its reason on one owner page. Link related pages and distinguish confirmed, provisional, open and deferred work. Review changed pages, links and dependencies with every commit. Audit the full set at major milestones and every 20 commits, counting from the last audited revision using Git history.
+
+Migration source and last wiki revision reviewed: `afd3b990ce81d574d636a856da8e15b470f42d09`. All 63 source pages were carried over with relative links. The prior wiki audit history is retained in [Open Questions](Open-Questions.md). The migration commit starts the repository audit interval.

@@ -1,0 +1,102 @@
+[Home](Home.md) > [Skill List](Skill-List.md)
+
+# Skill List
+
+This page catalogs trainable character and player-owned skills in **Classless Dungeon**. Character skills represent foundational training in a weapon type, support stance, armor type, magic school, or utility discipline. They level through combat or field use, grant character benefits, and provide permanent `accumulated_skill_bonus` growth to linked stats. Player-owned skills are listed separately and have independent progression rules.
+
+Character skills use a **70/30 primary/secondary Growth Split**, feeding `accumulated_skill_bonus`. For weapon skills, this split determines growth and describes the most common damage-scaling profile for that weapon type. Actual weapon damage uses the equipped item's authored 70/30 profile. Most items should follow their type's common profile; deviations should be rare so the weapon type remains readable and its growth supports its usual damage scaling.
+
+For **magic schools**, the skill's split directly determines both stat-growth contributions and spell damage scaling, independently of the equipped weapon's profile. Light Magic damage therefore uses 70 WIS / 30 INT; this includes every Light healing ability when it deals Holy damage to undead. Ability data still supplies magnitude and coefficients. Explicit stat-replacement effects, such as Blood Magic's planned Bleed-scaling ability, require separate authoring. Armor, support, and utility splits retain their growth role; their individual effects need explicit authoring. See [Core Stats & Progression](Core-Stats-&-Progression.md), [Weapon Data Model](Weapon-Data-Model.md), and [Healing & Undead](Healing-&-Undead.md).
+
+## Weapon Skills (Melee)
+
+Melee weapon skills govern close-quarters physical tools and caster staves. They dictate auto-attack delivery, physical damage types (Slash, Pierce, Blunt), and stat scaling.
+
+| Skill | Growth split | Description and requirements | Notes |
+| --- | --- | --- | --- |
+| Sword | 70 STR / 30 DEX | Versatile melee (Slash/Pierce). |  |
+| Axe | 70 STR / 30 VIT | Heavy melee (Slash/Blunt). |  |
+| Club | 70 STR / 30 WIS | Bruiser melee; Blunt/Magic default, with authored mundane Blunt variants. | Damage defaults are owned by [Weapon Data Model](Weapon-Data-Model.md). |
+| Dagger | 70 DEX / 30 AGI | Fast, precision melee (Pierce). |  |
+| Polearm/Spear | 70 DEX / 30 STR | Reach melee (Pierce/Slash). |  |
+| Whip | 70 DEX / 30 LCK | Mid-range melee (Slash). High utility and critical synergy. *(Design Note: Deals ~25% less base damage to balance LCK scaling; subject to prototype tuning).* |  |
+| Unarmed/Fists | 70 STR / 30 AGI | Baseline melee (Blunt). *(Inherent to all characters).* |  |
+| Staff | 70 WIS / 30 INT | 2-Handed, melee-delivered 100% Magic default. | Earlier Blunt/Magic descriptions concern variant history, not a second default. See [Weapon Data Model](Weapon-Data-Model.md) / E17 in [Open Questions](Open-Questions.md). |
+
+## Weapon Skills (Ranged)
+
+Ranged weapon skills govern projectiles and caster wands.
+
+| Skill | Growth split | Description and requirements | Notes |
+| --- | --- | --- | --- |
+| Bow | 70 DEX / 30 STR | Sustained ranged (Pierce). |  |
+| Crossbow | 70 DEX / 30 AGI | Burst ranged (Pierce). |  |
+| Throwing | 70 DEX / 30 LCK | Ranged projectiles (Pierce/Blunt). High utility and critical synergy. *(Design Note: Deals ~25% less base damage to balance LCK scaling; subject to prototype tuning).* |  |
+| Wand | 70 INT / 30 WIS | 1-Handed ranged magic filler. Auto-attack damage is 100% Magic. |  |
+
+## Support Skills
+
+Support skills govern *how* a weapon is wielded. Their XP is allocated alongside the equipped Weapon Skill through Hand Share XP. Permanent training contributions follow the shared XP-cost-weighted rule in [Core Stats & Progression](Core-Stats-&-Progression.md); 2-Handed has no separate stat-growth multiplier.
+
+| Skill | Growth split | Description and requirements | Notes |
+| --- | --- | --- | --- |
+| 1-Handed | 70 VIT / 30 AGI | Levels when wielding any 1H weapon (including Unarmed). Reduces the Stamina cost of 1H martial abilities. |  |
+| Shield | 70 VIT / 30 STR | Levels when wielding a Shield in the off-hand. Increases Block Mitigation by +1% per Shield skill level, max +20% at skill level 20, and unlocks Shield-specific abilities. |  |
+| Fencer | 70 AGI / 30 DEX | Levels when wielding a 1H weapon (or Unarmed) with an **empty** off-hand. Grants baseline Dodge and Crit bonuses, and unlocks mobility/parry abilities. |  |
+| Dual Wield | 70 DEX / 30 AGI | Levels when wielding two 1H weapons. Grants guaranteed off-hand strikes but applies a scaling damage penalty per hit. |  |
+| 2-Handed | 70 STR / 30 VIT | Levels when wielding a 2H weapon. Grants a 10–15% damage bonus on top of normalized base damage, increases AoE weapon ability radius, and generates extra Threat. | Uses the shared permanent-growth rule; no extra growth multiplier. |
+
+### Hand Share XP Reference
+
+See [Skill XP](Skill-XP.md) for the provisional hand-share allocations, effective-interval auto-attack awards, action eligibility, and equipped-weapon routing. The entire hand-share model remains open to discussion and tuning. The former 2-Handed growth compensation is removed; the listed share calculations never included it.
+
+For XP, the current provisional baseline assigns fist-weapon/empty-hand Fencer shares and two empty hands Dual Wield shares. The generic support descriptions above do not override those allocations or settle which support effects activate in bare-hand configurations; E23 in [Open Questions](Open-Questions.md) retains that reconciliation.
+
+## Armor Skills
+
+Armor skills govern survivability, mitigation layers, and avoidance. All armor skills grant scaling Anti-Crit and feed the stat growth engine based on the physical demands of the armor type.
+
+Armor XP comes from a small, role-neutral budget for qualifying combat actions, divided by equipped type: Chest/Legs contribute 2 shares each and Head/Hands/Boots 1 each. Reuse action normalization; there are no type-specific or additional defensive-practice awards. Automatic armor mastery benefits use those same coverage weights; numerical strength and partial-suit handling remain open. The table describes skill identities, not combat-role restrictions. See [Skill XP](Skill-XP.md), [Armor Data Model](Armor-Data-Model.md), and [Open Questions](Open-Questions.md).
+
+| Skill | Growth split | Description and requirements | Notes |
+| --- | --- | --- | --- |
+| Heavy Armor | 70 STR / 30 VIT | Grants scaling physical mitigation. | Current formula uses mitigation percentage points; older Armor Rating wording and mixed-coverage effects require the review in [Armor Data Model](Armor-Data-Model.md). |
+| Medium Armor | 70 VIT / 30 AGI | Grants scaling Maximum Health. |  |
+| Light Armor | 70 AGI / 30 WIS | Grants scaling Evasion (Bonus Dodge Chance). |  |
+
+## Magic Schools
+
+Magic schools govern elemental damage, healing, buffs, debuffs, and summoning. Hybridization occurs when a player combines a magic school with a weapon or support skill.
+
+| Skill | Growth split | Description and requirements | Notes |
+| --- | --- | --- | --- |
+| Fire Magic | 70 INT / 30 WIS | Pure burst damage and DoTs. |  |
+| Frost Magic | 70 INT / 30 AGI | Slows, crowd control, and damage. *(Design Note: Must include a 0-cast-time directional "Ice Slide" movement ability to facilitate kiting).* |  |
+| Lightning Magic | 70 INT / 30 LCK | Volatile damage, chain effects, and shocks. *(Design Note: Deals ~25% less base damage to balance LCK scaling; subject to prototype tuning).* |  |
+| Light Magic | 70 WIS / 30 INT | Healing, buffs, and Light damage. | Every Light healing ability deals Holy damage to undead, including allies, scaled by 70 WIS / 30 INT. Friendly undead apply normal target Anti-Crit and can receive critical damage. See [Healing & Undead](Healing-&-Undead.md). |
+| Nature Magic | 70 WIS / 30 VIT | Physical buffs, armor generation, and HoTs. |  |
+| Shadow Magic | 70 INT / 30 WIS | Debuffs, afflictions, curses, and dark damage. *(Disable / affliction / sneak-support identity.)* |  |
+| Blood Magic | 70 VIT / 30 WIS | Lifesteal, sustain, health-as-a-resource mechanics, and DoTs (Bleeds). Direct effects deal **physical** damage; **Bleed ignores Armor**. *(Design Note: Must include an ability that changes DoT damage scaling for Bleed to VIT for this skill).* |  |
+| Dark Magic | 70 INT / 30 VIT | Summoning minions, bone armor, soul manipulation, and dark damage. *(Minion / utility identity.)* | Necromantic healing is exclusive to undead, supporting minions and undead allies. Individual healing abilities still need authoring; see [Healing & Undead](Healing-&-Undead.md). |
+
+## Utility Skills
+
+Non-combat, tactical, or field-support skills that manipulate the battlefield, information, or party state outside of direct damage/mitigation.
+
+| Skill | Growth split | Description and requirements | Notes |
+| --- | --- | --- | --- |
+| Perception | 70 DEX / 30 WIS | Detects traps, false walls, and similar environmental features. | Character-owned. Enemy-stat inspection is removed; detailed detection design and review of older marking/combat entries remain open. |
+| First Aid | 70 WIS / 30 DEX | Medical support, including potential bandaging and treatment of physical ailments. | Character-owned. Detailed mechanics are not yet designed; not inherently restricted to out-of-combat use. Should be meaningfully distinct from other healing. |
+| Beast Taming | 70 WIS / 30 AGI | Taming, commanding, and synergizing with animal companions. | Canonical Name: Beast Taming. Retain the `beast_taming` tag; the alternate "Animal Handling" label from the condensed export is not adopted. |
+| Stealth | 70 AGI / 30 DEX | Physical concealment, sneaking, backstabs, and trap disarming. (Distinct from the magical cloaking of Shadow Magic). |  |
+
+## Player-Owned Skills
+
+These skills belong to the player independently of recruits. Their abilities are meta progression passives, and they do not interact with character training. Character growth splits, Hand Share XP, and character skill caps do not automatically apply.
+
+Their scope is shared player-facing systems with useful in-dungeon operations. Salvaging processes inventory and discovers recipes for NPC crafting; Cartography develops the shared map and Encyclopedia and qualifies Hub Intel upgrades. First Aid, NPC crafting, and Hub Intel retain their existing ownership. Item analysis belongs within Salvaging. Material Processing is not adopted because it adds an unnecessary intermediate step.
+
+| Skill | Purpose | Progression status |
+| --- | --- | --- |
+| [Salvaging](Salvaging.md) | Inventory processing in the Hub and between fights, component recovery/recycling, and primary recipe discovery through integrated item analysis. No direct battle use or consequence. | Per-source-item XP with equal batch/individual totals remains the provisional baseline for qualifying found and crafted sources. Crafted origin alone does not exclude XP. Recovery is generous but partial; exact rates, outputs, unlocks, and other eligibility remain open. |
+| [Cartography](Cartography.md) | Passive fog clearing, direct Encyclopedia recording unlocks, enemy/chest map markers, Hub Intel prerequisites, and higher-level alternative entrances. | Retained encounters populate eligible newly unlocked fields. XP direction includes meaningful discoveries, distinct mission objectives, and new enemy knowledge; exact events/awards, numeric levels, and marker details remain open. |
