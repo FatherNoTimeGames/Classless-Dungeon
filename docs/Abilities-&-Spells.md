@@ -43,7 +43,11 @@ The XP-proportional point draft below describes ordinary progression. [Diminishi
 
 ## Skill Points
 
-**Open for reconsideration.** Evaluate a cap on total Skill Points per character together with reallocating purchases while preserving skill levels, revealed choices and training history. This could maintain tradeoffs while allowing experimentation. The current no-refund rule stands pending a decision. Review passive benefits, equipped actions and companion Directives when considering refunds.
+**Confirmed direction.** A dedicated specialist should eventually be able to purchase all ten options in a skill tree. The character’s total Skill Point budget covers both spent and unspent points. The ten hotbar slots provide shortcuts. The paused Command Menu keeps learned actions accessible beyond those slots, subject to normal use requirements.
+
+**Provisional balance target.** Test a maximum budget that pays for roughly 30 purchases across three fully revealed trees, including actives and passives. Free starting functions are excluded. Prices vary by tier, so the number of purchases can vary. Characters may spread points across more trees. Tune the maximum and the time to reach it separately from [endgame entry](Skills-&-Proficiencies.md#skill-caps-and-thresholds).
+
+**Open.** Consider refunding purchases while preserving skill levels, revealed choices and training history. The current no-refund rule stands pending a decision. Review passives, hotbar shortcuts and companion Directives when considering refunds.
 
 Abilities are acquired through discovery and deliberate purchases. Skill Points are the currency previously called Ability Points; they are not a second currency.
 
@@ -51,7 +55,7 @@ Abilities are acquired through discovery and deliberate purchases. Skill Points 
 - Each character has a separate pool. One character cannot spend another character's points. Player-owned skills use the player's pool; Hub crafting skill purchases use the relevant NPC owner's pool. Points are not shared across these owners.
 - Character Skill Point rewards use the draft skill-level-up scale below. Eligibility for starting, bought, and idle-trained levels remains open; player and Hub point sources need their own specification. No additional general-character-level point award is selected here.
 - Learning an available ability or purchasing an upgrade costs Skill Points, except for explicitly granted starting abilities. Purchases encourage reading tooltips and weighing options.
-- The rate of point income relative to ability availability is **not determined**. Universal learnability does not yet specify how quickly an owner can afford all available abilities.
+- The rate of point income relative to ability availability is **not determined**. Discovery determines eligibility. The point budget limits which eligible options a character can buy.
 
 ### Draft Skill Point Reward Scale — Requires Testing
 
@@ -68,7 +72,7 @@ owner_point_remainder = available_credit - skill_points_awarded
 - `xp_per_skill_point` is a shared tuning constant for character skills, initially equal to the common XP cost of Skill Level 1 → 2. This makes that first qualifying transition worth **1 point**. Do not use a separate divisor per skill or introduce separate weapon XP-cost curves.
 - `owner_point_remainder` starts at 0 and retains fractional credit in the same owner's general-use pool across their skills. Only whole points are spendable. Never round each level independently, discard fractions when switching skills, or share credit between characters/player/Hub owners.
 - Point rewards occur on qualifying **skill level-ups**, not every XP-bearing action. Partial progress toward unfinished levels has not yet awarded points. Starting/free levels do not automatically qualify under this draft; eligibility for those, bought levels, and idle training remains explicitly unresolved.
-- Earlier abilities generally cost fewer points and later abilities generally cost more. The initial purchase test uses **1 point per Level 2 ability** so the first point offers either member of its pair. Later prices and total affordability remain tuning work. Availability thresholds still apply; buying an ability is not required for further skill XP or levels.
+- Earlier abilities generally cost fewer points and later abilities generally cost more. The initial purchase test uses **1 point per Level 2 ability** so the first point offers either member of its pair. Later prices and the exact point cap remain tuning work. Availability thresholds still apply; buying an ability is not required for further skill XP or levels.
 - This draft scales **spendable Skill Points only**. Permanent growth separately uses the agreed XP-cost-weighted contribution rule in [Core Stats & Progression](Core-Stats-&-Progression.md), with its own strength coefficient. Point rounding, purchases, and point conversion rates do not determine training contributions.
 
 **Illustration only:** If the first transition costs 100 XP, use 100 XP per point. Four completed transitions costing 100 XP each award 4 points in total; one completed transition costing 400 XP awards 4 points. A 150-XP transition grants 1.5 point credit; carrying the fraction across two such transitions awards 3 whole points in total, not 2. These are demonstration values, not an authored XP curve.
