@@ -40,13 +40,17 @@ Unlock skill, equipment requirements, and XP category/routing are separate autho
 
 Strong Strike now uses normal equipped-hand routing; its former weapon-only exception is retired. Its ability award and the consuming auto-attack award are separate budgets, described below. See [Abilities & Spells](Abilities-&-Spells.md) and [Ability List](Ability-List.md).
 
+### Casting with a Focus
+
+**Provisional direction.** Qualifying casts train the spell’s school and the equipped Focus even when the caster never attacks with a weapon. A dedicated single-school caster starting both skills together should reach both masteries around the same time. This gives a spell-only character a way to develop their support skill through ordinary play. Holding a weapon during a cast gives it no practice. The award size, routing without a Focus and combined rates for casters who also attack remain open.
+
 ### Hand Share XP
 
 **Confirmed pacing goal.** At comparable qualifying practice, two Swords and a greatsword should advance Sword at similar rates. Dual Wield and Two-Handed should also reach mastery at similar times. Mixing weapon families divides weapon practice. See [support skills](Skill-List.md#support-skills).
 
 **Confirmed 50/50 split.** For each qualifying weapon action, give half the award to the weapon family and half to the active support skill. Both define the fighting style. A dedicated sword-and-shield user starting both skills together should reach Sword and Shield mastery around the same time. Ability reveal timing can vary independently of XP.
 
-Apply the split to normalized auto-attacks and qualifying activated weapon awards. Two different weapon families divide the weapon half equally. Two matching weapons credit the full weapon half to that family once. Armor has a separate budget. Spell routing, Focus eligibility and the bare-hand configuration remain open. These examples assume eligible recipients and 30 XP per action.
+Apply the split to normalized auto-attacks and qualifying activated weapon awards. Two different weapon families divide the weapon half equally. Two matching weapons credit the full weapon half to that family once. Armor has a separate budget. Exact spell awards and the bare-hand configuration remain open. These examples assume eligible recipients and 30 XP per action.
 
 | Equipment | Weapon XP | Support XP |
 | --- | --- | --- |
@@ -155,7 +159,7 @@ Exact useful-effect tests for support/utility actions and the combined rate from
 
 ## Remaining Allocation Work
 
-- Verify a level 1 character using each [starting function](Abilities-&-Spells.md#discovery--default-spells) can reach the first purchase pair without buying an ability. Include a shield user without Bulwark Slam, a caster holding a Focus who never auto-attacks, and utility skills with field actions. Focus eligibility and exact rates remain open.
+- Verify a level 1 character using each [starting function](Abilities-&-Spells.md#discovery--default-spells) can reach the first purchase pair without buying an ability. Include a shield user without Bulwark Slam, a caster holding a Focus who never auto-attacks, and utility skills with field actions. Exact rates remain open.
 
 - Tune the armor budget and define empty-slot handling, useful-effect tests, combined action rates, and capped-skill behavior. The role-neutral rule, 2/2/1/1/1 XP weights, and exclusion of type-specific/defensive bonuses are agreed. Mastery uses matching coverage weights; numerical strength and partial-suit handling remain separate work; see E05/E14 in [Open Questions](Open-Questions.md).
 - Implement the agreed role-separated tag/Inspector authoring approach; exact schema names, requirements syntax, and validation remain to be specified.
