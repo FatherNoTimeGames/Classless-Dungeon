@@ -6,6 +6,8 @@ This page owns threat generation, target selection, Sticky Aggro, healing grace,
 
 ## Early threat access
 
+**Confirmed.** Only the Shield skill reveals basic Taunt for purchase. Other skills can offer distinct threat abilities, including supplementary options in support skills. This preserves Shield’s identity while allowing other tank builds to control enemies without unlocking the same ability through multiple paths. Discovery does not determine equipment requirements after purchase.
+
 **Working direction.** Offer at least one early purchasable way to draw or hold threat in every weapon skill, including ranged weapons. Consider selected magic schools where appropriate. This lets evasive, magical and hybrid tanks develop without mandatory Shield training. An increase to threat generation alone may fail to recover an enemy already attacking the healer.
 
 **Tutorial direction.** Plan for many early tanks to have access to a Shield-taught Taunt. Recommend it without forcing the purchase. Design weapon options to complement that recovery tool when present and remain useful without it. Check both a shield wielder who declines it and a tank who never trains Shield. Whether a learned Taunt requires a shield to execute remains open under [cross-category rules](Skills-&-Proficiencies.md#cross-category-synergies).

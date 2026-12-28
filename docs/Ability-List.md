@@ -70,6 +70,8 @@ The following abilities are specified for the V1 Prototype to test the core comb
 
 ### 4. Shield (Support)
 
+[Basic Taunt](Threat-&-Targeting.md#early-threat-access) belongs to Shield discovery. Its purchase tier and execution requirements remain open. The V1 test pair below is unchanged.
+
 | Unlock / choice and ability | Cost and behavior |
 | --- | --- |
 | V1 test access - Bulwark Slam (Active) | (20 Stamina) Blunt damage. Interrupts enemy casts and generates high Threat. |

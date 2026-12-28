@@ -194,7 +194,7 @@ Concurrent GCD/personal cooldowns are agreed. 1.2 seconds remains the recorded G
 
 ### E21 — Documentation status and missing plans
 
-Some pages describe content as implemented or fully designed even though the game checkout currently contains only a README and detailed Directives/persistence remain open. Proposed editorial wording uses specified/scoped, and missing art/item-level pages are explicit outlines rather than invented complete designs.
+The repository includes design documentation and the Recruitment Lab. The game is still in preproduction. Distinguish scoped features from implemented ones, especially for Directives, persistence and the art and item-level outlines. See [current status](STATUS.md).
 
 **Source pages:** `Prototypes.md`, `Ability-List.md`, `Home.md`, `Tactical-Directives.md`, `Hub-&-Persistence.md`.
 
