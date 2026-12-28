@@ -42,7 +42,7 @@ Support skills govern *how* a weapon is wielded. Their XP is allocated alongside
 | --- | --- | --- | --- |
 | 1-Handed | 70 VIT / 30 AGI | Levels when wielding any 1H weapon (including Unarmed). Reduces the Stamina cost of 1H martial abilities. |  |
 | Shield | 70 VIT / 30 STR | Levels when wielding a Shield in the off-hand. Increases Block Mitigation by +1% per Shield skill level, max +20% at skill level 20, and unlocks Shield-specific abilities. |  |
-| Focus | Open | Confirmed support skill for an equipped [off-hand Focus](Gear-Slots-&-Silhouette.md), including Tomes. Different Focus items share one skill line. | Decide the growth split and whether to depart from the usual fixed skill profile. [XP shares](Skill-XP.md), abilities and passive benefits remain open. |
+| Focus | 70 WIS / 30 INT | Confirmed support skill for an equipped [off-hand Focus](Gear-Slots-&-Silhouette.md), including Tomes. Different Focus items share one skill line. | This fixed split supports Mana regeneration and complements Wand growth. Changing the equipped Focus leaves the split unchanged. [XP shares](Skill-XP.md), abilities and passive benefits remain open. |
 | Fencer | 70 AGI / 30 DEX | Levels when wielding a 1H weapon (or Unarmed) with an **empty** off-hand. Grants baseline Dodge and Crit bonuses, and unlocks mobility/parry abilities. |  |
 | Dual Wield | 70 DEX / 30 AGI | Levels when wielding two 1H weapons. Grants guaranteed off-hand strikes but applies a scaling damage penalty per hit. |  |
 | 2-Handed | 70 STR / 30 VIT | Levels when wielding a 2H weapon. Grants a 10–15% damage bonus on top of normalized base damage, increases AoE weapon ability radius, and generates extra Threat. | Uses the shared permanent-growth rule; no extra growth multiplier. |
@@ -51,7 +51,7 @@ Support skills govern *how* a weapon is wielded. Their XP is allocated alongside
 
 **Confirmed.** Fencer requires an empty off-hand. Equipping a Shield or Focus disables Fencer’s inherent benefits. A Focus supports magic, including hybrids that pair a one-handed melee weapon with spellcasting. The hybrid trades Fencer’s free-hand bonuses for magical support. Physical off-hand accessories are outside the Focus design.
 
-[Learned abilities](Skills-&-Proficiencies.md) still use their individual requirements. Check [off-hand balance](Tuning-&-Validation.md#off-hand-comparison) as gear improves.
+[Learned abilities](Skills-&-Proficiencies.md) still use their individual requirements. [Fencer balancing](Tuning-&-Validation.md#off-hand-comparison) is deferred.
 
 ### Hand Share XP Reference
 
