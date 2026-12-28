@@ -40,9 +40,17 @@ Unlock skill, equipment requirements, and XP category/routing are separate autho
 
 Strong Strike now uses normal equipped-hand routing; its former weapon-only exception is retired. Its ability award and the consuming auto-attack award are separate budgets, described below. See [Abilities & Spells](Abilities-&-Spells.md) and [Ability List](Ability-List.md).
 
+### Off-hand practice
+
+**Confirmed.** Every equipped off-hand earns practice through its support skill on qualifying weapon actions and spell casts. This applies equally to ordinary and magical equipment. Weapon abilities use the equipped weapon family regardless of discovery skill. Spells train the school being cast alongside the off-hand support skill. This lets hybrid builds practice their fighting style without requiring a particular item variant.
+
+For an equal 30 XP award with Sword and Shield, a compatible Axe technique and a Sword technique each give 15 Sword and 15 Shield. A qualifying Light Magic heal gives 15 Light Magic and 15 Shield. Armor practice remains separate. The amount earned per action still depends on its normal award rules.
+
+**Interpretation to test.** With a second weapon in the off-hand, use Dual Wield for the support half of a cast. Leave empty-hand and non-Staff two-handed casting for separate review.
+
 ### Casting with a Focus
 
-**Provisional direction.** Qualifying casts train the spell’s school and the equipped Focus even when the caster never attacks with a weapon. A dedicated single-school caster starting both skills together should reach both masteries around the same time. This gives a spell-only character a way to develop their support skill through ordinary play. Equipping a weapon alone grants no practice.
+Qualifying casts train the spell’s school and the equipped Focus even when the caster never attacks with a weapon. As a provisional pacing goal, a dedicated single-school caster starting both skills together should reach both masteries around the same time. This gives a spell-only character a way to develop their support skill through ordinary play. Equipping a weapon alone grants no practice.
 
 **Confirmed Wand role.** A Wand is an independent magical sidearm. With a Wand and Focus equipped, casting Fireball trains Fire Magic and Focus. Firing the Wand trains Wand and Focus through the [weapon split](#hand-share-xp). Only using both actions trains all three.
 
@@ -52,7 +60,7 @@ Strong Strike now uses normal equipped-hand routing; its former weapon-only exce
 
 ### Combined casting and weapon practice
 
-**Confirmed.** Count each qualifying action once. Focus earns its normal share from both casts and Wand attacks. Staff earns its normal share from both channeled spells and melee strikes. The same skill can advance faster because the character practiced it through two distinct actions. Apply no extra bonus or penalty for overlap. Preserve each action’s allocation and the usual rules for multi-hit effects. [Measure mastery and growth](Tuning-&-Validation.md#mastery-pacing) before adding any special limits.
+**Confirmed.** Count each qualifying action once. Shield earns practice from both weapon actions and casts. Focus earns its normal share from both casts and Wand attacks. Staff earns its normal share from both channeled spells and melee strikes. The same skill can advance faster because the character practiced it through two distinct actions. Apply no extra bonus or penalty for overlap. Preserve each action’s allocation and the usual rules for multi-hit effects. [Measure mastery and growth](Tuning-&-Validation.md#mastery-pacing) before adding any special limits.
 
 ### Hand Share XP
 
@@ -174,7 +182,7 @@ Exact useful-effect tests for support/utility actions and the combined rate from
 - Tune the armor budget and define empty-slot handling, useful-effect tests, combined action rates, and capped-skill behavior. The role-neutral rule, 2/2/1/1/1 XP weights, and exclusion of type-specific/defensive bonuses are agreed. Mastery uses matching coverage weights; numerical strength and partial-suit handling remain separate work; see E05/E14 in [Open Questions](Open-Questions.md).
 - Implement the agreed role-separated tag/Inspector authoring approach; exact schema names, requirements syntax, and validation remain to be specified.
 - Test the Shield and Focus allocations and specify remaining hand configurations.
-- Define XP events and allocation for Magic and Utility skills, including their relationship to other action budgets.
+- Define remaining spell and utility awards, including casts without an equipped off-hand or Staff.
 - Define one XP-bearing action for dual strikes, multi-hit attacks, periodic ticks, and triggered counter-attacks to prevent accidental duplicate awards. Completed attacks that miss through hit/evasion resolution still qualify for XP.
 - Define rounding/remainders and maximum-level redistribution while preserving the intended action budget.
 - Compare XP per unit of combat time as well as XP per action; equal awards per action do not by themselves normalize different attack speeds.

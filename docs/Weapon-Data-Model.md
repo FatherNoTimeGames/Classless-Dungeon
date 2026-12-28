@@ -46,7 +46,7 @@ Damage type split is separate from stat scaling split. For example, a Club may s
 
 **Confirmed direction.** Offer magical variants across most weapon families and prioritize off-hand gear normally used by physical builds, especially shields. Hybrid characters should be able to retain their preferred fighting style while investing in magic. Keep the standard profile recognizable and give alternate profiles distinct item names. Existing proficiency and school growth rules still apply.
 
-**Open.** Decide which variants can channel spells, which actions train their associated skills, and what they trade for magical benefits. Magical attack damage alone does not establish spellcasting XP. Exact coverage, availability and prototype scope remain open. See [casting and weapon practice](Skill-XP.md#combined-casting-and-weapon-practice).
+**Confirmed direction.** Magical variants retain their conventional combat functions and support hybrids through scaling and bonuses. [Off-hand practice](Skill-XP.md#off-hand-practice) requires no special casting property. Tradeoffs for magical benefits remain open. Exact coverage, availability and prototype scope remain open. See [casting and weapon practice](Skill-XP.md#combined-casting-and-weapon-practice).
 
 - **Confirmed.** INT-oriented Staves give offensive casters a two-handed option. This changes the item’s attack profile while preserving the Staff skill’s 70 WIS / 30 INT growth. Exact item values and availability are open. **Deferred.** Revisit DEX/WIS and other monk-style Staff profiles in a later design pass.
 
