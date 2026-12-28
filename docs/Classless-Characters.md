@@ -8,7 +8,7 @@ Recruits have no fixed classes. Equipment, learned abilities and stat investment
 
 **Confirmed.** Generate the character first so the player can discover natural strengths and develop them in a different direction later.
 
-1. Generate each recruit’s [base attributes](Core-Stats-&-Progression.md#new-hire-minimums) before choosing their equipment or [Tactical Directive preset](Tactical-Directives.md).
+1. Roll an independent [innate combat trait](#innate-combat-traits) during character generation. Generate each recruit’s [base attributes](Core-Stats-&-Progression.md#new-hire-minimums) before choosing their equipment or [Tactical Directive preset](Tactical-Directives.md).
 2. Assess fit for Tank, Melee DPS, Ranged DPS, Magic DPS and Healer using those attributes. Start with each recruit’s strongest fit.
 3. Review the group on offer. If one role dominates, look for recruits who could also perform other roles well. Diversify their starting assignments where practical. Preserve their original attributes and allow repeated roles.
 4. Assign a matching preset, basic gear and compatible starting abilities from the authored options for that role. Each recruit should be able to do the job immediately. The player can later change direction.
@@ -17,9 +17,35 @@ Recruits have no fixed classes. Equipment, learned abilities and stat investment
 
 **Open.** Define how to assess fit, when to offer more variety and which loadouts each role supports. Keep recruit quality separate from the question of which starting job suits someone.
 
+## Innate combat traits
+
+**Confirmed.** Each adventurer starts with one positive combat trait. The player chooses the first character’s trait. Recruits receive a random trait independent of attributes, quality, equipment and role. Keep the roll when balancing the starting roles on offer. Show it before hiring. Changing equipment, presets or the directly controlled adventurer preserves the trait.
+
+Traits reward combat situations that several builds can encounter. Avoid flat stat bonuses, growth or XP changes, role restrictions, drawbacks and point buying. A useful trait can give an ordinary recruit a reason to compete with a prodigy. Test how often exceptional attributes coincide with an especially useful trait once the distributions are known.
+
+**Provisional candidates.** Names and effects are starting points for review. Restless is excluded.
+
+| Trait | Proposed benefit |
+| --- | --- |
+| Cornered | Take less damage while several enemies target you. |
+| Opportunist | Deal more damage to enemies targeting someone else. |
+| Second Wind | Recover Stamina once per fight when critically wounded. |
+| Composed | Cast faster while at high Health. |
+| Retaliatory | Empower the next damaging attack after a Block or Parry. |
+| Executioner | Deal more damage to critically wounded enemies. |
+| Protective | Strengthen healing and shields on critically wounded allies. |
+| Adaptable | Spend fewer resources when alternating physical and magical attacks. |
+| Resolute | Recover faster from control effects while at low Health. |
+| Resourceful | Regenerate a depleted resource faster below a threshold. |
+| Methodical | Improve Accuracy over consecutive attacks against the same target. |
+
+**Open.** Review candidates for usefulness across roles, especially narrow triggers such as Block or Parry. Decide the final pool, weights, values, reset conditions and test milestone. Compare the same encounter with different traits on otherwise identical characters. Look for a change in party selection, build or tactics while keeping multiple roles viable.
+
+**Implementation direction.** Use character-owned data with the shared [combat triggers and modifiers](Affixes-&-Modularity.md) where practical. Keep traits independent of equipment slots and affix budgets. No additional V1 work is scheduled.
+
 ## Party development
 
- Establishing and refining the party is primarily an early/mid-game consideration; the game should emphasize developing that party rather than building an army or repeatedly replacing veterans. Late recruitment can remain an option without making recruitment optimization an expected endgame activity.
+Establishing and refining the party is primarily an early/mid-game consideration; the game should emphasize developing that party rather than building an army or repeatedly replacing veterans. Late recruitment can remain an option without making recruitment optimization an expected endgame activity.
 
 Acquired equipment has no character-level, attribute, or proficiency equip gates. It helps newer recruits contribute while they develop their own skills and abilities; see [Equipment & Build Synergy](Equipment-&-Build-Synergy.md).
 

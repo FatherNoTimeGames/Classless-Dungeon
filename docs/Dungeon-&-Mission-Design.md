@@ -34,6 +34,10 @@ Missions scale with party progression and offer Easy, Normal, and Hard with diff
 - Fog persistence and matching previously charted areas to the active mission.
 - Prototype/content milestones.
 
+## Multi-group raids
+
+**Deferred idea.** Revisit encounters involving multiple parties after ordinary dungeon play is established. Decide who supplies and commands additional groups and how targeting, healing, threat and rewards work across parties. The [five-character party](Classless-Characters.md) remains the baseline. No raid milestone is assigned.
+
 ## Related Pages
 
 [Cartography](Cartography.md), [Encyclopedia](Encyclopedia.md), [Hub Intel](Hub-Intel.md), [Enemy Overview](Enemy-Overview.md), [Loot Generation](Loot-Generation.md), [Hub & Persistence](Hub-&-Persistence.md), [Prototypes](Prototypes.md)

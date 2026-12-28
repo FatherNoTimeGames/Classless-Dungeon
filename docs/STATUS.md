@@ -12,6 +12,8 @@ The first playable is awaiting scope approval. No Godot implementation yet.
 - **Confirmed.** The [Focus support skill](Skill-List.md#support-skills) uses a fixed growth split across all Focus items. [INT-oriented Staves](Weapon-Data-Model.md#caster-equipment-variants) are confirmed. Monk variants are deferred.
 - **Confirmed.** The [default healer](Tactical-Directives.md#default-healer) contributes damage while protecting healing Mana. Thresholds remain open.
 - **Confirmed.** [Recruitment](Classless-Characters.md#recruitment-and-starting-roles) starts with attributes. Secondary roles can add variety when several candidates favor the same job.
+- **Confirmed.** [Innate combat traits](Classless-Characters.md#innate-combat-traits) give each adventurer one situational benefit. The candidate list is provisional.
+- **Deferred.** [Multi-group raids](Dungeon-&-Mission-Design.md#multi-group-raids) remain an idea for later review.
 - **Next decision.** Define [recruit quality](Open-Questions.md#equipment-access-and-recruitment--direction-established) and the starting stat budget. Review role fit and loadouts. Then settle the [first encounter](Prototypes.md) and review [ability specifications](Ability-Tag-Assignments.md) before building.
 - **Provisional.** The [global cooldown](Combat-Timing-&-Actions.md) remains 1.2 seconds pending discussion. Compare pacing while playing a single character.
 - **Known gaps.** [Enemy fixtures](Enemy-Catalog.md) lack full numbers. [Threat](Threat-&-Targeting.md) grace refresh and interrupt delivery are open. The [seed affixes](Affixes-&-Modularity.md) provide no eligible Minor for T1 armor or jewelry under the [loot budget](Loot-Generation.md).
