@@ -305,7 +305,7 @@ Cartography directly unlocks recording. Intel upgrades govern pre-mission foreca
 
 ## Shared Ability Progression — Remaining Work
 
-[Abilities & Spells](Abilities-&-Spells.md) owns the shared model: starting abilities/functions enable use and XP; character purchases begin with a pair at level 2; paired choices should extend to every skill where practical, including player and Hub crafting skills. All abilities remain learnable, subject to availability and point cost. Skill Points are general-use per owner, never transferred between owners.
+[Abilities & Spells](Abilities-&-Spells.md) owns the shared model: starting abilities/functions enable use and XP; the first of five character purchase pairs appears at level 2; paired choices should extend to every skill where practical, including player and Hub crafting skills. All abilities remain learnable, subject to availability and point cost. Skill Points are general-use per owner, never transferred between owners.
 
 Define player/Hub point sources, income relative to ability availability, purchase costs, skill-specific pairs and thresholds, and crafting-perk versus recipe/build-permission boundaries. Preserve Strong Strike's level 1 introduction and the default magic spells. See E13 for the resolved XP lifecycle and E11 for hit guarantees. Universal affix identity remains open in E24.
 

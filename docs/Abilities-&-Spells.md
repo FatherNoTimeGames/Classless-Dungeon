@@ -16,19 +16,21 @@ Ability purchases cannot be undone or refunded through a respec/reset. Character
 - **Martial/Utility Discovery:** Reaching specific milestones in a Skill *reveals* new Abilities in the character's sheet, making them available to learn. The character has proven they understand the physical concepts required to execute the skill.
 - **Universal Martial Baseline:** Every weapon skill (melee and ranged) grants **Strong Strike** at Skill Level 1: a guaranteed-hit, 1.2× damage modifier applied to the next auto-attack. It works for both melee and ranged weapons. It uses the single pending-modifier/reservation lifecycle in [Combat Timing & Actions](Combat-Timing-&-Actions.md) and earns the common GCD ability award on consumption through normal [Skill XP](Skill-XP.md) hand shares, alongside normal auto-attack XP. Thematic per-weapon upgrades arrive at later thresholds (see [Ability List](Ability-List.md)).
 - **Universal Starting Spells:** Every recruit begins knowing the Level 1 default spell of every magic skill, so magical pivots are always viable from hire and switching schools mid-campaign never strands a character.
-- **Magic Defaults & Cantrip Guideline:** In addition, every magic Skill grants at least **one Level 1 spell unlocked by default** upon hiring or learning the skill. This default spell should be designed as a low-mana-cost filler.
+- **Magic Defaults & Cantrip Guideline:** Each school provides at least one such free default spell. This default spell should be designed as a low-mana-cost filler.
   - For *damage-themed* magic schools (e.g., Fire, Frost), this default spell is a damaging cantrip.
   - For *healing-themed* magic schools (e.g., Light, Nature), this default spell is a low-capacity, low-mana-cost heal or Heal-over-Time (HoT).
   - This gives staff (melee magic weapon) users a reason and a means to cast from range, and gives all casters a cheap filler between high-cost casts.
 
 ## Threshold Choice Structure
 
-**Design target.** Aim for a consistent number of available abilities per skill, roughly ten, so players can anticipate the breadth of a new discipline. Decide whether to count starting functions and how to handle shared starters. The exact count, thresholds and applicability beyond character skills remain open. Keep the existing prototype roster separate.
+**Confirmed character skill structure.** Each character skill has a free level 1 starting ability or basic function, then **ten purchasable options in five pairs**. The first pair appears at skill level 2 and the fifth at [mastery](Skills-&-Proficiencies.md#skill-caps-and-thresholds). This keeps the same breadth of choices across disciplines and lets characters practice before spending points. Later threshold values remain open.
+
+Count the [starting function](#discovery--default-spells) separately. Strong Strike is one shared action across weapon skills. A new weapon does not grant another copy. Each school’s default spell is already known to recruits. Neither starter access nor automatic proficiency bonuses consume purchase slots. A later purchasable upgrade counts as one option. This is a full-game target. The [prototype catalog](Ability-List.md) remains limited. Whether player-owned and Hub crafting skills use the same count is open.
 
 The XP-proportional point draft below describes ordinary progression. [Diminishing mastery](Skills-&-Proficiencies.md#skill-caps-and-thresholds) requires a separate post-cap adjustment whose formula is open.
 
 - Skill thresholds reveal abilities **in pairs**, offering a choice of what to purchase first. Apply this structure to every skill where practical, including player-owned skills and Hub crafting skills.
-- Character skills begin purchased choices at **Skill Level 2** after their level 1 starting ability. Numeric thresholds for player and Hub skills remain to be authored. Introduce meaningful choices at the first purchased threshold rather than several automatic progression unlocks first.
+- Character skills begin purchased choices at **Skill Level 2** after their level 1 starting ability or function. Numeric thresholds for player and Hub skills remain to be authored. Introduce meaningful choices at the first purchased threshold rather than several automatic progression unlocks first.
 - A pair can offer an **Active ability**, a **Passive ability**, or — at thresholds beyond Level 2 — an **upgrade or modified version of an already-known ability**, as appropriate to that skill. Player skill abilities remain meta progression passives.
 - Choices determine learning order, not permanent exclusion. **Every ability must remain learnable**, subject to its availability requirements and Skill Point cost. Buying one member of a pair does not lock the other.
 - At Skill Level 2 specifically, **Strong Strike upgrades are excluded** from the choice pool.

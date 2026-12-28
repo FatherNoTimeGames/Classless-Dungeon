@@ -34,6 +34,8 @@ This page catalogs the executable Abilities and Spells available to characters. 
 
 ## V1 Prototype Abilities
 
+These examples cover the starting function and first purchase pair per scoped skill. Sword and Bow reference the same Strong Strike. See [full character skill progression](Abilities-&-Spells.md#threshold-choice-structure) for the purchase count. Perception’s starter is still open.
+
 The following abilities are specified for the V1 Prototype to test the core combat math, resource systems, threat mechanics, periodic effects, stealth, and auto-attack behavior. Resource costs are calibrated against the Level 1 baseline pools (100 Stamina; ~80 Mana).
 
 - **Damage Cantrips (5% of L1 Mana / ~4 Mana):** Highly spammable fillers that can be cast almost every GCD without draining the mana pool.
