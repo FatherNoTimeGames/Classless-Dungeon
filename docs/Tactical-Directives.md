@@ -16,7 +16,7 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Validation.** Apply a preset with a rule requiring both an unknown ability and missing gear. Learn the ability and verify that the gear warning remains. Equip the gear and verify that the rule becomes eligible without reapplying the preset. Unequip it and check that the rule becomes unavailable again.
 
-**Open.** Define the initial preset roster and rules. Test whether the party can handle an ordinary pull while the player concentrates on their own role.
+**Open.** Define the rules for each [starting role](Classless-Characters.md). Decide whether a ranged healer with a [melee staff](Weapon-Data-Model.md) may close distance solely to auto-attack. Test whether the party can handle an ordinary pull while the player concentrates on their own role.
 
 ## Established Rules
 
