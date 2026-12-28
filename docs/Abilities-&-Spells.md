@@ -6,9 +6,9 @@ This page defines executable actions and spells. Unlike [Skills & Proficiencies]
 
 ## Known, Not Equipped
 
-Abilities, once learned, are permanently **known**. There is no equipping of abilities: the 10-slot hotbar is purely a quick-access convenience for real-time play, and every known ability remains usable at any time through the Pause Menu Command Menu (see [Classless Characters](Classless-Characters.md)). Learning, hotbar placement, and combat legality are separate concerns.
+Revealed choices remain discoverable. Purchased abilities stay known until [refunded](#skill-point-refunds). There is no equipping of abilities: the 10-slot hotbar is purely a quick-access convenience for real-time play, and every known ability remains usable at any time through the Pause Menu Command Menu (see [Classless Characters](Classless-Characters.md)). Learning, hotbar placement, and combat legality are separate concerns.
 
-Ability purchases cannot be undone or refunded through a respec/reset. Characters can continue training other skills and buying additional abilities; paired choices determine purchase order rather than permanently excluding their alternatives. [Classless Characters](Classless-Characters.md) owns the broader roster and lasting-build direction.
+Paired choices determine purchase order. Buying one leaves the other available for a later purchase.
 
 ## Discovery & Default Spells
 
@@ -47,8 +47,6 @@ The XP-proportional point draft below describes ordinary progression. [Diminishi
 
 **Provisional balance target.** Test a maximum budget that pays for roughly 30 purchases across three fully revealed trees, including actives and passives. Free starting functions are excluded. Prices vary by tier, so the number of purchases can vary. Characters may spread points across more trees. Tune the maximum and the time to reach it separately from [endgame entry](Skills-&-Proficiencies.md#skill-caps-and-thresholds).
 
-**Open.** Consider refunding purchases while preserving skill levels, revealed choices and training history. The current no-refund rule stands pending a decision. Review passives, hotbar shortcuts and companion Directives when considering refunds.
-
 Abilities are acquired through discovery and deliberate purchases. Skill Points are the currency previously called Ability Points; they are not a second currency.
 
 - Skill Points are **general-use per owner**: an owner can spend their pool across their own skills rather than maintaining a currency for each skill.
@@ -79,9 +77,17 @@ owner_point_remainder = available_credit - skill_points_awarded
 
 **Mathematical scope:** Starting from zero credit, total points equal `floor(sum(completed qualifying level costs) / xp_per_skill_point)`. This removes the flat-reward advantage for equal XP represented by completed levels. It does not guarantee equal point availability at every moment for equal total action XP: a specialist may have more XP tied up in an unfinished expensive level. It also does not balance unresolved melee/magic XP generation or ability prices by itself. See [Tuning & Validation](Tuning-&-Validation.md) for planned checks.
 
+## Skill Point refunds
+
+**Confirmed.** At the Hub, select one character and refund an individual purchase or choose **Reset All Skill Points** to refund every paid ability and upgrade across that character’s trees. Both options are free. Return exactly the points spent to that character’s available balance. Preserve unspent points, fractional credit, the total earned budget, free starting functions, discoveries, skill levels, XP, training history and permanent attribute growth. Other characters and separate player and Hub pools are unaffected.
+
+Refunded actions become unavailable and refunded passive effects end. Hotbar shortcuts and companion Directives cannot use refunded actions. The choices remain visible for repurchase. This lets players experiment between expeditions while keeping purchases binding for the rest of a run.
+
+**Provisional interface.** Preview the character, points returned and affected shortcuts or Directives before confirming a full reset.
+
 ## Mid-Run Leveling
 
-Character leveling and spending Skill Points can be done at any time, including during an active dungeon expedition, via a sub-menu in the Character Sheet. This allows players to adapt to dungeon threats on the fly by mastering newly discovered abilities mid-run. It does not override Salvaging's out-of-combat operation restriction or make Hub crafting available in a dungeon.
+Characters may level up and spend unspent Skill Points at any time, including during an active dungeon expedition, via a sub-menu in the Character Sheet. Refunds and resets require returning to the Hub. This allows players to adapt to dungeon threats on the fly by mastering newly discovered abilities mid-run. It does not override Salvaging's out-of-combat operation restriction or make Hub crafting available in a dungeon.
 
 ## Passives
 

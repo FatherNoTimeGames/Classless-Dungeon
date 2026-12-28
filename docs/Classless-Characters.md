@@ -85,7 +85,7 @@ Acquired equipment has no character-level, attribute, or proficiency equip gates
 
 The five-character limit applies to the active party, not the total roster. Having one or more benched characters is an expected way to maintain alternative builds, use Hub training, and cover treatment absences. Developing a small, flexible roster fits the game; building a large army or repeatedly replacing veterans remains outside its focus. No exact total roster cap or required bench size is selected.
 
-Characters cannot respec, reset skill levels, or undo/refund ability purchases. Their training history and purchases are lasting commitments. They can still train additional skills and purchase further abilities; every ability remains learnable subject to availability and Skill Point cost. This preserves classless development without erasing earlier investments. See [Abilities & Spells](Abilities-&-Spells.md) and [Core Stats & Progression](Core-Stats-&-Progression.md).
+Characters retain their training when changing builds. See [Skill Point refunds](Abilities-&-Spells.md#skill-point-refunds) for individual purchases and full resets at the Hub.
 
 Benched characters can use the existing Training Grounds rules in [Hub & Persistence](Hub-&-Persistence.md). Treatment cancellation resets unfinished treatment progress under [Recovery & Injuries](Recovery-&-Injuries.md), so reserves can also provide flexibility while another character completes care.
 
