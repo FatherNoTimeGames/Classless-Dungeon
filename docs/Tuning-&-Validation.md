@@ -29,6 +29,8 @@ Use the [Recruitment Lab](../tools/recruitment-lab/README.md) to compare startin
 
 ### Mastery pacing
 
+Compare two Swords, a two-handed Sword and Sword plus Axe. First hold total weapon practice equal to isolate [allocation](Skill-XP.md#hand-share-xp). Then replay individual qualifying actions over equal combat time to test attack frequency and off-hand events. Track Sword and support levels separately. At endgame entry compare the character’s total earned point budget with the price of all ten choices in each tree, even if some remain hidden.
+
 Check when the first and last [ability pairs](Abilities-&-Spells.md#threshold-choice-structure) become affordable, especially for skills sharing one action award. Compare those points with endgame entry. Test [diminishing mastery](Skills-&-Proficiencies.md#skill-caps-and-thresholds) separately from the equal-XP checks for ordinary levels below. Increasing XP costs alone delays proportional awards without reducing rewards per XP. Measure total rewards for equal XP spent below and above the threshold. Check that new skill training remains attractive without making constant skill switching essential.
 
 ## Tuning Protocol

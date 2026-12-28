@@ -19,7 +19,9 @@ First Aid remains character-owned. Its detailed mechanics are not yet designed; 
 
 **Confirmed direction — diminishing mastery.** At the soft cap, all ability choices for that skill have been revealed. Unpurchased choices still cost Skill Points. Higher levels continue to improve proficiency and grant permanent growth contributions and Skill Point credit at diminishing returns. This keeps long-term practice valuable while giving players a reason to try other skills. Individual combat bonuses retain their own limits.
 
-**Provisional.** Test endgame entry around character level 50 and a skill soft cap of 50. The earlier 100 was illustrative. These are independent milestones because [character XP](Core-Stats-&-Progression.md#character-xp) is shared and [skill XP](Skill-XP.md) depends on use. Compare a specialist and a hybrid over the same expeditions. Keep widening gaps between [ability choices](Abilities-&-Spells.md#threshold-choice-structure).
+**Confirmed endgame goal.** On entering the hardest content, a character should have an established party role and core abilities, with room to refine gear and try complementary skills. A specialist may already own a mastery ability. Even pooling all available points into one tree should leave some choices unpurchased at entry. Eventual tree completion remains open.
+
+**Provisional.** Consider 20 for both the character and skill soft caps in V1. The previous 50 remains a comparison point. Exact caps and endgame timing remain open. These are independent milestones because [character XP](Core-Stats-&-Progression.md#character-xp) is shared and [skill XP](Skill-XP.md) depends on use. Compare a specialist and a hybrid over the same expeditions. Keep widening gaps between [ability choices](Abilities-&-Spells.md#threshold-choice-structure).
 
 **Open.** Choose the threshold, post-mastery rates and any ultimate limit. Review [Accuracy, Parry and Block](Combat-Resolution.md), [armor benefits](Armor-Data-Model.md), paid catch-up and capped-share redistribution. A soft cap alone does not stop a skill earning XP. See [validation](Tuning-&-Validation.md#mastery-pacing).
 
