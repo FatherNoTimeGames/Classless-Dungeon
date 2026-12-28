@@ -17,7 +17,11 @@ First Aid remains character-owned. Its detailed mechanics are not yet designed; 
 
 ## Skill Caps and Thresholds
 
-Skills have a maximum level cap of at least **20**. The gap between skill level thresholds required to unlock new abilities widens as the skill increases, ensuring that mastering a skill tree is a long-term campaign investment.
+The original minimum design target was **at least 20 levels**. A final maximum remains open. Gaps between ability thresholds widen as skills develop.
+
+**Proposal for discussion.** Explore a soft cap near 100 for character skills and a curve comparable to [general character XP](Core-Stats-&-Progression.md#character-xp). Preserve [improvement through use](Skill-XP.md) and independent skill tracks. Compare single-skill and mixed builds over the same expedition history. Matching numeric XP costs alone does not produce matching pacing when action XP is split.
+
+Before adopting the proposal, review [Accuracy, Parry and Block](Combat-Resolution.md), [armor benefits](Armor-Data-Model.md), paid catch-up, [Skill Points](Abilities-&-Spells.md), permanent growth and capped-share redistribution. Decide separately what continues beyond 100. A cap on one benefit does not cap the skill itself.
 
 Use the shared starting-function, paired-choice, and per-owner Skill Point model in [Abilities & Spells](Abilities-&-Spells.md) wherever practical, including player skills and Hub crafting skills. Starting abilities enable use and XP gain; later thresholds reveal pairs for purchase. Choosing one ability does not permanently exclude the other. Skill Point earning rates relative to ability availability remain open.
 

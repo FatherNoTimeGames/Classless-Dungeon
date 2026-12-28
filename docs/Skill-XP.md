@@ -8,6 +8,8 @@ This page owns action eligibility, XP routing, auto-attack normalization, abilit
 
 ## Skill XP Per Action
 
+Shared [character XP](Core-Stats-&-Progression.md#character-xp) does not award skill practice to other party members. A character who takes no qualifying actions gains no combat Skill XP.
+
 Skill XP is awarded **per qualifying action**, rather than generated as an end-of-encounter reward. A qualifying weapon action produces an XP budget `X` that is distributed across the character's weapon/support skills according to their equipped hands. Auto-attack budgets are normalized by attack interval as described below; activated-ability awards are documented separately; numerical tuning remains open.
 
 **Conservation rule:** For an action awarding `X` XP, all hand-skill allocations must total exactly `X`. Repeated shares feed the same skill; they do not create extra XP budgets. Speed normalization changes the auto-attack budget per attack so faster and slower weapons can have comparable total XP rates. Hand Share XP then distributes that budget without multiplying it.

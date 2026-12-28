@@ -28,6 +28,12 @@ To protect the leveling curve from being distorted by loot, stats are split into
 - **Inherent Stats:** The character's "flesh and blood" baseline. This is the sum of their `stat_base` and all accumulated `stat_growth`.
 - **Effective Stats:** The character's Inherent Stats PLUS all bonuses from gear, buffs, and passives. Effective Stats are used for all combat calculations (damage, mitigation, etc.), but **only Inherent Stats** are used in the leveling growth formula.
 
+## Character XP
+
+**Working direction.** Award general character XP for enemy defeats and mission completion. Give members of the active expedition party equal credit even if one contributed no actions. Carrying a recruit is a valid catch-up strategy. [Skill XP](Skill-XP.md) still comes from each character’s own qualifying actions in combat. Benched recruits have separate [Training Grounds](Hub-&-Persistence.md) rules.
+
+**Open.** Decide award sizes, whether party size changes each award, defeat and downed eligibility, the XP curve and the order of simultaneous skill and character level-ups. Test whether a carried recruit closes the level gap while retaining a meaningful proficiency gap. Check the effect on [mission scaling](Enemy-Generation.md) and future growth because training bonuses do not apply retroactively.
+
 ## Growth Principles
 
 Character progression is designed to create meaningful choices regarding party composition and long-term investment.
