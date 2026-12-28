@@ -40,12 +40,12 @@ Stat growth is directly influenced by a character's active skill investments. Eq
 
 ## Weapon Types vs. Use Case
 
-Weapon proficiencies are split by **Weapon Type** (e.g., Sword, Axe, Club, Staff) and **Support Skill** (e.g., 1-Handed, 2-Handed, Dual Wield, Shield, Focus, Fencer).
-- A Greatsword trains both *Sword* and *2-Handed*. These are proficiency tracks, not minimum skill requirements to equip it; see [Equipment & Build Synergy](Equipment-&-Build-Synergy.md).
-- This allows a character who has mastered the *2-Handed* use case via Axes to easily swing a 2H Sword later, as they already possess the grip and stance training.
+Weapon proficiencies are split by **Weapon Type** (e.g., Sword, Axe, Club, Staff) and **Support Skill** (e.g., Two-Handed, Dual Wield, Shield, Focus, Fencer).
+- A Greatsword trains both *Sword* and *Two-Handed*. These are proficiency tracks, not minimum skill requirements to equip it; see [Equipment & Build Synergy](Equipment-&-Build-Synergy.md).
+- This allows a character who has mastered the *Two-Handed* use case via Axes to easily swing a 2H Sword later, as they already possess the grip and stance training.
 - **Caster Weapons & Auto-Attack Delivery:** A weapon's type determines its auto-attack delivery and typical stat profile:
-  - *Wand:* 1-Handed, ranged auto-attack, INT-oriented by default with a [WIS-oriented variant](Weapon-Data-Model.md). The pure-caster sidearm.
-  - *Staff:* 2-Handed, melee auto-attack, hybrid profiles authored per item/subtype (e.g., 70 WIS / 30 INT for battlemage damage; 70 WIS / 30 VIT for monk-style durability). Gives hybrid archetypes a melee weapon that still feeds magical kits.
+  - *Wand:* 1H, ranged auto-attack, INT-oriented by default with a [WIS-oriented variant](Weapon-Data-Model.md). The pure-caster sidearm.
+  - *Staff:* 2H, melee auto-attack, hybrid profiles authored per item/subtype (e.g., 70 WIS / 30 INT for battlemage damage; 70 WIS / 30 VIT for monk-style durability). Gives hybrid archetypes a melee weapon that still feeds magical kits.
   - All other types follow their physical form (bows/crossbows ranged; swords/axes/hammers/clubs melee).
 
 ## Cross-Category Synergies

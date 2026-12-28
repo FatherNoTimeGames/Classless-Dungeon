@@ -4,7 +4,7 @@
 
 This page maps existing ability content to the role-separated vocabulary in [Ability Tags & Authoring](Ability-Tags-&-Authoring.md) and records the ability-review queue. [Ability List](Ability-List.md) owns costs, thresholds, and behavior; [Combat Resolution](Combat-Resolution.md) owns attack resolution. These are documentation assignments, not implemented Resource assets. Final schema field names remain open.
 
-**Coverage:** The nine skill tables contain 26 named entries and one unfilled Perception starting slot. Strong Strike appears twice but is one shared behavior; adding universal Auto-Attack gives **26 distinct named abilities in that count**. Shield Charge is additionally mapped as a later unlock. The placeholder and later concepts below are not complete abilities. This map does not expand V1's nine-skill scope.
+**Coverage:** The eight skill tables contain 23 named entries and one unfilled Perception starting slot. Strong Strike appears twice but is one shared behavior; adding universal Auto-Attack gives **23 distinct named abilities in that count**. Shield Charge is additionally mapped as a later unlock. The placeholder and later concepts below are not complete abilities. The three unassigned candidates are outside that count.
 
 ## Identity and Effect Assignments
 
@@ -27,9 +27,9 @@ Skill scope is the ability's authored identity for skill-scoped effects, not an 
 | Parry Mastery | Passive | `sword` | `buff` raising normal Parry cap by 5 percentage points; on-Parry trigger creates a `damage` counter-attack. No direct Parry Chance increase is authored. Early cap-component placement and child damage profile/resolution/XP boundary remain under review. Its cross-compatible benefit is not restricted to holding a Sword. |
 | Piercing Volley | Active | `bow` | Three projectile `damage` effects, `physical`, `pierce`, fired in a cone. Per-arrow hit policy and XP event boundary require review. |
 | Hawk Eye | Passive | `bow` | `buff` to Accuracy and Critical Strike Chance with Bows. Exact equipment-versus-ability filter and percentage operations require review. |
-| Skirmisher's Cut | Active | `1h` | `damage`; authored low-cost attack with 0.8s GCD. Damage classification/type and equipment legality are unassigned, not automatically inherited from discovery. |
-| Riposte | Active stance with triggered attack | `1h` | Defensive `buff`; incoming-hit condition fully mitigates damage and triggers a `damage` counter-attack. Trigger count, child profile/resolution/timing/XP, and interaction with guaranteed hits require explicit authoring. |
-| Fluid Motion | Passive | `1h` | `buff` reducing Stamina cost of 1-Handed martial abilities by 15%; target ability-scope filter must remain distinct from what weapon is equipped. |
+| Skirmisher's Cut | Active | Unassigned | `damage`; authored low-cost attack with 0.8s GCD. Damage classification/type and equipment legality are unassigned, not automatically inherited from discovery. |
+| Riposte | Active stance with triggered attack | Unassigned | Defensive `buff`; incoming-hit condition fully mitigates damage and triggers a `damage` counter-attack. Trigger count, child profile/resolution/timing/XP, and interaction with guaranteed hits require explicit authoring. |
+| Fluid Motion | Passive | Unassigned | `buff` reducing Stamina cost of one-handed martial abilities by 15%; target ability-scope filter must remain distinct from what weapon is equipped. |
 | Bulwark Slam | Active | `shield` | `damage`, `physical`, `blunt`; `interrupt`; increased `threat`. Shield/equipment requirements, interrupt hit gate, and XP routing remain to be authored. |
 | Taunt | Active | `shield` | `threat` recovery. Discovery only requires Shield training. See [execution rules](Threat-&-Targeting.md#early-threat-access). XP routing and delivery remain open. |
 | Shield Charge | Active | `shield` | `mobility` dash; `damage`, `physical`, `blunt`; `cc` through `debuff_stun` on the first enemy hit. Stun remains subject to enemy CC thresholds/immunities. |

@@ -21,7 +21,7 @@ Melee weapon skills govern close-quarters physical tools and caster staves. They
 | Polearm/Spear | 70 DEX / 30 STR | Reach melee (Pierce/Slash). |  |
 | Whip | 70 DEX / 30 LCK | Mid-range melee (Slash). High utility and critical synergy. *(Design Note: Deals ~25% less base damage to balance LCK scaling; subject to prototype tuning).* |  |
 | Unarmed/Fists | 70 STR / 30 AGI | Baseline melee (Blunt). *(Inherent to all characters).* |  |
-| Staff | 70 WIS / 30 INT | 2-Handed, melee-delivered 100% Magic default. | Earlier Blunt/Magic descriptions concern variant history, not a second default. See [Weapon Data Model](Weapon-Data-Model.md) / E17 in [Open Questions](Open-Questions.md). |
+| Staff | 70 WIS / 30 INT | 2H, melee-delivered 100% Magic default. | Earlier Blunt/Magic descriptions concern variant history, not a second default. See [Weapon Data Model](Weapon-Data-Model.md) / E17 in [Open Questions](Open-Questions.md). |
 
 ## Weapon Skills (Ranged)
 
@@ -32,20 +32,21 @@ Ranged weapon skills govern projectiles and caster wands.
 | Bow | 70 DEX / 30 STR | Sustained ranged (Pierce). |  |
 | Crossbow | 70 DEX / 30 AGI | Burst ranged (Pierce). |  |
 | Throwing | 70 DEX / 30 LCK | Ranged projectiles (Pierce/Blunt). High utility and critical synergy. *(Design Note: Deals ~25% less base damage to balance LCK scaling; subject to prototype tuning).* |  |
-| Wand | 70 INT / 30 WIS | 1-Handed ranged magic filler. Auto-attack damage is 100% Magic. |  |
+| Wand | 70 INT / 30 WIS | 1H ranged magic filler. Auto-attack damage is 100% Magic. |  |
 
 ## Support Skills
 
-Support skills govern *how* a weapon is wielded. Their XP is allocated alongside the equipped Weapon Skill through Hand Share XP. Permanent training contributions follow the shared XP-cost-weighted rule in [Core Stats & Progression](Core-Stats-&-Progression.md); 2-Handed has no separate stat-growth multiplier.
+**Confirmed.** 1H and 2H describe equipment. Weapon proficiency carries over between styles, so 1-Handed no longer has a separate tree, stamina benefit or VIT/AGI growth contribution. A sword user switching from Shield to Dual Wield retains Sword training and develops Dual Wield independently. This keeps specialist practice comparable across loadouts. The support skill for a 2H weapon is **Two-Handed**. See [practice examples](Skill-XP.md#hand-share-xp).
+
+Support skills govern *how* a weapon is wielded. Their XP is allocated alongside the equipped Weapon Skill through Hand Share XP. Permanent training contributions follow the shared XP-cost-weighted rule in [Core Stats & Progression](Core-Stats-&-Progression.md); Two-Handed has no separate stat-growth multiplier.
 
 | Skill | Growth split | Description and requirements | Notes |
 | --- | --- | --- | --- |
-| 1-Handed | 70 VIT / 30 AGI | Levels when wielding any 1H weapon (including Unarmed). Reduces the Stamina cost of 1H martial abilities. |  |
 | Shield | 70 VIT / 30 STR | Levels when wielding a Shield in the off-hand. Increases Block Mitigation by +1% per Shield skill level, max +20% at skill level 20, and unlocks Shield-specific abilities. |  |
 | Focus | 70 WIS / 30 INT | Confirmed support skill for an equipped [off-hand Focus](Gear-Slots-&-Silhouette.md), including Tomes. Different Focus items share one skill line. | This fixed split supports Mana regeneration and complements Wand growth. Changing the equipped Focus leaves the split unchanged. [XP shares](Skill-XP.md), abilities and passive benefits remain open. |
 | Fencer | 70 AGI / 30 DEX | Levels when wielding a 1H weapon (or Unarmed) with an **empty** off-hand. Grants baseline Dodge and Crit bonuses, and unlocks mobility/parry abilities. |  |
 | Dual Wield | 70 DEX / 30 AGI | Levels when wielding two 1H weapons. Grants guaranteed off-hand strikes but applies a scaling damage penalty per hit. |  |
-| 2-Handed | 70 STR / 30 VIT | Levels when wielding a 2H weapon. Grants a 10–15% damage bonus on top of normalized base damage, increases AoE weapon ability radius, and generates extra Threat. | Uses the shared permanent-growth rule; no extra growth multiplier. |
+| Two-Handed | 70 STR / 30 VIT | Levels when wielding a 2H weapon. Grants a 10–15% damage bonus on top of normalized base damage, increases AoE weapon ability radius, and generates extra Threat. | Uses the shared permanent-growth rule; no extra growth multiplier. |
 
 ### Fencer and Focus
 
@@ -55,7 +56,7 @@ Support skills govern *how* a weapon is wielded. Their XP is allocated alongside
 
 ### Hand Share XP Reference
 
-See [Skill XP](Skill-XP.md) for the provisional hand-share allocations, effective-interval auto-attack awards, action eligibility, and equipped-weapon routing. The entire hand-share model remains open to discussion and tuning. The former 2-Handed growth compensation is removed; the listed share calculations never included it.
+See [Skill XP](Skill-XP.md) for the provisional hand-share allocations, effective-interval auto-attack awards, action eligibility, and equipped-weapon routing. The entire hand-share model remains open to discussion and tuning. The former Two-Handed growth compensation is removed; the listed share calculations never included it.
 
 For XP, the current provisional baseline assigns fist-weapon/empty-hand Fencer shares and two empty hands Dual Wield shares. The generic support descriptions above do not override those allocations or settle which support effects activate in bare-hand configurations; E23 in [Open Questions](Open-Questions.md) retains that reconciliation.
 

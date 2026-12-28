@@ -78,11 +78,11 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 - **[Gear Damping Weight](Retired-Party-Snapshot-Scaling.md):** Retired 0.5 weight from the historical effective-stat scaling proposal. The current party-level reference does not count equipment or passive effects directly.
 
-- **[Growth Split](Skill-List.md):** Canonical 70/30 primary/secondary stat split distributing each earned skill level's XP-cost-weighted permanent training contribution. A shared strength coefficient applies; 2-Handed has no extra growth multiplier.
+- **[Growth Split](Skill-List.md):** Canonical 70/30 primary/secondary stat split distributing each earned skill level's XP-cost-weighted permanent training contribution. A shared strength coefficient applies; Two-Handed has no extra growth multiplier.
 
 ## H
 
-- **[Hand Share XP](Skill-XP.md):** A provisional baseline, open to discussion and tuning, for distributing a qualifying weapon action's XP budget by equipped hands. Auto-attack budgets scale with attack interval; current dual-1H and fist/bare-hand configurations use five shares, and 2H uses three. Recipients and weights may change; distribution conserves each action's budget.
+- **[Hand Share XP](Skill-XP.md):** A provisional baseline, open to discussion and tuning, for distributing a qualifying weapon action's XP budget by equipped hands. Auto-attack budgets scale with attack interval; the draft gives two shares to weapons and one to the support skill. Recipients and weights may change; distribution conserves each action's budget.
 
 - **[Healer Threat Grace](Threat-&-Targeting.md):** A provisional 1–2 second window that delays enemy target switches caused by healing while healing threat accumulates normally. Show a visible UI indicator; trigger/refresh details remain open.
 

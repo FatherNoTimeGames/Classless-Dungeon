@@ -24,7 +24,7 @@ Recruits have no fixed classes. Equipment, learned abilities and stat investment
 
 **Confirmed training history.** Give comparable recruits the same total prior training budget. Vary when they completed eligible skill levels during their earlier character levels. Apply the [permanent growth rule](Core-Stats-&-Progression.md) using contributions earned by each level-up. Random timing alone must preserve the final training potential and skill levels.
 
-Use the actual weapons, support configuration and armor to determine relevant equipment skills. Include magic or utility practice when the starting role uses it. A sword-and-shield tank in Heavy Armor trains Sword, 1-Handed, Shield and Heavy Armor. Do not allocate random Axe XP just because an [Axe ability could work with a sword](Skill-XP.md#cross-compatible-ability-xp). This protects starting proficiency and keeps prior training useful.
+Use the actual weapons, support configuration and armor to determine relevant equipment skills. Include magic or utility practice when the starting role uses it. A sword-and-shield tank in Heavy Armor trains Sword, Shield and Heavy Armor. Do not allocate random Axe XP just because an [Axe ability could work with a sword](Skill-XP.md#cross-compatible-ability-xp). This protects starting proficiency and keeps prior training useful.
 
 **Provisional.** Leave recruits’ [Skill Points](Abilities-&-Spells.md) unspent so the player chooses their build. Budget size, allocation weights, timing variation and starting point credit remain open. A higher character level alone does not guarantee an affordable or eligible ability. Check that the starting kit can perform its role even if the player saves points.
 

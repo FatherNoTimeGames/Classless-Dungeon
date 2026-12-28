@@ -54,7 +54,7 @@ The listed Heavy midpoints total 64.5 AR; the displayed formula with Heavy skill
 
 **Permanent contribution rule agreed:** Each eligible combat-earned skill level contributes `growth_scale × completed_level_xp_cost / reference_xp_cost`, then splits that contribution through its canonical stat spread. Initially normalize against the common Level 1 → 2 XP cost. Contributions remain fractional and permanent; spending/rounding Skill Points does not affect them. Numerical growth strength and timing/pacing require testing, not a decision on whether the contribution is automatic.
 
-**2-Handed correction:** Remove the former 1.5x `accumulated_skill_bonus` compensation. It was intended to be superseded by Hand Share XP and was mistakenly retained as an active separate rule. It was never part of the share arithmetic: a 30-XP 2H Sword action remains Sword 20 / 2-Handed 10. No replacement equipment-specific growth multiplier is adopted; retain the old value only as retired design history.
+**Two-Handed correction:** Remove the former 1.5x `accumulated_skill_bonus` compensation. It was intended to be superseded by Hand Share XP and was mistakenly retained as an active separate rule. It was never part of the share arithmetic: a 30-XP 2H Sword action remains Sword 20 / Two-Handed 10. No replacement equipment-specific growth multiplier is adopted; retain the old value only as retired design history.
 
 **Reference arithmetic resolved; history retained:** [Core Stats & Progression](Core-Stats-&-Progression.md) now publishes the verified zero-training table. With base STR 8 and nine level-ups, the recurrence gives approximately 12.7635, the approximation 12.6918, and the historical table 13.1. With zero training contribution the two candidate growth formulas coincide. Level 1 uses starting stats and `t = level - 1` level-ups, without intermediate rounding. The old table and approximation remain explicitly historical/unverified; played-build histories and training coefficients still require specification.
 
@@ -204,7 +204,7 @@ The repository includes design documentation and the Recruitment Lab. The game i
 
 The original estimate was 27 skill catalog entries. See [current catalog coverage](Ability-Tag-Assignments.md) for counts after the Shield revision. Perception still has one unfilled Level 1 detection slot and its older Perception Level 2 entries also need review. Strong Strike still appears under both Sword and Bow. Distinguish authored entries, planning slots, and unique implementations when estimating work.
 
-**Inventory clarification:** Deduplicating Strong Strike gives 25 named skill-table abilities; adding universal Auto-Attack gives 26 distinct named catalog abilities. [Ability Tag Assignments](Ability-Tag-Assignments.md) covers all 26 plus the unfilled Perception starting slot. Named later concepts are tracked separately and do not count as complete abilities.
+See [current ability coverage](Ability-Tag-Assignments.md) for the shared attack count and unassigned candidates.
 
 **Source pages:** `Prototypes.md`, `Ability-List.md`.
 
@@ -317,7 +317,7 @@ Encyclopedia progress grants a small, bounded material-gain benefit, with most v
 
 ## Telegraph Invariance — Remaining Interaction Review
 
-No skill or other mechanic modifies telegraphs. Intel and knowledge progression cannot change their live presentation. Existing cast-time and 2-Handed AoE-radius modifiers need reconciliation with truthful attack indicators; do not silently alter those existing mechanics or display inaccurate telegraphs. See [Combat Feedback](Combat-Feedback.md), [Skill List](Skill-List.md), and [Affixes & Modularity](Affixes-&-Modularity.md).
+No skill or other mechanic modifies telegraphs. Intel and knowledge progression cannot change their live presentation. Existing cast-time and Two-Handed AoE-radius modifiers need reconciliation with truthful attack indicators; do not silently alter those existing mechanics or display inaccurate telegraphs. See [Combat Feedback](Combat-Feedback.md), [Skill List](Skill-List.md), and [Affixes & Modularity](Affixes-&-Modularity.md).
 
 ## Dungeon and Mission Open Work
 

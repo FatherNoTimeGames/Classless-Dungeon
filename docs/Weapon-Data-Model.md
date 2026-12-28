@@ -9,7 +9,7 @@ This page defines the authored properties of every weapon item. Weapons are the 
 Every weapon item carries the following authored fields:
 
 - **Weapon Type:** Determines which Weapon Skill levels on use (e.g., Sword, Dagger, Bow, Club, Staff). See [Skill List](Skill-List.md).
-- **Use Case:** 1-Handed or 2-Handed. Determines which Support Skills level concurrently.
+- **Use Case:** 1H or 2H. The full loadout determines the [support skill](Skill-List.md#support-skills).
 - **Base Damage Range:** The raw damage window before stat scaling (e.g., 10–15). Authored per item. Starting points below.
 - **Damage Type Split:** The percentage breakdown of physical and/or magical damage types (e.g., 70% Slash / 30% Pierce, or 70% Blunt / 30% Magic). Resolved via Split Calculation (see [Combat Resolution](Combat-Resolution.md)). A weapon may deal magical damage on auto-attack, but auto-attacks never apply status effects.
 - **Stat Scaling Profile:** A 70/30 split determining which stats drive damage. Defaults to the weapon type's canonical split from [Skill List](Skill-List.md), but individual items may deviate. Every weapon always uses a 70/30 stat scaling profile; only which stats occupy the 70 and 30 slots may vary.
@@ -40,7 +40,7 @@ Damage type split is separate from stat scaling split. For example, a Club may s
 | Bow | 70 DEX / 30 STR | 100% Pierce | Sustained ranged physical weapon. |
 | Crossbow | 70 DEX / 30 AGI | 100% Pierce | Burst ranged physical weapon. |
 | Throwing | 70 DEX / 30 LCK | Pierce/Blunt or authored physical split | Ranged physical weapon. LCK scaling does not make it magical. |
-| Wand | 70 INT / 30 WIS | 100% Magic | 1-Handed ranged magic filler. |
+| Wand | 70 INT / 30 WIS | 100% Magic | 1H ranged magic filler. |
 
 ### Caster equipment variants
 
@@ -109,7 +109,7 @@ Individual items may deviate (e.g., a "Swift Rapier" at 0.7s, a "Colossal Maul" 
 | Polearm/Spear | 12–18 | Reach |
 | Staff | 10–16 | 100% Magic default; spells do the real damage; monk-style physical effects come from abilities |
 | Crossbow | 18–26 | Burst ranged; slow |
-| Greatsword (2H) | 18–26 | Slow, big per-hit; 2H skill adds 10–15% on top |
+| Greatsword (2H) | 18–26 | Slow, big per-hit; Two-Handed adds 10–15% on top |
 | Wand | 6–10 | Caster filler; 100% Magic; intentionally low DPS compared to spells |
 
 ## Auto-Attack Simulation Rules
@@ -138,9 +138,9 @@ Every unit has a default **Auto-Attack** using their equipped weapon, or the Una
 - Auto-attacks cost 0 Stamina and 0 Mana.
 - Qualifying auto-attacks award interval-normalized XP per action, distributed by equipped hands, including Unarmed/Fists. Executed attacks that miss through hit/evasion resolution still earn XP; failed or cancelled actions do not. See [Skills & Proficiencies](Skills-&-Proficiencies.md). No encounter-wide contribution threshold applies.
 
-## 2-Handed Interaction
+## Two-Handed Interaction
 
-The 2-Handed Support Skill grants a **10–15% damage bonus** on top of the weapon's normalized base damage. This is a modest per-swing increase; the greatsword's primary identity is its slow auto-attack speed and big base damage range, not a large multiplier. The 2H bonus stacks with ability multipliers (e.g., Strong Strike's 1.2×).
+The Two-Handed Support Skill grants a **10–15% damage bonus** on top of the weapon's normalized base damage. This is a modest per-swing increase; the greatsword's primary identity is its slow auto-attack speed and big base damage range, not a large multiplier. The 2H bonus stacks with ability multipliers (e.g., Strong Strike's 1.2×).
 
 ## Spell Damage Scaling (Boundary Note)
 

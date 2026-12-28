@@ -42,20 +42,20 @@ Strong Strike now uses normal equipped-hand routing; its former weapon-only exce
 
 ### Hand Share XP
 
-**Confirmed pacing goal.** At comparable qualifying practice, two Swords and a two-handed Sword should advance Sword at similar rates. **Confirmed support goal.** At comparable sustained use, both 1-Handed and Dual Wield should reach mastery around the time 2-Handed does for a greatsword user. Compare ordinary attacks and activated weapon abilities together. Extra support skills come with the equipment and should not penalize specialization. Deliberately practicing different weapon families can spread that progress. Under the draft below, two Swords receive 12 Sword XP per 30 while a two-handed Sword receives 20. This misses the goal. The replacement weights and how to achieve support parity remain open. Check total Skill Point credit and permanent growth before accepting a solution.
+**Confirmed pacing goal.** At comparable qualifying practice, two Swords and a greatsword should advance Sword at similar rates. Dual Wield and Two-Handed should also reach mastery at similar times. Mixing weapon families divides weapon practice. See [support skills](Skill-List.md#support-skills).
 
-**Status: PROVISIONAL BASELINE — open to discussion and tuning.** This applies to the entire hand-share system, including recipient selection, multiplicities, and allocation weights. The examples below are the current working baseline, not locked design. Any revised allocation must conserve the action's total XP budget.
+**Provisional weights.** Divide a qualifying weapon award into two weapon shares and one support share. A single family receives both weapon shares. Each row below spends the entire 30 XP example budget. Spell routing and which actions train Focus remain open.
 
-| Equipment configuration | XP recipients and multiplicities | Allocation |
+| Equipment | Weapon XP | Support XP |
 | --- | --- | --- |
-| 1H Axe + 1H Sword | Axe ×1, Sword ×1, Dual Wield ×1, 1-Handed ×2 | Five shares: each share receives `X / 5`; 1-Handed receives `2X / 5` in total. |
-| 2H Sword | Sword ×2, 2-Handed ×1 | Provisional three-share baseline: Sword receives `2X / 3`; 2-Handed receives `X / 3`. |
-| Fist weapon + empty off-hand | Unarmed/Fists ×2, 1-Handed ×2, Fencer ×1 | Five shares: Unarmed/Fists `2X / 5`, 1-Handed `2X / 5`, Fencer `X / 5`. |
-| Both hands empty | Unarmed/Fists ×2, 1-Handed ×2, Dual Wield ×1 | Five shares: Unarmed/Fists `2X / 5`, 1-Handed `2X / 5`, Dual Wield `X / 5`. |
-
-For example, an Axe/Sword action awarding 30 XP gives Axe 6, Sword 6, Dual Wield 6, and 1-Handed 12. The total is 30 XP. A fist-weapon/empty-hand action gives Unarmed/Fists 12, 1-Handed 12, and Fencer 6; bare hands give the same first two allocations and Dual Wield 6.
-
-**Provisional 2H allocation — open to discussion and tuning:** The current baseline honors both weapon-hand shares and divides by **three**, so a 30-XP action gives Sword **20 XP** and 2-Handed **10 XP**. The relative weapon/support weighting may change after discussion or playtesting. Any revised allocation must still preserve the 30-XP total. This corrects the earlier `XP / 2` shorthand without locking the 2:1 ratio.
+| Greatsword | Sword 20 | Two-Handed 10 |
+| Two swords | Sword 20 | Dual Wield 10 |
+| Axe and sword | Axe 10, Sword 10 | Dual Wield 10 |
+| Sword and shield | Sword 20 | Shield 10 |
+| Sword and Focus | Sword 20 | Focus 10 |
+| Sword and empty off-hand | Sword 20 | Fencer 10 |
+| Fist weapon and empty off-hand | Unarmed/Fists 20 | Fencer 10 |
+| Both hands empty | Unarmed/Fists 20 | Dual Wield 10 |
 
 For any specified configuration, calculate:
 
@@ -112,7 +112,7 @@ Readying a pending modifier does not yet grant XP. Once an eligible modified att
 
 Both qualifying weapon budgets use the normal hand shares for the executed action's equipment. There is no special Strong Strike XP multiplier and no weapon-only routing exception. Awarding a separate activated action is not duplicating the auto-attack award; never award either budget twice or pay an extra activation award when readiness occurred.
 
-**Illustration only:** If an auto-attack awards 6 XP and the common GCD award is 9 XP, a Strong Strike consumed by a 2H Sword auto-attack awards 15 in total: Sword 10 and 2-Handed 5. The attack contributes Sword 4 / 2-Handed 2; the modifier contributes Sword 6 / 2-Handed 3. These are examples, not selected tuning values.
+**Illustration only:** If an auto-attack awards 6 XP and the common GCD award is 9 XP, a Strong Strike consumed by a 2H Sword auto-attack awards 15 in total: Sword 10 and Two-Handed 5. The attack contributes Sword 4 / Two-Handed 2; the modifier contributes Sword 6 / Two-Handed 3. These are examples, not selected tuning values.
 
 Unused, overwritten/repeated without consumption, or explicitly cancelled modifiers earn no modifier XP. Stun pauses the pending state and does not itself consume it or grant XP. Execution is the swing/projectile release boundary, not later damage arrival; an executed attack remains eligible under the existing miss/mitigation rules. If execution is blocked by target/range/resource legality, neither an unexecuted attack nor its unconsumed modifier earns XP. [Combat Timing & Actions](Combat-Timing-&-Actions.md) owns the one-pending, reservation, and delayed personal-cooldown lifecycle.
 
@@ -150,7 +150,7 @@ Exact useful-effect tests for support/utility actions and the combined rate from
 ## Progression and Feedback
 
 - **Capped skills:** The existing rule that capped skills drop out and redistribute their share is retained in principle. Its exact interaction with weighted shares and all-capped configurations needs definition under the per-action model.
-- **Permanent growth:** Qualifying earned skill levels grant XP-cost-weighted training contributions through their canonical Growth Splits; see [Core Stats & Progression](Core-Stats-&-Progression.md). The former 1.5x 2-Handed growth bonus is removed. It was not included in the share calculations above: a 30-XP 2H Sword action remains Sword 20 / 2-Handed 10. Do not apply shares again to permanent growth after allocating skill XP.
+- **Permanent growth:** Qualifying earned skill levels grant XP-cost-weighted training contributions through their canonical Growth Splits; see [Core Stats & Progression](Core-Stats-&-Progression.md). The former 1.5x Two-Handed growth bonus is removed. It was not included in the share calculations above: a 30-XP 2H Sword action remains Sword 20 / Two-Handed 10. Do not apply shares again to permanent growth after allocating skill XP.
 - **No manual XP exclusion toggle:** Manual XP-exclusion controls are not supported. Eligibility and equipment determine the recipients; capped-skill exceptions are explicit.
 - **Transparency:** Each awarded action should be inspectable by total XP and recipient allocation. An encounter summary can aggregate those awards; it does not create a second XP budget.
 - **Retired encounter gate:** The old encounter-wide 15% output / three-use contribution threshold and end-of-encounter forfeiture rules are superseded by the per-action model. Any future anti-farming or meaningful-action restrictions need explicit authoring rather than silently restoring that encounter gate.
@@ -161,7 +161,7 @@ Exact useful-effect tests for support/utility actions and the combined rate from
 
 - Tune the small armor budget and define empty-slot handling, useful-effect tests, combined action rates, and capped-skill behavior. The role-neutral rule, 2/2/1/1/1 XP weights, and exclusion of type-specific/defensive bonuses are agreed. Mastery uses matching coverage weights; numerical strength and partial-suit handling remain separate work; see E05/E14 in [Open Questions](Open-Questions.md).
 - Implement the agreed role-separated tag/Inspector authoring approach; exact schema names, requirements syntax, and validation remain to be specified.
-- Specify Shield/Focus and other hand configurations not covered by the confirmed examples.
+- Test the Shield and Focus allocations and specify remaining hand configurations.
 - Define XP events and allocation for Magic and Utility skills, including their relationship to other action budgets.
 - Define one XP-bearing action for dual strikes, multi-hit attacks, periodic ticks, and triggered counter-attacks to prevent accidental duplicate awards. Completed attacks that miss through hit/evasion resolution still qualify for XP.
 - Define rounding/remainders and maximum-level redistribution while preserving the intended action budget.

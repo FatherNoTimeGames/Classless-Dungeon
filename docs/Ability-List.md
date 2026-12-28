@@ -34,7 +34,7 @@ This page catalogs the executable Abilities and Spells available to characters. 
 
 ## V1 Prototype Abilities
 
-These are prototype test placements. Skirmisher’s Cut, Bulwark Slam, Bellow and Tumble remain available for testing. In [full-game progression](Abilities-&-Spells.md#discovery--default-spells) they are purchase candidates with thresholds to be assigned. Sword and Bow reference the same Strong Strike. See [full character skill progression](Abilities-&-Spells.md#threshold-choice-structure) for the purchase count. Perception’s starter is still open.
+These are prototype test placements. Bulwark Slam, Bellow and Tumble remain available for testing. In [full-game progression](Abilities-&-Spells.md#discovery--default-spells) they are purchase candidates with thresholds to be assigned. Sword and Bow reference the same Strong Strike. See [full character skill progression](Abilities-&-Spells.md#threshold-choice-structure) for the purchase count. Perception’s starter is still open.
 
 The following abilities are specified for the V1 Prototype to test the core combat math, resource systems, threat mechanics, periodic effects, stealth, and auto-attack behavior. Resource costs are calibrated against the Level 1 baseline pools (100 Stamina; ~80 Mana).
 
@@ -60,13 +60,15 @@ The following abilities are specified for the V1 Prototype to test the core comb
 | Level 2 Choice A - Piercing Volley (Active) | (25 Stamina) Fires 3 arrows in a cone. Each arrow deals Pierce damage. |
 | Level 2 Choice B - Hawk Eye (Passive) | Increases Accuracy and Critical Strike Chance with Bows by 10%. |
 
-### 3. 1-Handed (Support)
+### 3. Unassigned ability candidates
+
+**Open.** The former [1-Handed proficiency](Skill-List.md#support-skills) has been retired. Preserve these concepts for review. Their discovery skills, purchase tiers and inclusion in V1 are undecided.
 
 | Unlock / choice and ability | Cost and behavior |
 | --- | --- |
-| V1 test access - Skirmisher's Cut (Active) | (8 Stamina) Low-cost attack. Triggers a reduced Global Cooldown (0.8s). |
-| Level 2 Choice A - Riposte (Active) | (20 Stamina) Enters a defensive stance for 1.5s. If hit, fully mitigates damage and triggers an automatic counter-attack. |
-| Level 2 Choice B - Fluid Motion (Passive) | Reduces the Stamina cost of all 1-Handed martial abilities by 15%. |
+| Candidate - Skirmisher's Cut (Active) | (8 Stamina) Low-cost attack. Triggers a reduced Global Cooldown (0.8s). |
+| Candidate - Riposte (Active) | (20 Stamina) Enters a defensive stance for 1.5s. If hit, fully mitigates damage and triggers an automatic counter-attack. |
+| Candidate - Fluid Motion (Passive) | Reduces the Stamina cost of all one-handed martial abilities by 15%. |
 
 ### 4. Shield (Support)
 
