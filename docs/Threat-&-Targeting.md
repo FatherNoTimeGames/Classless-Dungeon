@@ -8,6 +8,8 @@ This page owns threat generation, target selection, Sticky Aggro, healing grace,
 
 **Confirmed direction.** Give tanks time to manage enemy attention. Build routine protection into passive defenses and actions a tank already uses to manage threat or control enemies. Avoid defensive buffs that players or companion Directives must refresh on cooldown. Preserve distinct emergency buttons for dangerous moments.
 
+**Balance hypothesis.** Pursuing all three [raised defensive caps](Abilities-&-Spells.md#defensive-masteries) should make sustained threat harder to maintain as equipment and Ability Points go toward survival. Test the opportunity cost before considering any extra rules. Compare a specialist and a tank pursuing all three at the same gear quality and point budget against the same party damage. Track target losses after forced targeting ends on a boss and across a pack. Include counterattack damage from [Parry Mastery](Ability-List.md) and lower healing threat when the tank takes less damage.
+
 **Provisional.** Consider at most one dedicated emergency defense per relevant skill tree. Some trees may have none. Review the combined options available to a classless character before setting a limit. [Fortify](Ability-List.md#5-heavy-armor-armor) is a candidate. Exact distribution, stacking and cooldowns remain open.
 
 ## Early threat access
