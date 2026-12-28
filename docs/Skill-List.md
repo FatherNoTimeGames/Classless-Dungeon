@@ -47,6 +47,12 @@ Support skills govern *how* a weapon is wielded. Their XP is allocated alongside
 | Dual Wield | 70 DEX / 30 AGI | Levels when wielding two 1H weapons. Grants guaranteed off-hand strikes but applies a scaling damage penalty per hit. |  |
 | 2-Handed | 70 STR / 30 VIT | Levels when wielding a 2H weapon. Grants a 10–15% damage bonus on top of normalized base damage, increases AoE weapon ability radius, and generates extra Threat. | Uses the shared permanent-growth rule; no extra growth multiplier. |
 
+### Fencer and Focus
+
+**Confirmed.** Fencer requires an empty off-hand. Equipping a Shield or Focus disables Fencer’s inherent benefits. A Focus supports magic, including hybrids that pair a one-handed melee weapon with spellcasting. The hybrid trades Fencer’s free-hand bonuses for magical support. Physical off-hand accessories are outside the Focus design.
+
+[Learned abilities](Skills-&-Proficiencies.md) still use their individual requirements. Check [off-hand balance](Tuning-&-Validation.md#off-hand-comparison) as gear improves.
+
 ### Hand Share XP Reference
 
 See [Skill XP](Skill-XP.md) for the provisional hand-share allocations, effective-interval auto-attack awards, action eligibility, and equipped-weapon routing. The entire hand-share model remains open to discussion and tuning. The former 2-Handed growth compensation is removed; the listed share calculations never included it.

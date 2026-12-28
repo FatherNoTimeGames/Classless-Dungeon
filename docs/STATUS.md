@@ -8,6 +8,7 @@ The first playable is awaiting scope approval. No Godot implementation yet.
 
 - **Confirmed.** [Combat direction](Design-Principles.md) follows the experience of playing one role in a dungeon party. [Direct control](Classless-Characters.md) stays with the character chosen in the Hub. [Companions](Tactical-Directives.md) run Directive presets from [recruitment](Classless-Characters.md), with matching basic gear. The same rules become editable in V2.
 - **Equipment.** [Caster variants](Weapon-Data-Model.md) give support builds a ranged Wand option and place Scepters in the melee mace family. Exact item values and recruit availability remain open.
+- **Confirmed.** [Fencer requires a free off-hand](Skill-List.md#fencer-and-focus). A magical Focus supports melee casters. [Balance across gear tiers](Tuning-&-Validation.md#off-hand-comparison) remains untested.
 - **Next decision.** Choose permanent growth for the new [Focus support skill](Skill-List.md#support-skills). [INT-oriented Staves](Weapon-Data-Model.md#caster-equipment-variants) are confirmed. Monk variants are deferred.
 - **Then** define healer positioning and loadouts for the [five starting roles with controlled variation](Classless-Characters.md). Then settle the [first encounter](Prototypes.md) and review [ability specifications](Ability-Tag-Assignments.md) before building.
 - **Provisional.** The [global cooldown](Combat-Timing-&-Actions.md) remains 1.2 seconds pending discussion. Compare pacing while playing a single character.

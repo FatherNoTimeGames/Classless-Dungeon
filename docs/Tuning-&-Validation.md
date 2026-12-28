@@ -19,6 +19,10 @@ This page owns reference builds, pacing targets, upgrade feel, headroom audits, 
 - **Crit Frequency:** A dedicated LCK build reaches ~60–75% crit frequency in the late game, making the sacrifice of flat damage mathematically and visually worthwhile.
 - **Resource Flow (Sustain vs. Burst):** A WIS-focused support sustains its casting rotation ~90% of a fight due to high mana regeneration. An INT-focused burst caster sustains its rotation ~40% of the time.
 
+### Off-hand comparison
+
+**Planned test.** Compare [Fencer and Focus](Skill-List.md#fencer-and-focus) with Shield and Dual Wield at early and late gear tiers. Keep the main weapon, encounter and training budget comparable. Include a melee caster that regularly spends Mana and a duelist that relies on mobility and parries. Track survival, damage, spell uptime and whether the empty hand stays competitive as equipped alternatives gain affixes. Flag bonuses that become worthless at Dodge or Crit caps. No tuning values selected.
+
 ## Tuning Protocol
 
 ### Skill Point Reward Draft — Planned Validation
