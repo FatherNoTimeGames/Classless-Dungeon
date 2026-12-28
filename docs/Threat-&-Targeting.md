@@ -4,6 +4,12 @@
 
 This page owns threat generation, target selection, Sticky Aggro, healing grace, and leashing.
 
+## Early threat access
+
+**Working direction.** Offer at least one early purchasable way to draw or hold threat in every weapon skill, including ranged weapons. Consider selected magic schools where appropriate. This lets evasive, magical and hybrid tanks develop without mandatory Shield training. An increase to threat generation alone may fail to recover an enemy already attacking the healer.
+
+**Open.** Define which options recover a target immediately, how much behavior can be shared, and which [purchase pair](Abilities-&-Spells.md#threshold-choice-structure) contains each option. Test the [tutorial](Classless-Characters.md#opening-party-progression) with a fresh tank and an experienced hire. Verify point affordability, skill eligibility and how a preset behaves if the player declines the recommendation.
+
 ## Threat & Aggro
 
 Threat is the combat system's targeting pressure layer. It is exposed to [Tactical Directives](Tactical-Directives.md) and enemy behavior.
