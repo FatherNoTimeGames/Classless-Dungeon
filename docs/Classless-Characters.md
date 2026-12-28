@@ -26,7 +26,7 @@ Recruits have no fixed classes. Equipment, learned abilities and stat investment
 
 Use the actual weapons, support configuration and armor to determine relevant equipment skills. Include magic or utility practice when the starting role uses it. A sword-and-shield tank in Heavy Armor trains Sword, Shield and Heavy Armor. Do not allocate random Axe XP just because an [Axe ability could work with a sword](Skill-XP.md#cross-compatible-ability-xp). This protects starting proficiency and keeps prior training useful.
 
-**Provisional.** Leave recruits’ [Skill Points](Abilities-&-Spells.md) unspent so the player chooses their build. Budget size, allocation weights, timing variation and starting point credit remain open. A higher character level alone does not guarantee an affordable or eligible ability. Check that the starting kit can perform its role even if the player saves points.
+**Provisional.** Leave recruits’ [Ability Points](Abilities-&-Spells.md) unspent so the player chooses their build. Budget size, allocation weights, timing variation and starting point credit remain open. A higher character level alone does not guarantee an affordable or eligible ability. Check that the starting kit can perform its role even if the player saves points.
 
 ## Opening party progression
 
@@ -85,7 +85,7 @@ Acquired equipment has no character-level, attribute, or proficiency equip gates
 
 The five-character limit applies to the active party, not the total roster. Having one or more benched characters is an expected way to maintain alternative builds, use Hub training, and cover treatment absences. Developing a small, flexible roster fits the game; building a large army or repeatedly replacing veterans remains outside its focus. No exact total roster cap or required bench size is selected.
 
-Characters retain their training when changing builds. See [Skill Point refunds](Abilities-&-Spells.md#skill-point-refunds) for individual purchases and full resets at the Hub.
+Characters retain their training when changing builds. See [Ability Point refunds](Abilities-&-Spells.md#ability-point-refunds) for individual purchases and full resets at the Hub.
 
 Benched characters can use the existing Training Grounds rules in [Hub & Persistence](Hub-&-Persistence.md). Treatment cancellation resets unfinished treatment progress under [Recovery & Injuries](Recovery-&-Injuries.md), so reserves can also provide flexibility while another character completes care.
 

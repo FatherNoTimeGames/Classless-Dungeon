@@ -2,9 +2,9 @@
 
 # Skill List
 
-This page catalogs trainable character and player-owned skills in **Classless Dungeon**. Character skills represent foundational training in a weapon type, support stance, armor type, magic school, or utility discipline. They level through combat or field use, grant character benefits, and provide permanent `accumulated_skill_bonus` growth to linked stats. Player-owned skills are listed separately and have independent progression rules.
+This page catalogs trainable character and player-owned skills in **Classless Dungeon**. Character skills represent foundational training in a weapon type, support stance, armor type, magic school, or utility discipline. They level through combat or field use, grant character benefits, and when eligible provide permanent `accumulated_skill_bonus` growth to linked stats. Player-owned skills are listed separately and have independent progression rules.
 
-Character skills use a **70/30 primary/secondary Growth Split**, feeding `accumulated_skill_bonus`. For weapon skills, this split determines growth and describes the most common damage-scaling profile for that weapon type. Actual weapon damage uses the equipped item's authored 70/30 profile. Most items should follow their type's common profile; deviations should be rare so the weapon type remains readable and its growth supports its usual damage scaling.
+Character skills with stat growth use a **70/30 primary/secondary Growth Split**, feeding `accumulated_skill_bonus`. For weapon skills, this split determines growth and describes the most common damage-scaling profile for that weapon type. Actual weapon damage uses the equipped item's authored 70/30 profile. Most items should follow their type's common profile; deviations should be rare so the weapon type remains readable and its growth supports its usual damage scaling.
 
 For **magic schools**, the skill's split directly determines both stat-growth contributions and spell damage scaling, independently of the equipped weapon's profile. Light Magic damage therefore uses 70 WIS / 30 INT; this includes every Light healing ability when it deals Holy damage to undead. Ability data still supplies magnitude and coefficients. Explicit stat-replacement effects, such as Blood Magic's planned Bleed-scaling ability, require separate authoring. Armor, support, and utility splits retain their growth role; their individual effects need explicit authoring. See [Core Stats & Progression](Core-Stats-&-Progression.md), [Weapon Data Model](Weapon-Data-Model.md), and [Healing & Undead](Healing-&-Undead.md).
 
@@ -100,7 +100,9 @@ Non-combat, tactical, or field-support skills that manipulate the battlefield, i
 
 ### Possible additional skills
 
-**Open concepts.** Consider Anatomy skills trained by attacking the corresponding enemy type, plus Leadership and Logistics. Decide ownership, qualifying events, point credit and growth effects before adding them to the simulation. Multiple skills may train during one action. Check whether additional practice accelerates [point income](Abilities-&-Spells.md#skill-points). Perception and Stealth are already character skills. Cartography remains player-owned.
+**Candidate.** Anatomy could advance through attacks against a particular enemy family and grant an [automatic passive bonus](Abilities-&-Spells.md#threshold-choice-structure) against that family. No separate abilities need to be authored. Enemy groupings, qualifying events, bonus, limits and permanent growth eligibility remain open. Check that concurrent training does not unintentionally multiply stat growth.
+
+**Open concepts.** Leadership and Logistics need ownership and practice rules before inclusion. Perception and Stealth are already character skills. Cartography remains player-owned.
 
 ## Player-Owned Skills
 

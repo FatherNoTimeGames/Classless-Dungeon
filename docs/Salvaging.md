@@ -23,7 +23,7 @@ Salvaging is available in the Hub and between fights during a dungeon expedition
 
 Salvaging abilities are player-level meta progression passives. They unlock recovery capabilities or modify the salvage process; they are not combat casts and do not occupy character hotbar or Tactical Directive slots.
 
-Keeping a shell or extracting blocks is an inventory operation enabled by the relevant passive. Selecting recovery outputs does not turn the passive into an activated character ability. Use paired threshold choices purchased from the player's general-use Skill Point pool, following [Abilities & Spells](Abilities-&-Spells.md). Both options remain learnable. Exact passive names, pairs, thresholds, values, costs, and point income remain open.
+Keeping a shell or extracting blocks is an inventory operation enabled by the relevant passive. Selecting recovery outputs does not turn the passive into an activated character ability. Use paired threshold choices purchased from the player's general-use Ability Point pool, following [Abilities & Spells](Abilities-&-Spells.md). Both options remain learnable. Exact passive names, pairs, thresholds, values, costs, and point income remain open.
 
 ## Item Analysis and Recipe Discovery
 
@@ -84,7 +84,7 @@ batch_salvaging_xp = sum(salvaging_xp_for_source_item(item) for each qualifying 
 - Define analysis triggers, recipe-discovery granularity, thresholds, and repeat-item discovery rules.
 - Choose combinations of scraps, retained shells, and extracted blocks; reconcile them with crafting costs and tier-based salvage yields.
 - Define equipped-item handling and a lightweight inventory workflow within the confirmed Hub/between-fights access rule.
-- Define passive pairs, thresholds, costs, and the player's Skill Point income under the shared purchase model.
+- Define passive pairs, thresholds, costs, and the player's Ability Point income under the shared purchase model.
 - Assign advanced shell/block recovery to prototype milestones; basic prototype scope is agreed below.
 
 ## Prototype Scope

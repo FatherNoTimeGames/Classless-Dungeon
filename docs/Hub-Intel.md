@@ -15,9 +15,9 @@ Hub Intel provides pre-expedition information for dungeon and mission planning. 
 
 ## Intel Passive Choices
 
-Intel follows the paired threshold-choice direction in [Abilities & Spells](Abilities-&-Spells.md) where practical. Abilities become available in pairs and are purchased with the relevant owner's general-use Skill Points. Purchasing one does not permanently exclude the other. Intel remains Hub-side; its exact progression owner and leveling method are not yet assigned.
+Intel follows the paired threshold-choice direction in [Abilities & Spells](Abilities-&-Spells.md) where practical. Abilities become available in pairs and are purchased with the relevant owner's general-use Ability Points. Purchasing one does not permanently exclude the other. Intel remains Hub-side; its exact progression owner and leveling method are not yet assigned.
 
-The first enemy-focused pair is Attack Types versus a combined Weaknesses/Resistances profile. Weaknesses and Resistances stay bundled. Later pairs, numeric thresholds, XP source, point income/costs, and any respec rules remain open. Reconcile Skill Point purchases with the existing Gold upgrade step without assuming that either replaces the other.
+The first enemy-focused pair is Attack Types versus a combined Weaknesses/Resistances profile. Weaknesses and Resistances stay bundled. Later pairs, numeric thresholds, XP source, point income/costs, and any respec rules remain open. Reconcile Ability Point purchases with the existing Gold upgrade step without assuming that either replaces the other.
 
 ## Open Work
 

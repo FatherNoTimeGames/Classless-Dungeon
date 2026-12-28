@@ -144,7 +144,7 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 - **[Skill](Skills-&-Proficiencies.md):** Progression owned by a character or the player. Character skills train weapon types, support stances, armor types, magic schools, or utility disciplines. Player-owned Salvaging and Cartography have separate progression rules and meta progression passives.
 
-- **[Skill Points](Abilities-&-Spells.md):** General-use ability-purchase currency within each owner's pool, previously called Ability Points. Character reward draft: completed qualifying skill-level XP cost / shared XP-per-point constant, with fractional credit carried per owner and whole points awarded on level-up. Requires testing; eligibility exceptions, player/Hub income, and final costs remain open. Owners do not share points, and purchases do not gate further skill XP.
+- **[Ability Points](Abilities-&-Spells.md#ability-points):** Characters earn these on character level gains and spend them on choices revealed by their skills. Each owner has a separate pool.
 
 - **[Skill XP Per Action](Skill-XP.md):** Each qualifying action produces an XP budget distributed to eligible skills. Weapon/support XP uses equipped-hand shares and conserves the total budget. This replaces the old end-of-encounter Skill XP Pool.
 
@@ -154,7 +154,7 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 - **[Stamina](Resources.md):** Resource consumed by physical/martial abilities. Baseline maximum: 100. Regenerates quickly.
 
-- **[Stat Growth](Core-Stats-&-Progression.md):** Working formula: (stat_base + accumulated_skill_bonus) ÷ (stat_current + 5). The skill term is permanent training potential, separate from spendable Skill Points. Contribution values require tuning; the earlier additive-outside formula is retained for comparison in the owner page.
+- **[Stat Growth](Core-Stats-&-Progression.md):** Working formula: (stat_base + accumulated_skill_bonus) ÷ (stat_current + 5). The skill term is permanent training potential, separate from spendable Ability Points. Contribution values require tuning; the earlier additive-outside formula is retained for comparison in the owner page.
 
 - **[Stealth](Stealth.md):** A targeting state that retains threat and suppresses auto-attacks. Existing source-attributed DoT ticks do not break the source's stealth; taking damage and new hostile actions can.
 

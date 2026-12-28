@@ -2,7 +2,7 @@
 
 # Ability List
 
-This page catalogs the executable Abilities and Spells available to characters. Skill thresholds reveal abilities for purchase with the character's general-use Skill Points, except for granted starting abilities. Choice A/B entries describe learning order, not permanent exclusion; both remain learnable. [Abilities & Spells](Abilities-&-Spells.md) owns the acquisition rules.
+This page catalogs the executable Abilities and Spells available to characters. Skill thresholds reveal abilities for purchase with the character's general-use Ability Points, except for granted starting abilities. Choice A/B entries describe learning order, not permanent exclusion; both remain learnable. [Abilities & Spells](Abilities-&-Spells.md) owns the acquisition rules.
 
 [Ability Tag Assignments](Ability-Tag-Assignments.md) maps existing abilities to role-separated metadata and records remaining authoring/review work. [Ability Tags & Authoring](Ability-Tags-&-Authoring.md) owns the vocabulary. A discovery skill does not automatically set equipment requirements or XP routing. "Guaranteed hit" bypasses hit/Dodge, Parry, and Block; the narrower `unavoidable` policy bypasses only hit/Dodge and requires explicit tooltip wording.
 

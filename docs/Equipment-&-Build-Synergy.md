@@ -16,7 +16,7 @@ This pillar defines how items are authored, how they plug into the combat math, 
 
 Any character can equip equipment the player has found or crafted without character-level, attribute, class, or proficiency thresholds. Physical slot/hand compatibility still applies. Equipping gear does not grant unlearned abilities or remove an action's weapon/setup requirements. Proficiency improves effectiveness rather than granting permission to equip.
 
-Shared equipment helps developing recruits close part of the general-level gap while veterans retain learned abilities, personal Skill Points, proficiency, and accumulated growth. Validate this catch-up effect alongside mixed-level party scaling; do not assume gear alone measures character mastery.
+Shared equipment helps developing recruits close part of the general-level gap while veterans retain learned abilities, personal Ability Points, proficiency, and accumulated growth. Validate this catch-up effect alongside mixed-level party scaling; do not assume gear alone measures character mastery.
 
 ## Related Pages
 

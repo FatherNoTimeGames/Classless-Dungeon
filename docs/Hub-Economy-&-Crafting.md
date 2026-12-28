@@ -80,10 +80,10 @@ The Hub has three static crafter NPCs: a **Blacksmith** (weapons and heavy armor
 - The player does not swap them out. Crafting does not remove recruits from the party roster.
 - Each crafter has a **Crafting Level** that increases every time the player uses them to forge a base, craft a block, or compose an item.
 - Crafting remains NPC-owned progression. It currently has no in-dungeon operation requiring player-skill ownership. Player-owned [Salvaging](Salvaging.md) supplies crafting resources and recovered components to this system.
-- Where practical, crafting skills use paired ability unlocks purchased with the crafter owner's general-use Skill Points, following [Abilities & Spells](Abilities-&-Spells.md). A crafter's points are separate from recruit and player pools. Point income, passive pairs, costs, and their relationship to existing crafting-level build permissions remain open; no new recipes or level gates are selected here.
+- Where practical, crafting skills use paired ability unlocks purchased with the crafter owner's general-use Ability Points, following [Abilities & Spells](Abilities-&-Spells.md). A crafter's points are separate from recruit and player pools. Point income, passive pairs, costs, and their relationship to existing crafting-level build permissions remain open; no new recipes or level gates are selected here.
 - Crafting Level gates production capabilities, alongside recipes and purchased skill abilities. Its exact mapping to component progression variants and composed-item quality remains open.
 - **Prior capability examples, retained for review:** Level 1 → T1/T2; Level 5 → T3; Level 10 → T4; Level 15 → T5. Earlier prose called these “bases and blocks,” conflating three axes. Empty shells remain T0 quality; affix cost classes remain Minor/Major; progression brackets determine magnitude. These examples do not define a new block class or a finalized capability table.
-- Exact thresholds and their relationship to paired Skill Point purchases remain tuning/design work. Crafter production gates are separate from character equip permission.
+- Exact thresholds and their relationship to paired Ability Point purchases remain tuning/design work. Crafter production gates are separate from character equip permission.
 - The three crafter specializations (Blacksmith / Tailor / Woodworker) are provisional. The exact split of which item types belong to which crafter will be finalized during Hub implementation.
 
 ### Why Crafting Matters

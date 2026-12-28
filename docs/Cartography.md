@@ -16,7 +16,7 @@ Cartography is a **player-owned skill** focused on passively clearing dungeon-ma
 
 Cartography directly unlocks Encyclopedia recording capabilities. Hub Intel upgrades control information available before a mission; purchasing Intel is not a requirement to record eligible discoveries. Cartography levels remain prerequisites for improving Intel.
 
-The following information groups preserve the working progression without imposing a fixed order on the first Intel purchases. Intel's first enemy-focused pair offers Attack Types versus combined Weaknesses/Resistances; both remain learnable. **These groups are not skill levels.** Cartography uses its own paired passive purchases from the player's Skill Point pool. Exact recording thresholds, Cartography pairs, later Intel pairs, and costs remain open; this table does not assign a single level to both early recording categories.
+The following information groups preserve the working progression without imposing a fixed order on the first Intel purchases. Intel's first enemy-focused pair offers Attack Types versus combined Weaknesses/Resistances; both remain learnable. **These groups are not skill levels.** Cartography uses its own paired passive purchases from the player's Ability Point pool. Exact recording thresholds, Cartography pairs, later Intel pairs, and costs remain open; this table does not assign a single level to both early recording categories.
 
 | Stage | Hub Intel presentation | Cartography / Encyclopedia capability |
 | --- | --- | --- |

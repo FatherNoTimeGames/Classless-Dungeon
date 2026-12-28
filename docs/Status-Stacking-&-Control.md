@@ -58,7 +58,7 @@ The base Mark Target ability grants its applying character the documented 10% da
 
 **Overlap:** Marks retain their source and duration independently. A personal mark benefits its own source; a party mark benefits the party. Each attacker can receive one personal contribution and one party contribution, added together: at current values, 10% personal + 10% party = 20%. Additional marks of the same type do not add further damage bonuses. Thus one character can supply the party mark while another supplies a personal mark and benefits from both.
 
-**Progression:** Keep Mark Target available early for prototype testing. In the final game, the personal ability belongs in mid progression and the party-wide upgrade in late progression of whichever skill ultimately owns it. The retained Level 2 Perception entry in [Ability List](Ability-List.md) is a prototype test placement. Exact skill assignment, thresholds, upgrade name, and Skill Point costs remain open, as do active-version switching and target-count limits.
+**Progression:** Keep Mark Target available early for prototype testing. In the final game, the personal ability belongs in mid progression and the party-wide upgrade in late progression of whichever skill ultimately owns it. The retained Level 2 Perception entry in [Ability List](Ability-List.md) is a prototype test placement. Exact skill assignment, thresholds, upgrade name, and Ability Point costs remain open, as do active-version switching and target-count limits.
 
 ## Remaining Decisions
 
