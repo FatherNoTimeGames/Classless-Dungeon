@@ -51,9 +51,10 @@ Count the [starting function](#discovery--default-spells) separately. Strong Str
 
 - Ability Points are **general-use per owner**: an owner can spend their pool across their own skills rather than maintaining a currency for each skill.
 - Each character has a separate pool. One character cannot spend another character's points. Player-owned skills use the player's pool; Hub crafting skill purchases use the relevant NPC owner's pool. Points are not shared across these owners.
-- **Open tuning.** Set the starting allowance, level-by-level awards, recruit initialization and the pace from endgame entry to the cap. Character level awards apply only to character pools. Player-owned and Hub skills retain separate income rules to be designed.
+- **Provisional character schedule.** Start with 3 Ability Points at level 1 and add 3 per subsequent character level. Total earned, including spent points, is `min(3 × character_level, 90)`. This gives 60 at level 20 and reaches the cap at level 30. The simple schedule approximates the endgame target without tying income to the skill catalog.
+- **Open tuning.** Review recruit initialization and the pace from endgame entry to the cap. Character level awards apply only to character pools. Player-owned and Hub skills retain separate income rules to be designed.
 - Learning an available ability or purchasing an upgrade costs Ability Points, except for explicitly granted starting abilities. Purchases encourage reading tooltips and weighing options.
-- The rate of point income relative to ability availability is **not determined**. Discovery determines eligibility. The point budget limits which eligible options a character can buy.
+- Test the award schedule against actual reveal timing. Discovery determines eligibility. The point budget limits which eligible options a character can buy.
 
 See [character XP and growth](Core-Stats-&-Progression.md#character-xp) for leveling and permanent training contributions. Award points once for each character level crossed, including when a single award grants several levels. Refunds return existing points without increasing the earned budget.
 

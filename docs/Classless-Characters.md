@@ -26,7 +26,7 @@ Recruits have no fixed classes. Equipment, learned abilities and stat investment
 
 Use the actual weapons, support configuration and armor to determine relevant equipment skills. Include magic or utility practice when the starting role uses it. A sword-and-shield tank in Heavy Armor trains Sword, Shield and Heavy Armor. Do not allocate random Axe XP just because an [Axe ability could work with a sword](Skill-XP.md#cross-compatible-ability-xp). This protects starting proficiency and keeps prior training useful.
 
-**Provisional.** Leave recruits’ [Ability Points](Abilities-&-Spells.md) unspent so the player chooses their build. Budget size, allocation weights, timing variation and starting point credit remain open. A higher character level alone does not guarantee an affordable or eligible ability. Check that the starting kit can perform its role even if the player saves points.
+**Provisional.** Leave recruits’ [Ability Points](Abilities-&-Spells.md) unspent so the player chooses their build. Training budget size, allocation weights, timing variation and initialization of higher-level hires under the [provisional schedule](Abilities-&-Spells.md#ability-points) remain open. A higher character level alone does not guarantee an affordable or eligible ability. Check that the starting kit can perform its role even if the player saves points.
 
 ## Opening party progression
 

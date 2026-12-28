@@ -102,7 +102,9 @@ Non-combat, tactical, or field-support skills that manipulate the battlefield, i
 
 **Candidate.** Anatomy could advance through attacks against a particular enemy family and grant an [automatic passive bonus](Abilities-&-Spells.md#threshold-choice-structure) against that family. No separate abilities need to be authored. Apply the [passive-only growth default](Core-Stats-&-Progression.md#permanent-training-contribution--agreed-rule). Enemy groupings, qualifying events, bonus and limits remain open.
 
-**Deferred.** Revisit Poison Resistance as a possible skill later. Leadership and Logistics illustrate potential catalog breadth only. Neither has an assigned mechanic or planned place in the roster.
+**Leadership — provisional idea for later discussion.** The [adventurer under direct control](Classless-Characters.md#direct-control--the-party) earns Leadership XP. Leadership grants small passive bonuses to the party. Issuing a companion order does not change who the player controls. Leave XP triggers, effects, bonus size and whether bonuses persist under another leader open. Check whether the incentive discourages switching characters between expeditions.
+
+**Deferred.** Revisit Poison Resistance as a possible skill later. Logistics illustrates potential catalog breadth only.
 
 **Existing skills.** Perception and Stealth are already character skills. Cartography remains player-owned.
 

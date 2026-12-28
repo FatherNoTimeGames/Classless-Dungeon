@@ -60,7 +60,7 @@ The listed Heavy midpoints total 64.5 AR; the displayed formula with Heavy skill
 
 **Confirmed.** [Ability Points](Abilities-&-Spells.md#ability-points) come from character levels. Skill levels determine eligibility for purchases or grant automatic benefits.
 
-**Remaining work.** Set starting points, character awards per level, recruit budgets and separate player and Hub income. Test affordability alongside reveal timing. Permanent growth still uses eligible completed skill-level XP costs. Tune its strength and resolve starting and idle-training treatment separately.
+**Remaining work.** Test the [provisional character award schedule](Abilities-&-Spells.md#ability-points). Review recruit initialization and separate player and Hub income. Test affordability alongside reveal timing. Permanent growth still uses eligible completed skill-level XP costs. Tune its strength and resolve starting and idle-training treatment separately.
 
 **Field-skill eligibility clarification:** Character-owned utility skills can involve field use, while permanent-growth text currently specifies combat-earned levels. Explicitly define growth eligibility for such earned levels, including Perception's environmental detection, rather than silently extending or excluding them. Player-owned skills still grant no character growth.
 

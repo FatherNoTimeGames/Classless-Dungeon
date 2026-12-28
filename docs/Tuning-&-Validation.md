@@ -49,6 +49,8 @@ Check when the first and last [ability pairs](Abilities-&-Spells.md#threshold-ch
 
 ### Ability Point validation
 
+- Check earned totals at levels 1, 20, 29, 30 and 31 against 3, 60, 87, 90 and 90. Include a jump across the cap with points already spent.
+
 - Compare two characters with the same starting budget and character level gains. Let one train additional skills in parallel. Their total [Ability Points](Abilities-&-Spells.md#ability-points) must match even when available abilities differ.
 - Advance several skills without a character level. Check that choices appear and automatic bonuses improve without awarding points. Test a character level with no skill advances, multiple character levels at once, the cap and save/load.
 - Check whether the first Shield pair is affordable when revealed, especially if Shield reaches level 2 before the character does. Check recruits at equivalent levels. Test the provisional entry and final budgets separately.
