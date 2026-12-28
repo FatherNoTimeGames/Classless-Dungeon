@@ -29,7 +29,7 @@ Use the [Recruitment Lab](../tools/recruitment-lab/README.md) to compare startin
 
 ### Mastery pacing
 
-Start Sword and Shield together and check that equal practice produces comparable mastery timing. Compare [shared and staggered reveals](Skills-&-Proficiencies.md#skill-caps-and-thresholds) on the same history. Record points available at each reveal and whether players change their purchases or simply wait for the next pair.
+Start Sword and Shield together and check that equal practice produces comparable mastery timing. Verify the [support-first schedule](Skills-&-Proficiencies.md#skill-caps-and-thresholds) at equal skill levels. Then swap shields for a second sword and confirm Dual Wield reveals use its own level. Record points available at each reveal and whether players change their purchases or simply wait for the next pair.
 
 Compare two Swords, a two-handed Sword and Sword plus Axe. First hold total weapon practice equal to isolate [allocation](Skill-XP.md#hand-share-xp). Then replay individual qualifying actions over equal combat time to test attack frequency and off-hand events. Track Sword and support mastery times separately. Compare auto-attacks alone, then add matched activated weapon actions, then vary rotations. Count each consumed modifier once alongside its attack. Test haste and off-hand strikes for duplicate awards. For recruit histories, derive practice from the individual’s qualifying actions in sequence, preserving the order of skill and character level gains. At endgame entry compare the character’s total earned point budget with the price of all ten choices in each tree, even if some remain hidden.
 
