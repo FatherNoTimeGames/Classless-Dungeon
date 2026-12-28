@@ -100,9 +100,11 @@ Non-combat, tactical, or field-support skills that manipulate the battlefield, i
 
 ### Possible additional skills
 
-**Candidate.** Anatomy could advance through attacks against a particular enemy family and grant an [automatic passive bonus](Abilities-&-Spells.md#threshold-choice-structure) against that family. No separate abilities need to be authored. Enemy groupings, qualifying events, bonus, limits and permanent growth eligibility remain open. Check that concurrent training does not unintentionally multiply stat growth.
+**Candidate.** Anatomy could advance through attacks against a particular enemy family and grant an [automatic passive bonus](Abilities-&-Spells.md#threshold-choice-structure) against that family. No separate abilities need to be authored. Apply the [passive-only growth default](Core-Stats-&-Progression.md#permanent-training-contribution--agreed-rule). Enemy groupings, qualifying events, bonus and limits remain open.
 
-**Open concepts.** Leadership and Logistics need ownership and practice rules before inclusion. Perception and Stealth are already character skills. Cartography remains player-owned.
+**Deferred.** Revisit Poison Resistance as a possible skill later. Leadership and Logistics illustrate potential catalog breadth only. Neither has an assigned mechanic or planned place in the roster.
+
+**Existing skills.** Perception and Stealth are already character skills. Cartography remains player-owned.
 
 ## Player-Owned Skills
 

@@ -60,6 +60,8 @@ Stat growth is directly influenced by a character's active skill investments. Eq
 
 ### Permanent Training Contribution — Agreed Rule
 
+**Confirmed default.** A passive-only skill grants its own automatic bonus and contributes zero to permanent attribute growth unless an exception is explicitly designed. This keeps parallel practice from multiplying growth as the skill catalog expands. A skill with a purchase tree remains eligible under its usual rules even if it offers passive abilities.
+
 Through the [skill soft cap](Skills-&-Proficiencies.md#skill-caps-and-thresholds), an eligible combat-earned skill level grants permanent growth potential **proportional to its incremental XP cost**, distributed through the skill's canonical Growth Split:
 
 ```text

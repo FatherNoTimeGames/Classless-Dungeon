@@ -10,6 +10,7 @@ The resource framework is extensible. Stamina and Mana are the initial types; ad
 
 ### Resource Checks
 
+- Ordinary movement costs no Stamina.
 - Abilities declare each required resource type and cost.
 - Insufficient spendable resources block the action; Stamina reserved by a pending modifier is unavailable to other abilities.
 - Communicate insufficiency through UI, audio, and the combat log.
