@@ -1,0 +1,89 @@
+'use strict'
+// Sensitivity study, not a live combat simulation. Run with node armor-study.cjs.
+const assert = require('node:assert/strict')
+const {templates, growth} = require('./dist/math.js')
+const splits = {
+  Sword:[.7,.3,0,0,0,0,0], Shield:[.3,0,.7,0,0,0,0],
+  TwoHanded:[.7,0,.3,0,0,0,0], Heavy:[.7,0,.3,0,0,0,0],
+  Medium:[0,0,.7,.3,0,0,0], Light:[0,0,0,.7,0,.3,0],
+  ReversedHeavy:[.3,0,.7,0,0,0,0]
+}
+// One completed level per trained skill immediately before each character gain.
+// Slope sets the incremental increase in cost in units of level 1 -> 2.
+function career({base=templates.Reference, level=20, support='TwoHanded', armor='Heavy',
+                 weight=1, k=.1, slope=.1, weaponOnly=false}) {
+  const current=base.slice(), bonus=base.map(()=>0)
+  for(let i=0;i<level-1;i++) {
+    const credit=k*(1+i*slope)
+    for(let j=0;j<base.length;j++) {
+      const extra=weaponOnly?0:splits[support][j]+weight*splits[armor][j]
+      bonus[j]+=credit*(splits.Sword[j]+extra)
+      current[j]+=(base[j]+bonus[j])/(current[j]+5)
+    }
+  }
+  return current
+}
+function damage([str,dex],base=22,strSlope=1) {
+  return base*(.7*(10+strSlope*(str-10))+.3*dex)/10
+}
+const percent=x=>(100*x).toFixed(2)+'%'
+function compare(opts, strSlope=1) {
+  const h=career(opts), l=career({...opts,armor:'Light'})
+  const base=opts.support==='Shield'?12.5:22
+  const a=damage(h,base,strSlope), b=damage(l,base,strSlope)
+  return [h[0],l[0],a,b].map(x=>x.toFixed(2)).concat(percent(a/b-1))
+}
+for(const base of Object.values(templates)){
+  for(const level of [1,5,10,20]){
+    const ref=growth({base,skill:'Sword',plan:'Single',rate:1},level,.1).at(-1)
+    assert.deepEqual(career({base,level,slope:0,weaponOnly:true}),ref)
+    assert.deepEqual(career({base,level,weight:0}),career({base,level,weight:0,armor:'Light'}))
+  }
+}
+assert.equal(damage([20,10],20),34)
+assert.equal(damage([25,10],20),41)
+console.log('Heavy / Light STR, raw hit and premium')
+for(const support of ['TwoHanded','Shield']){
+  for(const options of [{level:5},{level:10},{level:20},{weight:.5},{weight:.25},
+       {armor:'ReversedHeavy'},{slope:0},{slope:.2},{k:.05},{k:.2}]){
+    console.log(support,options,...compare({support,...options}))
+  }
+  console.log(support,'half STR slope around pivot 10',...compare({support},.5))
+}
+for(const weight of [1,.5,.25]){
+  const premiums=[]
+  for(let str=3;str<=10;str++) for(let dex=3;dex<=10;dex++){
+    const base=[str,dex,7,9,3,4,5]
+    const hit=armor=>damage(career({base,weight,armor}))
+    premiums.push(hit('Heavy')/hit('Light')-1)
+  }
+  console.log('64 starting STR/DEX combinations, armor weight',weight,
+              percent(Math.min(...premiums)),percent(Math.max(...premiums)))
+}
+// Conditional on reaching the Block roll. All proposed values exploratory.
+for(const str of [10,20,30]){
+  for(const shield of [false,true]){
+    const chance=shield ? .25 : .10
+    const mitigation=.30+.005*str+(shield ? .05 : 0)
+    console.log({str,shield},'blocked fraction',percent(mitigation),
+                'mean reduction',percent(chance*mitigation))
+  }
+}
+for(const armor of ['Heavy','Medium','Light']){
+  for(const weight of [1,.5,.25]){
+    const [str,dex,vit,agi,,wis]=career({armor,weight})
+    console.log(armor,weight,'STR HP dodge from AGI WIS',
+      str.toFixed(2),(150+10*vit).toFixed(2),percent(.015*agi),wis.toFixed(2))
+  }
+}
+// For 1000 eligible incoming attacks, how many successes generate practice?
+// Illustrative independent rolls, no guaranteed hits, bypasses or status effects.
+for(const dodge of [.10,.40]){
+  const parry=.10
+  for(const block of [.10,.25]){
+    const reach=(1-dodge)*(1-parry)
+    const successes=[dodge,(1-dodge)*parry,reach*block]
+    console.log('Expected Dodge, Parry, Block successes per 1000',successes.map(x=>Number((1000*x).toFixed(2))))
+    assert(Math.abs(successes.reduce((a,b)=>a+b,0)+reach*(1-block)-1)<1e-10)
+  }
+}

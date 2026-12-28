@@ -1,0 +1,27 @@
+# Armor training and Strength
+
+[Validation plan](Tuning-&-Validation.md#mastery-pacing) · [Reproducible study](../tools/recruitment-lab/armor-study.cjs)
+
+**Exploratory.** The current rules remain in force. Run `node tools/recruitment-lab/armor-study.cjs` from the repository root. This isolates permanent growth and expected defensive outcomes. Encounter timing and live combat remain untested.
+
+## Damage from training history
+
+Use the lab's Reference character (8 STR, 6 DEX), the [current growth formula](Core-Stats-&-Progression.md#growth-formula) and the [weapon formula](Weapon-Data-Model.md). Credit one Sword, support and armor level just before each character level gain through 20. Test incremental XP costs from 1 to 2.8 reference units in steps of 0.1 with the lab's 0.1 growth scale. These are assumed histories because the XP curve is open. Compare the same unmodified weapon after switching armor. Report mean raw damage before mitigation, crits, abilities and common style multipliers.
+
+| Heavy vs Light history | Greatsword (22 base) | Sword with Shield (12.5 base) |
+| --- | ---: | ---: |
+| Current growth weights | +3.62% | +3.78% |
+| Half armor contribution | +1.83% | +1.91% |
+| Quarter armor contribution | +0.92% | +0.96% |
+| Heavy uses 30 STR / 70 VIT | +1.57% | +1.64% |
+| Half STR damage slope anchored at STR 10 | +2.20% | +2.27% |
+
+Each alternative changes one variable. Full armor growth produces 19.65 versus 18.75 STR and 39.68 versus 38.29 raw greatsword damage. Halving the STR slope reduces both hits to 32.24 and 31.55. Halving armor growth instead leaves the Light hit unchanged. The latter also reduces Medium’s health advantage over Light from 10.22 to 5.17 before mastery and Light’s AGI-derived Dodge advantage over Heavy from 1.37 to 0.69 percentage points.
+
+Across all 64 combinations of starting STR and DEX from 3 through 10, the greatsword premium ranges from 2.71% to 8.48% at full weight and 1.36% to 4.32% at half weight. This grid tests sensitivity, not recruit frequency. Separately, changing the reference growth scale from 0.05 to 0.2 moves the full-weight premium from 1.98% to 6.19%. Test half armor growth first. Avoid changing skill XP, mastery timing or weapon scaling simultaneously.
+
+## Block without a shield
+
+**Open proposal.** Test partial Block for everyone on blockable hits. At a matched proficiency, try 10% chance and 30% mitigation plus 0.5 percentage points per STR. A shield adds 15 percentage points of chance and 5 of mitigation. These are illustrative replacements for the baseline including Shield mastery. Avoid stacking the old bonus on top. Retain existing caps and bypass rules. At STR 20, expected damage reduction among attacks reaching Block is 4% without a shield and 11.25% with one. At 25% chance the existing Shield 20 baseline would prevent 12.5%. Test gear, buffs and Shield skill identity before changing the rules.
+
+**Open progression question.** Compare passive Dodge, Parry and Block progression against existing sources before adding bonuses. Under the [defense order](Combat-Resolution.md#defensive-rolls), raising effective Dodge from 10% to 40% with 10% Parry and 10% Block reduces expected Blocks from 81 to 54 per 1,000 eligible attacks. Success-only XP would penalize later defenses. Test a shared passive defense skill or normalized practice on eligible threats. Check front-line versus back-line progression and farming incentives. Keep displacement and interruptions at encounter-appropriate rates.
