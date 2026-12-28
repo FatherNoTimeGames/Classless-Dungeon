@@ -54,7 +54,7 @@ Damage and mitigation are split into **Physical** and **Elemental** categories.
 
 To ensure fairness and eliminate "gearing taxes", Accuracy and armor mitigation are decoupled from the core stat array.
 
-- **Accuracy (Chance to Hit):** Derived entirely from **Skill Level**. A character with Level 30 *Sword* has 30 Accuracy; a character with Level 30 *Fire Magic* has 30 Accuracy when casting direct Fire spells. This rolls against the target's AGI (Dodge).
+- **Accuracy (Chance to Hit):** Based on **Skill Level** plus modifiers. A character with Level 30 *Sword* has 30 Accuracy; a character with Level 30 *Fire Magic* has 30 Accuracy when casting direct Fire spells. Apply the [Accuracy adjustment](Derived-Stats.md#accuracy-influence) against Dodge and eligible Parry rolls.
 - **Status Application:** To eliminate "Double-RNG", statuses do not have a separate proc chance. If an ability explicitly states it applies a status "On Hit" (e.g., a Fireball applying Burn), the status is guaranteed to apply as long as the attack successfully bypasses the target's Dodge.
 
 ## Hit Resolution
@@ -64,7 +64,7 @@ Hit chance should be important, but it should not become the primary gate for al
 - **Accuracy (Attacker):** Derived directly from the attacker's active Skill Level (e.g., Level 15 *Sword* = 15 Accuracy when swinging a sword; Level 15 *Fire Magic* = 15 Accuracy when casting direct Fire spells). See [Skills & Proficiencies](Skills-&-Proficiencies.md).
 - **Accuracy Modifiers:** Gear, statuses, or abilities may grant flat Accuracy bonuses that add to the Skill Level-derived value.
 - **Avoidance (Defender):** The target's Dodge Chance, derived from **AGI** and **Light Armor proficiency**. Protects against both physical attacks and projectile magic. Area/ground effects use the existing no-Dodge baseline, explicitly recorded as `unavoidable` unless they have a stronger authored resolution policy. A projectile spread needs its per-projectile policy defined rather than inferred from its cone-shaped spread; see [Ability Tag Assignments](Ability-Tag-Assignments.md).
-- **Resolution Formula:** Final Hit Chance = 100% + Attacker Accuracy − Defender Dodge Chance.
+- **Resolution Formula:** Final Hit Chance = 100% + [Accuracy adjustment](Derived-Stats.md#accuracy-influence) − capped Defender Dodge Chance.
 - **Ordinary clamping:** Attacks using the normal hit roll are clamped between **5% and 95%**. Explicit `guaranteed_hit` and `unavoidable` resolution policies bypass that roll and its clamp as described below. Ordinary attacks have no automatic guarantee.
 - **No Double-RNG:** If an ability explicitly states it applies a status "On Hit", the status is guaranteed to apply as long as the initial hit roll succeeds. There is no secondary proc roll.
 - **Magic vs Physical:** Ordinary projectile magic uses the same Accuracy-vs-Dodge roll, with Accuracy derived from the magic school skill. Area magic bypasses that roll under the no-Dodge baseline, but `unavoidable` alone does not bypass Parry or Block. Magic Resistance still applies. Additional bypasses must be explicit rather than inferred from being a spell or an area. See [Core Stats & Progression](Core-Stats-&-Progression.md) and [Ability Tags & Authoring](Ability-Tags-&-Authoring.md).

@@ -172,3 +172,55 @@ outcomes.forEach(skill=>{
 })
 assert.deepEqual(shares.map(x=>Number(x.toFixed(1))),[32,31.2,36.8])
 console.log('Veteran XP',shares)
+
+// Defense source audit. Percentage points throughout. No assumed drop rates.
+function defenseSources(level,base=templates.Reference) {
+  const light=career({base,level,armor:'Light',support:'Shield'})
+  const heavy=career({base,level,armor:'Heavy',support:'Shield'})
+  return {
+    Dodge:1.5*light[3]+.5*level,
+    Parry:level*(.25+.0125*heavy[1]), // experimental DEX scaling
+    Block:5+.5*level,
+    Shielded:5+.5*level+15 // illustrative shield and shield training together
+  }
+}
+function effectiveDefense(type,raw,cap,accuracy,rate=.5) {
+  const capped=Math.min(raw,cap)
+  if(type==='Block') return capped
+  const chance=capped-rate*accuracy
+  return type==='Dodge'?Math.max(5,Math.min(95,chance)):Math.max(0,chance)
+}
+for(const level of [1,10,20]) console.log('Before caps and Accuracy',level,defenseSources(level))
+for(const [type,raw] of Object.entries(defenseSources(20))) {
+  const sweep=Array.from({length:8},(_,i)=>defenseSources(20,[8,i+3,7,i+3,3,4,5])[type])
+  console.log(type,'range',Math.min(...sweep),Math.max(...sweep),'gap to 40/55/70',
+    [40,55,70].map(cap=>Math.max(0,cap-raw)))
+}
+for(const type of ['Dodge','Parry','Block']) {
+  for(const raw of [15,40,55,65,70]) {
+    const roll=(cap,rate)=>effectiveDefense(type,raw,cap,20,rate)
+    console.log(type,raw,'old rate at 70',roll(70,1),'half rate at 40/55/70',
+      [40,55,70].map(cap=>roll(cap,.5)))
+    if(raw<=40) assert.equal(roll(40),roll(70))
+    assert.ok(roll(70)>=roll(55) && roll(55)>=roll(40))
+  }
+}
+assert.equal(effectiveDefense('Dodge',70,70,20),60)
+assert.equal(effectiveDefense('Parry',15,70,20),5)
+assert.equal(effectiveDefense('Block',70,70,20),70)
+// Isolate the contribution of defensive practice while preserving attribute growth.
+for(const level of [1,10,20]) {
+  const agi=career({level,support:"Shield",armor:"Light"})[3]
+  const dex=career({level,support:"Shield",armor:"Heavy"})[1]
+  const trained={
+    Dodge:agi+.5*level+.5*level, // Light Armor and Dodge practice
+    Parry:level*(1+.05*dex),
+    Shielded:5+level+15
+  }
+  console.log('Trial at',level,trained)
+  for(const [type,raw] of Object.entries(trained)) {
+    assert.ok(raw>0 && raw<100)
+    if(level===20) console.log(type,'effective against 20 Accuracy',
+      effectiveDefense(type==='Shielded'?'Block':type,raw,40,20),'extra to 70',70-raw)
+  }
+}

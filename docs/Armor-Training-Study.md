@@ -41,3 +41,19 @@ The [practice comparison](Skill-XP.md#defensive-practice) keeps the original str
 With fixed effective chances of 10% Dodge, 15% Parry and 25% Block, the proposed split gives the tank expected shares of 24%, 25.4% and 50.6% respectively. Full failures favor Block. These are XP shares, not level or survivability ratios. Test longer histories for self-reinforcing leads and compare survival under actual area attack rules before fixing rates.
 
 **High-chance stress test.** With 30% effective Dodge after Accuracy, 40% conditional Parry and 60% conditional Block, sequential outcomes are 30% Dodge, 28% Parry, 25.2% partial Block and 16.8% full hits before armor. The provisional split gives 32%, 31.2% and 36.8% of defender practice respectively. These inputs deliberately exceed the current [Parry and Block caps](Derived-Stats.md). They test the math without changing caps.
+
+## Defense sources and caps
+
+**Exploratory.** Run the study linked above. Use the Reference Sword and Shield history with full armor growth, Light for Dodge and Heavy for Parry. Assume defensive skill levels match character level to isolate the curves. No item stats, temporary buffs or purchased chance bonuses. Shielded Block includes the illustrative combined 15 points from shield and training throughout. These are separate measurements across loadouts. Actual XP pace, item availability and simultaneous attainment remain untested.
+
+Compare uncapped chance before Accuracy. The initial case uses the Dodge conversion, experimental Parry = skill × (0.25 + 0.0125 × DEX), and the earlier Block study. The trial uses AGI + half Light Armor level + half Dodge level, Parry skill × (1 + 0.05 × DEX), and 5 + Block level plus shield benefits. These curves test whether practice can bring each defense near 40% before specialized gear.
+
+| Defense | Initial level 20 | Trial level 1 | Trial level 10 | Trial level 20 | Trial extra points to 70 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Dodge | 38.81 | 10 | 24.21 | 39.21 | 30.79 |
+| Parry | 8.56 | 1.30 | 15.16 | 34.26 | 35.74 |
+| Shielded Block | 30 | 21 | 30 | 40 | 30 |
+
+With [half Accuracy influence](Derived-Stats.md#accuracy-influence) against 20 Accuracy, initial Parry still falls to zero. Trial level 20 chances with a 40% limit are 29.21%, 24.26% and 40% when each roll is reached. Check early Parry viability separately.
+
+**Open cap comparison.** Model each soft cap as a limit for ordinary permanent sources in this test. Compare a 40% starting limit plus a 30-point passive against 40% plus 15 from proficiency and 15 from the passive. At 65 earned Dodge against 20 Accuracy, the first gives 30% without the passive and 55% with it. The second gives 45% and 55% at full proficiency. Neither passive grants actual chance. Neither changes the trial level 20 results without extra bonuses. A specialist needs over 60 earned Dodge and a cap above 60 to dodge more than half these attacks. Check real affix budgets and threat costs before choosing limits. No new caps or gear bonuses are adopted.

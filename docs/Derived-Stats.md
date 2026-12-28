@@ -23,19 +23,23 @@ Automatic armor proficiency benefits use the same coverage weights as XP: Chest/
 | Maximum Mana | 50 + INT × 10. |
 | Mana Regeneration | 1 + WIS × 0.4 per second. |
 | Magic Resistance | WIS × 1.5 percentage points, with the WIS contribution capped at 40%. Add blanket Magic Resistance bonuses, such as Warding's +5 percentage points, to the same pool. Generic magic uses this pool, capped at 75%. For elemental magic, add the matching specific elemental resistance before applying the 75% total cap. |
-| Accuracy | Equal to the relevant Skill Level, plus flat modifiers from gear/statuses. Trades 1:1 against Dodge and reduces [effective Parry](#parry). Block is independent of Accuracy. Ordinary rolled hit chance is clamped 5–95%; explicit hit-roll bypasses follow [Combat Resolution](Combat-Resolution.md). |
+| Accuracy | Equal to the relevant Skill Level, plus flat modifiers from gear/statuses. Use [reduced Accuracy influence](#accuracy-influence) against Dodge and Parry. Block is independent of Accuracy. Ordinary rolled hit chance is clamped 5–95%; explicit hit-roll bypasses follow [Combat Resolution](Combat-Resolution.md). |
 | Anti-Crit | 0.25% per armor skill level (all armor types), plus explicit gear and passives. |
 | Parry Chance | [Parry](#parry) proficiency and DEX. |
 | Block Chance | [Block](#block) proficiency plus shield and other modifiers. |
 | Block Mitigation | STR plus shield and other modifiers. Permanent soft cap 60%, absolute cap 75%. |
+
+## Accuracy influence
+
+**Confirmed direction.** Reduce the impact of each Accuracy point on both Dodge and Parry so training a secondary defense remains useful. Block remains independent.
+
+**Provisional.** Use 0.5 percentage points per Accuracy instead of 1. Apply the relevant chance cap first. For Dodge, use the [ordinary hit roll](Combat-Resolution.md#hit-resolution). For eligible Parry rolls subtract the same adjustment from capped Parry, flooring at zero for this test. The rate, Parry floor and cap sources remain open. See the [defense study](Armor-Training-Study.md#defense-sources-and-caps).
 
 ## Parry
 
 **Confirmed direction.** Parry Chance depends on independent Parry proficiency and effective DEX. A success prevents all damage, so DEX affects how often the character parries. This replaces the weapon-level formula and lets defensive practice carry across weapon changes.
 
 **Confirmed direction.** Attacker Accuracy reduces the defender’s chance to parry an eligible attack. A more skilled attacker is harder to evade and deflect. Block chance and mitigation remain independent of Accuracy, preserving their value against accurate enemies.
-
-**Provisional test.** Apply the defender’s Parry cap first, then subtract one percentage point per Accuracy, with a floor of zero. Compare the current tuning with 80% mastery caps for both Dodge and Parry. With 20 Accuracy and both defenses at 80%, 60% of ordinary attacks are dodged and 24% are parried (60% of the remaining 40%). Only 16% reach Block. Check how often less specialized characters lose all Parry chance. The conversion rate, floor and revised caps remain open.
 
 **Open.** Compare a flat DEX contribution with one that increases as Parry improves. Test whether gear and training make the normal cap and mastery increase relevant. Coefficients and equipment eligibility remain open.
 
