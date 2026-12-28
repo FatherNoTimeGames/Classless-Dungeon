@@ -42,7 +42,7 @@ Strong Strike now uses normal equipped-hand routing; its former weapon-only exce
 
 ### Support practice
 
-**Confirmed.** Every equipped off-hand earns practice through its support skill on qualifying weapon actions and spell casts. This applies equally to ordinary and magical equipment. Weapon abilities use the equipped weapon family regardless of discovery skill. Qualifying spells split XP equally between the school being cast and the active support skill, with the [Staff exception](#casting-with-a-staff). This lets hybrid builds practice their fighting style without requiring a particular item variant.
+**Confirmed.** Every equipped off-hand earns practice through its support skill on qualifying weapon actions and spell casts. This applies equally to ordinary and magical equipment. Weapon abilities use the equipped weapon family regardless of discovery skill. Qualifying spells split XP equally between the school being cast and the active support skill, except for [Staff casting](#casting-with-a-staff) and casting with both hands empty. This lets hybrid builds practice their fighting style without requiring a particular item variant.
 
 For an equal 30 XP award with Sword and Shield, a compatible Axe technique and a Sword technique each give 15 Sword and 15 Shield. A qualifying Light Magic heal gives 15 Light Magic and 15 Shield. Armor practice remains separate. The amount earned per action still depends on its normal award rules.
 
@@ -56,6 +56,9 @@ For a 30 XP Fireball, Fire Magic receives 15 XP. The other 15 XP go to exactly o
 | Sword and empty off-hand | Fencer |
 | Greatsword | Two-Handed |
 | Staff | Staff |
+| Both hands empty | Unarmed/Fists |
+
+**Confirmed.** Casting with both hands empty trains the school and Unarmed/Fists equally. This supports a monk who alternates spells and punches while keeping school XP consistent. The [melee split](#hand-share-xp) for punches remains provisional. Armor coverage is independent of hand equipment.
 
 ### Casting with a Focus
 
@@ -77,7 +80,7 @@ Qualifying casts train the spell’s school and the equipped Focus even when the
 
 **Confirmed 50/50 split.** For each qualifying weapon action, give half the award to the weapon family and half to the active support skill. Both define the fighting style. A dedicated sword-and-shield user starting both skills together should reach Sword and Shield mastery around the same time. Ability reveal timing can vary independently of XP.
 
-Apply the split to normalized auto-attacks and qualifying activated weapon awards. Two different weapon families divide the weapon half equally. Two matching weapons credit the full weapon half to that family once. Armor has a separate budget. Exact spell awards and the bare-hand configuration remain open. These examples assume eligible recipients and 30 XP per action.
+Apply the split to normalized auto-attacks and qualifying activated weapon awards. Two different weapon families divide the weapon half equally. Two matching weapons credit the full weapon half to that family once. Armor has a separate budget. Exact spell awards and bare-hand melee routing remain open. These examples assume eligible recipients and 30 XP per action.
 
 | Equipment | Weapon XP | Support XP |
 | --- | --- | --- |
@@ -191,7 +194,7 @@ Exact useful-effect tests for support/utility actions and the combined rate from
 - Tune the armor budget and define empty-slot handling, useful-effect tests, combined action rates, and capped-skill behavior. The role-neutral rule, 2/2/1/1/1 XP weights, and exclusion of type-specific/defensive bonuses are agreed. Mastery uses matching coverage weights; numerical strength and partial-suit handling remain separate work; see E05/E14 in [Open Questions](Open-Questions.md).
 - Implement the agreed role-separated tag/Inspector authoring approach; exact schema names, requirements syntax, and validation remain to be specified.
 - Test the Shield and Focus allocations and specify remaining hand configurations.
-- Define remaining spell and utility awards, including the case of two empty hands.
+- Define remaining spell and utility awards, including numerical rates for casts of different durations.
 - Define one XP-bearing action for dual strikes, multi-hit attacks, periodic ticks, and triggered counter-attacks to prevent accidental duplicate awards. Completed attacks that miss through hit/evasion resolution still qualify for XP.
 - Define rounding/remainders and maximum-level redistribution while preserving the intended action budget.
 - Compare XP per unit of combat time as well as XP per action; equal awards per action do not by themselves normalize different attack speeds.

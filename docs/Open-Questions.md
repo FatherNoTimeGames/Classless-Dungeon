@@ -210,7 +210,7 @@ See [current ability coverage](Ability-Tag-Assignments.md) for the shared attack
 
 ### E23 — Bare hands and support-skill descriptions
 
-The provisional unarmed configuration awards bare hands Dual Wield XP and fist-weapon/empty-hand Fencer XP. Older support descriptions say Dual Wield levels with two 1H weapons and Fencer with a 1H weapon or Unarmed plus an empty off-hand. Align the catalog with the distinction between an equipped fist weapon and virtual unarmed hands, while keeping the hand-share baseline provisional.
+[Casting with both hands empty](Skill-XP.md#support-practice) is settled. The provisional melee configuration awards bare hands Dual Wield XP and fist-weapon/empty-hand Fencer XP. Older support descriptions say Dual Wield levels with two 1H weapons and Fencer with a 1H weapon or Unarmed plus an empty off-hand. Align the catalog with the distinction between an equipped fist weapon and virtual unarmed hands, while keeping the hand-share baseline provisional.
 
 **Source pages:** `Skill-List.md`, `Skills-&-Proficiencies.md`, `Gear-Slots-&-Silhouette.md`.
 

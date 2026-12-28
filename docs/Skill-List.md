@@ -62,9 +62,11 @@ Support skills govern *how* a weapon is wielded. Their XP is allocated alongside
 
 See [Skill XP](Skill-XP.md) for the confirmed weapon/support split, effective-interval auto-attack awards, action eligibility, and equipped-weapon routing. The former Two-Handed growth compensation is removed; the listed share calculations never included it.
 
-For XP, the current provisional baseline assigns fist-weapon/empty-hand Fencer shares and two empty hands Dual Wield shares. The generic support descriptions above do not override those allocations or settle which support effects activate in bare-hand configurations; E23 in [Open Questions](Open-Questions.md) retains that reconciliation.
+For [casts with both hands empty](Skill-XP.md#support-practice), the second recipient is Unarmed/Fists. For melee XP, the current provisional baseline assigns fist-weapon/empty-hand Fencer shares and two empty hands Dual Wield shares. The generic support descriptions above do not override those allocations or settle which support effects activate in bare-hand configurations; E23 in [Open Questions](Open-Questions.md) retains that reconciliation.
 
 ## Armor Skills
+
+**Open concept — Unarmored.** Explore treating uncovered slots as a separate discipline for monks and other builds. One option assigns empty slots their existing [coverage weights](Skill-XP.md#equipped-coverage-shares), sharing the same armor budget with worn pieces. Compare with requiring all armor slots empty. Decide how to distinguish the benefit from Light Armor, account for lost gear bonuses and avoid rewarding accidental gaps too strongly. No growth split, purchases or bonuses are set.
 
 Armor skills govern survivability, mitigation layers, and avoidance. All armor skills grant scaling Anti-Crit and feed the stat growth engine based on the physical demands of the armor type.
 
