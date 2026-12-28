@@ -87,3 +87,39 @@ for(const dodge of [.10,.40]){
     assert(Math.abs(successes.reduce((a,b)=>a+b,0)+reach*(1-block)-1)<1e-10)
   }
 }
+
+// Expected damage before armor. A successful roll ends the sequence.
+function meanHit(block, sorted) {
+  const rolls = [[.20,0],[.10,0],[block,50]]
+  if (sorted) rolls.sort((a,b)=>b[0]-a[0])
+  let remaining=1, damage=0
+  for(const [chance,onSuccess] of rolls) {
+    damage+=remaining*chance*onSuccess
+    remaining*=1-chance
+  }
+  return damage+100*remaining
+}
+for(const b of [.19,.21,.30]){
+  console.log('Block, fixed order, highest first',b,meanHit(b,false).toFixed(2),meanHit(b,true).toFixed(2))
+}
+assert(meanHit(.21,true)>meanHit(.19,true))
+assert(meanHit(.21,false)<meanHit(.19,false))
+// Fixtures have unique highest final chances. Ties remain open.
+function practice(event) {
+  if (!event.qualifies) return []
+  return [event.target, ...event.observers].map(person => {
+    const best = Object.entries(person.defenses).reduce((a,b)=>a[1]>b[1]?a:b)
+    return [person.name,best[0]]
+  })
+}
+const attack = {
+  qualifies:true,
+  target:{name:'Tank',defenses:{Dodge:10,Parry:15,Block:25}},
+  observers:[{name:'Rogue',defenses:{Dodge:35,Parry:15,Block:5}}]
+}
+for(const outcome of ['failed block','partial block','full avoidance']){
+  const earned=practice({...attack,outcome})
+  assert.deepEqual(earned,[['Tank','Block'],['Rogue','Dodge']])
+  console.log(outcome,earned)
+}
+assert.deepEqual(practice({...attack,qualifies:false}),[])

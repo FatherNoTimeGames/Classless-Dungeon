@@ -64,6 +64,10 @@ See [Skill XP](Skill-XP.md) for the confirmed weapon/support split, effective-in
 
 For [casts with both hands empty](Skill-XP.md#support-practice), the second recipient is Unarmed/Fists. For melee XP, the current provisional baseline assigns fist-weapon/empty-hand Fencer shares and two empty hands Dual Wield shares. The generic support descriptions above do not override those allocations or settle which support effects activate in bare-hand configurations; E23 in [Open Questions](Open-Questions.md) retains that reconciliation.
 
+## Defensive skills
+
+**Confirmed direction.** Dodge, Parry and Block develop independently as passive skills. Their exact effects and relationship to existing attributes, equipment and proficiency bonuses remain open. See [direct and observed practice](Skill-XP.md#defensive-practice).
+
 ## Armor Skills
 
 **Agreed direction — Unarmored.** Empty armor slots train this discipline during qualifying actions using their [normal shares](Skill-XP.md#equipped-coverage-shares). Completed combat-earned levels contribute to [permanent growth](Core-Stats-&-Progression.md#permanent-training-contribution--agreed-rule) like other armor skills. This gives a character missing gloves a training choice and supports dedicated unarmored builds. There is no extra XP or growth multiplier for removing equipment.

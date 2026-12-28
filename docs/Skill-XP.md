@@ -146,6 +146,12 @@ Unused, overwritten/repeated without consumption, or explicitly cancelled modifi
 
 This resolves Strong Strike's budgets; multi-hit/periodic/triggered actions and the exact normalized armor award for a combined attack/modifier consumption still need explicit boundaries. Do not infer duplicate full armor awards from the two weapon budgets.
 
+## Defensive practice
+
+**Agreed direction.** On a qualifying incoming attack, the defender and each observing party member train their own highest final [defensive skill](Skill-List.md#defensive-skills). A tank whose strongest defense is Block earns Block XP whether the block succeeds or fails. A rogue watching the same attack earns Dodge XP if Dodge is highest for the rogue. No damage or successful roll is required. This exception to personal action requirements adds no armor XP.
+
+Count the interaction once per character. Ties, observer eligibility, bypasses, rates and resolution order remain open. See [order and observation tests](Armor-Training-Study.md#defensive-practice).
+
 ## Armor Skill XP
 
 **Confirmed pacing goal.** With equal starting levels and consistent qualifying practice, a full suit of one armor type should reach mastery around the same time as the specialist’s weapon and support skills. Consistent use of one armor type represents specialization too. Mixed suits divide the same budget by coverage.
