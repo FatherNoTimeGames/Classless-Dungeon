@@ -23,7 +23,7 @@ These weights divide the armor XP budget: Chest and Legs contribute 2 shares eac
 | Slot | Notes |
 |---|---|
 | Main Hand | Determines auto-attack delivery, damage type split, and Damage Scaling profile. |
-| Off-Hand | Shield, Focus (including a Tome), second 1H weapon (Dual Wield), or empty (Fencer). Governs which Support Skills are active. |
+| Off-Hand | Shield, [Focus](Skill-List.md#support-skills) (including a Tome), second 1H weapon (Dual Wield), or empty (Fencer). Governs which Support Skills are active. |
 
 The off-hand slot is never "locked." It is either occupied or explicitly empty, and both states are meaningful (Fencer requires empty; Shield requires occupied).
 
