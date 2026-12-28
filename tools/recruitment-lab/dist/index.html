@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Recruitment Lab · Classless Dungeon</title>
+<link rel=stylesheet href="style.css">
+<header><div class="wrap mast"><div><small>CLASSLESS DUNGEON &nbsp; / &nbsp; DESIGN TOOL 01</small><h1>Recruitment Lab</h1></div>
+<svg aria-hidden="true" viewBox="0 0 340 108" width="340" height="108" shape-rendering="crispEdges">
+<circle cx="221" cy="59" r="45" fill="#d5ae67"/><path fill="#365450" d="M0 99L49 73 62 76 94 52 139 79 173 55 212 77 261 49 275 56 311 31 340 51V110H0Z"/>
+<path fill="#203a37" d="M0 107L61 87 102 94 153 62 192 87 247 84 302 57 340 70V110Z"/>
+<path fill="#0d201f" d="M60 110L105 101 122 91H144V58H140V53H148V57H154V53H162V58H159V69H173V39H168L183 15 198 39H193V61H202V51H199L210 34 221 51H218V74H228V65H225V60H231V63H237V60H244V65H241V87L256 94 277 92 315 106 340 107V110Z"/>
+<path stroke="#d5ae67" stroke-width="2" d="M183 18V3H198L192 7 198 11H183"/><path stroke="#eeca7e" stroke-width="3" d="M182 43V51M210 56V62M151 66V71M184 68V75M234 73V79"/>
+<g fill="#8aafa0"><path d="M80 26h6v2h-6zM83 24v6h1v-6zM125 40h3v3h-3zM272 18h3v3h-3zM310 7h2v2h-2zM49 55h2v2h-2z"/></g></svg>
+</div></header>
+<nav><div class="wrap"><button data-tab="compare" class="active">Growth</button><button data-tab="hire">Recruit pools</button><button data-tab="model">Model notes</button><button id=reset>Reset</button></div></nav>
+<main class=wrap>
+<section id=compare>
+<div class=bar><h2>Compare careers</h2><label>Scenario <select id=scenario><option>Veteran vs. prodigy</option><option>Equal training</option><option>Zero training</option><option>Early vs. late pivot</option><option>Specialist vs. hybrid</option><option disabled>Custom</option></select></label></div>
+<div class="grid">
+<article><div class=bar><h3 id=title>Inherent Strength</h3><select id=stat aria-label="Comparison metric"></select></div>
+<div id=chart></div>
+<div id=legend class=legend></div>
+<label class=slide>Inspect level <output id=at></output><input id=level type=range min=1 max=100 value=50></label>
+<div id=readout class=callout aria-live=polite></div>
+</article>
+<article class=settings><small>SIMULATION SETTINGS</small>
+<label>Growth formula<select id=formula><option value=current>Current · combined growth</option><option value=blend>Test · half base influence</option><option value=old>Historical · additive bonus</option></select></label>
+<label class=slide>Training strength <output id=kout></output><input id=k type=range min=0 max=.5 step=.005 value=.1></label>
+<p id=warning></p>
+<label>Chart ends at<select id=end><option>50</option><option selected>100</option><option>150</option><option>200</option></select></label>
+<button class=outline id=save>Export growth CSV</button></article>
+</div>
+<div class=pair id=editors></div>
+<article><div class=bar><h3>Veteran head start</h3><button id="same" class="outline">Match B’s training to A</button></div>
+<label class=slide>Levels already earned by A <output id="ahead"></output><input type="range" id="lead" min="0" max="50" value="10"></label>
+<p id="leadresult"></p><div id="leadtable"></div></article>
+<article><div class=bar><h3>Attribute comparison</h3><span id=target></span></div><div id=results></div></article>
+</section>
+<section id=hire hidden>
+<div class=bar><h2>Recruit pools</h2><button class=outline id=reroll>New seed</button></div>
+<article><div id=poolcontrols class=controls></div><p id=policyNote></p></article>
+<article><div class=bar><h3>Five candidates</h3><span id=pooltitle></span></div><div id=pool></div><p>Choose A or B to load a candidate’s starting attributes into Growth. Training settings stay unchanged.</p></article>
+<article><div class=bar><h3>10,000 hires · 2,000 pools</h3><button class=outline id=csv>Export sample CSV</button></div><div class=metrics id=summary></div>
+<div class=pair><div><h4>Starting attribute totals</h4><div id=hist></div></div><div><h4>Chance of finding a role in a pool</h4><div id=coverage></div></div></div>
+<p id=sample></p></article></section>
+<section id=model hidden><div class=bar><h2>Model notes</h2></div>
+<article class=notes>
+<h3>What the curves mean</h3>
+<p>Each point is an inherent attribute at a character level. Both characters start at level 1. A veteran here has more combat training per character level, with no automatic level lead. Use Veteran head start to compare different levels. Gear, injuries and combat buffs are excluded.</p>
+<h4>Current growth</h4><code>gain = (base + accumulated training) / (current + 5)</code>
+<p>For each level-up, the model first credits a configurable budget of completed combat skill XP, expressed in units of the cost of skill level 1 → 2. Each unit adds the training strength to permanent potential, divided by the selected skill’s 70/30 split. Mixed training divides that budget equally across the two selected skills. A switch replaces the first skill starting at the specified level-up. Previous bonuses remain. Zero training reproduces the reference recurrence. Fractions are retained internally.</p>
+<p>This is a controlled approximation. Real skill completions come in bursts. The pace, strength and example careers are experimental inputs. They do not simulate individual attacks, XP thresholds, purchased levels, age, or combat power.</p>
+<h4>Alternative formulas</h4>
+<p>Half base influence replaces the numerator’s base with 6 + (base − 6) / 2, leaving starting values unchanged. Historical growth adds accumulated training after the division. Its scale has different units. Retune separately before comparing trained outcomes.</p>
+<h3>Recruit generation</h3><p>All sampling rules are experimental. Each recruit starts with seven 3s. Allocate one point at a time uniformly among attributes below 10 until the chosen total is reached. This favors balanced spreads. The narrow range uses uniform integer totals, clipped to 28–70. The fixed option tests equal budgets.</p>
+<p>Tiered totals use the selected prodigy probability for 50–52. Remaining hires split in the ratio 5 / 15 / 55 / 20 / 4 across 28–34, 35–38, 39–43, 44–46 and 47–49. Totals inside each band are uniform. For comparisons, 50+ always counts as a prodigy. The 11 candidate traits roll independently with equal chances. They never alter growth or role scores. Short samples can miss rare combinations.</p>
+<h4>Role fit out of 100</h4><div id=weighttable></div>
+<p>Multiply each base attribute by its weight and sum. Ties break randomly. When a role has more than two recruits, move the candidate with the smallest score loss to a missing role within the allowed loss. Repeat while eligible. Zero loss still allows ties. Roles may repeat. These illustrative weights and thresholds are adjustable design assumptions in the source, not game rules.</p>
+<h4>Reference</h4><p>Based on project revision 2f7a09b. <a href="https://github.com/FatherNoTimeGames/Classless-Dungeon/blob/2f7a09b/docs/Core-Stats-%26-Progression.md">Growth rules</a> · <a href="https://github.com/FatherNoTimeGames/Classless-Dungeon/blob/2f7a09b/docs/Classless-Characters.md">Recruitment rules</a></p>
+<p>Calculations run locally. Export a CSV to keep a snapshot. Reloading resets the controls.</p></article></section>
+<footer>Classless Dungeon &nbsp; / &nbsp; Simulation 0.1 &nbsp; · &nbsp; Experimental tuning</footer>
+</main><script src=math.js></script><script src=ui.js></script></html>

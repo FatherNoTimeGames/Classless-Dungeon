@@ -4,7 +4,7 @@
 
 ## V1 — preproduction
 
-The first playable is awaiting scope approval. No Godot implementation yet.
+The [Recruitment Lab](../tools/recruitment-lab/README.md) is available for comparing growth, training and role assignment. Its sample values remain provisional. The first playable is awaiting scope approval. No Godot implementation yet.
 
 - **Confirmed.** [Combat direction](Design-Principles.md) follows the experience of playing one role in a dungeon party. [Direct control](Classless-Characters.md) stays with the character chosen in the Hub. [Companions](Tactical-Directives.md) run Directive presets from [recruitment](Classless-Characters.md), with matching basic gear. The same rules become editable in V2.
 - **Equipment.** [Caster variants](Weapon-Data-Model.md) give support builds a ranged Wand option and place Scepters in the melee mace family. Exact item values and recruit availability remain open.

@@ -23,6 +23,10 @@ This page owns reference builds, pacing targets, upgrade feel, headroom audits, 
 
 **Deferred.** Compare [Fencer and Focus](Skill-List.md#fencer-and-focus) with Shield and Dual Wield at early and late gear tiers. Keep the main weapon, encounter and training budget comparable. Include a melee caster that regularly spends Mana and a duelist that relies on mobility and parries. Track survival, damage, spell uptime and whether the empty hand stays competitive as equipped alternatives gain affixes. Flag bonuses that become worthless at Dodge or Crit caps. No tuning values selected.
 
+## Growth and recruitment experiments
+
+Use the [Recruitment Lab](../tools/recruitment-lab/README.md) to compare starting budgets, training histories and secondary role assignment. Test whether the relative advantage of high innate stats fades under equal training and whether experienced veterans remain competitive. Distinguish absolute from relative gaps. Compare several seeds and record role coverage and fit losses before recommending recruitment settings.
+
 ## Tuning Protocol
 
 ### Skill Point Reward Draft — Planned Validation
