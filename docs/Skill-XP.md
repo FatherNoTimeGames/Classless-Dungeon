@@ -152,7 +152,7 @@ This resolves Strong Strike's budgets; multi-hit/periodic/triggered actions and 
 
 **Provisional observer rate.** Test 50% of direct practice for observers. A tank can absorb most attacks while the rest of the party still needs to survive area effects.
 
-**Open split to test.** Keep the existing Dodge, Parry, Block order. For a normal attack, give the defender 60% in the successful defense and 20% in each other defense. On full failure use the highest final chance for the larger share. Observers favor their own strongest defense. Compare with giving everything to the strongest skill. Test one award per person per action, with direct credit replacing observation for targets of the same area attack. Ties, visibility, multi-hit boundaries and bypassed defenses remain open. See [order and observation tests](Armor-Training-Study.md#defensive-practice).
+**Provisional 60/20/20 split.** Keep the existing Dodge, Parry, Block order. For a normal attack, give the defender 60% in the successful defense and 20% in each other defense. On full failure use the highest final chance for the larger share. Observers apply the same split to their smaller budget, favoring their own strongest defense. Each defense chance applies only when its roll is reached. The chances need not sum to 100%. Compare with giving everything to the strongest skill. Test one award per person per action, with direct credit replacing observation for targets of the same area attack. Ties, visibility, multi-hit boundaries and bypassed defenses remain open. See [order and observation tests](Armor-Training-Study.md#defensive-practice).
 
 ## Armor Skill XP
 

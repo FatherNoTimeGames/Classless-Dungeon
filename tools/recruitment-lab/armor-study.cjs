@@ -159,3 +159,16 @@ outcomes.forEach((skill,i)=>{
 })
 assert(Math.abs(expected.reduce((a,b)=>a+b,0)-100)<1e-8)
 console.log('Expected tank Dodge, Parry, Block XP',expected)
+
+// Hypothetical post-Accuracy chances above current caps, for stress testing only.
+const veteran={name:'Veteran',defenses:{Dodge:30,Parry:40,Block:60}}
+const shares=[0,0,0]
+let pending=1
+outcomes.forEach(skill=>{
+  const probability=pending*(skill?veteran.defenses[skill]/100:1)
+  pending-=probability
+  splitPractice(veteran,new Map([[veteran.name,skill]])).forEach((xp,j)=>shares[j]+=probability*xp)
+  console.log(skill||'Full hit',percent(probability))
+})
+assert.deepEqual(shares.map(x=>Number(x.toFixed(1))),[32,31.2,36.8])
+console.log('Veteran XP',shares)
