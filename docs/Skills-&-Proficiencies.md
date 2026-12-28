@@ -17,6 +17,8 @@ First Aid remains character-owned. Its detailed mechanics are not yet designed; 
 
 ## Skill Caps and Thresholds
 
+**Open pacing test.** Simultaneous reveals are welcome when they create meaningful purchase choices. Compare the shared schedule below with support pairs at 2, 4, 8, 13 and 20. Only the middle three reveals move. Preserve the first Shield choice at level 2 and a common mastery threshold. Keep [practice rates](Skill-XP.md#hand-share-xp) identical in both tests.
+
 **Confirmed direction — diminishing mastery.** At the soft cap, all ability choices for that skill have been revealed. Unpurchased choices still cost Skill Points. Higher levels continue to improve proficiency and grant permanent growth contributions and Skill Point credit at diminishing returns. This keeps long-term practice valuable while giving players a reason to try other skills. Individual combat bonuses retain their own limits.
 
 **Confirmed endgame goal.** On entering the hardest content, a character should have an established party role and core abilities, with room to refine gear and try complementary skills. Aim for a dedicated specialist to reveal and afford a primary mastery choice shortly before endgame, allowing practice before the hardest fights. Versatile builds should remain viable with later mastery. Even pooling all available points into one tree should leave some choices unpurchased at entry. Eventual tree completion remains open.

@@ -54,7 +54,7 @@ The listed Heavy midpoints total 64.5 AR; the displayed formula with Heavy skill
 
 **Permanent contribution rule agreed:** Each eligible combat-earned skill level contributes `growth_scale × completed_level_xp_cost / reference_xp_cost`, then splits that contribution through its canonical stat spread. Initially normalize against the common Level 1 → 2 XP cost. Contributions remain fractional and permanent; spending/rounding Skill Points does not affect them. Numerical growth strength and timing/pacing require testing, not a decision on whether the contribution is automatic.
 
-**Two-Handed correction:** Remove the former 1.5x `accumulated_skill_bonus` compensation. It was intended to be superseded by Hand Share XP and was mistakenly retained as an active separate rule. It was never part of the share arithmetic: a 30-XP 2H Sword action remains Sword 20 / Two-Handed 10. No replacement equipment-specific growth multiplier is adopted; retain the old value only as retired design history.
+**Two-Handed correction:** Remove the former 1.5x `accumulated_skill_bonus` compensation. It was intended to be superseded by Hand Share XP and was mistakenly retained as an active separate rule. See [Hand Share XP](Skill-XP.md#hand-share-xp) for current examples. No replacement equipment-specific growth multiplier is adopted; retain the old value only as retired design history.
 
 **Reference arithmetic resolved; history retained:** [Core Stats & Progression](Core-Stats-&-Progression.md) now publishes the verified zero-training table. With base STR 8 and nine level-ups, the recurrence gives approximately 12.7635, the approximation 12.6918, and the historical table 13.1. With zero training contribution the two candidate growth formulas coincide. Level 1 uses starting stats and `t = level - 1` level-ups, without intermediate rounding. The old table and approximation remain explicitly historical/unverified; played-build histories and training coefficients still require specification.
 
@@ -210,7 +210,7 @@ See [current ability coverage](Ability-Tag-Assignments.md) for the shared attack
 
 ### E23 — Bare hands and support-skill descriptions
 
-The latest provisional hand-share table awards bare hands Dual Wield XP and fist-weapon/empty-hand Fencer XP. Older support descriptions say Dual Wield levels with two 1H weapons and Fencer with a 1H weapon or Unarmed plus an empty off-hand. Align the catalog with the distinction between an equipped fist weapon and virtual unarmed hands, while keeping the hand-share baseline provisional.
+The provisional unarmed configuration awards bare hands Dual Wield XP and fist-weapon/empty-hand Fencer XP. Older support descriptions say Dual Wield levels with two 1H weapons and Fencer with a 1H weapon or Unarmed plus an empty off-hand. Align the catalog with the distinction between an equipped fist weapon and virtual unarmed hands, while keeping the hand-share baseline provisional.
 
 **Source pages:** `Skill-List.md`, `Skills-&-Proficiencies.md`, `Gear-Slots-&-Silhouette.md`.
 

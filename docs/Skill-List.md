@@ -56,7 +56,7 @@ Support skills govern *how* a weapon is wielded. Their XP is allocated alongside
 
 ### Hand Share XP Reference
 
-See [Skill XP](Skill-XP.md) for the provisional hand-share allocations, effective-interval auto-attack awards, action eligibility, and equipped-weapon routing. The entire hand-share model remains open to discussion and tuning. The former Two-Handed growth compensation is removed; the listed share calculations never included it.
+See [Skill XP](Skill-XP.md) for the confirmed weapon/support split, effective-interval auto-attack awards, action eligibility, and equipped-weapon routing. The former Two-Handed growth compensation is removed; the listed share calculations never included it.
 
 For XP, the current provisional baseline assigns fist-weapon/empty-hand Fencer shares and two empty hands Dual Wield shares. The generic support descriptions above do not override those allocations or settle which support effects activate in bare-hand configurations; E23 in [Open Questions](Open-Questions.md) retains that reconciliation.
 

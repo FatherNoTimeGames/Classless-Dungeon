@@ -82,7 +82,7 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 ## H
 
-- **[Hand Share XP](Skill-XP.md):** A provisional baseline, open to discussion and tuning, for distributing a qualifying weapon action's XP budget by equipped hands. Auto-attack budgets scale with attack interval; the draft gives two shares to weapons and one to the support skill. Recipients and weights may change; distribution conserves each action's budget.
+- **[Hand Share XP](Skill-XP.md#hand-share-xp)** divides qualifying weapon XP equally between weapon and support. Mixed weapon families share the weapon half.
 
 - **[Healer Threat Grace](Threat-&-Targeting.md):** A provisional 1–2 second window that delays enemy target switches caused by healing while healing threat accumulates normally. Show a visible UI indicator; trigger/refresh details remain open.
 

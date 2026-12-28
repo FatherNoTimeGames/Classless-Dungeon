@@ -8,7 +8,7 @@ This page owns tag roles, category matching, tooltip vocabulary, and the separat
 
 These are separate authored properties. An ability's discovery skill determines how it becomes available; equipment requirements determine whether the character may perform it; XP routing determines what that action trains.
 
-**Confirmed weapon XP rule:** When a qualifying weapon ability is cross-compatible, it trains the equipped weapon skills rather than its discovery skill. An ability learned through Axe but performed with a Sword trains the Sword configuration. The current provisional [Skill XP](Skill-XP.md) Hand Share XP baseline determines weapon/support allocation.
+**Confirmed weapon XP rule:** When a qualifying weapon ability is cross-compatible, it trains the equipped weapon skills rather than its discovery skill. An ability learned through Axe but performed with a Sword trains the Sword configuration. [Hand Share XP](Skill-XP.md#hand-share-xp) determines weapon/support allocation.
 
 **Agreed authoring approach:** Use tags with explicit roles, exposed through labeled Godot Inspector fields and dropdowns. Tags can be generated or selected through those fields; routine authoring should not require memorizing tag syntax. Numeric requirements such as a skill-level threshold also have an explicit value field.
 
