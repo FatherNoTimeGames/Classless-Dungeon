@@ -2,7 +2,7 @@
 
 # Armor Data Model
 
-> **Design status:** Armor XP and automatic armor mastery benefits use matching 2/2/1/1/1 slot coverage weights as the current baseline, open to tuning. XP comes from a small, role-neutral budget for qualifying combat actions. Numerical awards/benefit strength and empty-slot handling remain open. See [Skill XP](Skill-XP.md) and [Open Questions](Open-Questions.md).
+> **Design status:** Armor XP and automatic armor mastery benefits use matching 2/2/1/1/1 slot coverage weights as the current baseline, open to tuning. XP comes from a separate, role-neutral budget for qualifying combat actions. Numerical awards/benefit strength and empty-slot handling remain open. See [Skill XP](Skill-XP.md) and [Open Questions](Open-Questions.md).
 
 This page defines the authored properties of every armor item. Armor is the primary source of physical mitigation and the vehicle for Armor Skill proficiency growth. All values below are **provisional starting points** for prototype tuning and live in `TuningConfig` per [Derived Stats](Derived-Stats.md).
 

@@ -64,7 +64,7 @@ For XP, the current provisional baseline assigns fist-weapon/empty-hand Fencer s
 
 Armor skills govern survivability, mitigation layers, and avoidance. All armor skills grant scaling Anti-Crit and feed the stat growth engine based on the physical demands of the armor type.
 
-Armor XP comes from a small, role-neutral budget for qualifying combat actions, divided by equipped type: Chest/Legs contribute 2 shares each and Head/Hands/Boots 1 each. Reuse action normalization; there are no type-specific or additional defensive-practice awards. Automatic armor mastery benefits use those same coverage weights; numerical strength and partial-suit handling remain open. The table describes skill identities, not combat-role restrictions. See [Skill XP](Skill-XP.md), [Armor Data Model](Armor-Data-Model.md), and [Open Questions](Open-Questions.md).
+Armor XP comes from a separate, role-neutral budget for qualifying combat actions, divided by equipped type: Chest/Legs contribute 2 shares each and Head/Hands/Boots 1 each. Reuse action normalization; there are no type-specific or additional defensive-practice awards. Automatic armor mastery benefits use those same coverage weights; numerical strength and partial-suit handling remain open. The table describes skill identities, not combat-role restrictions. See [Skill XP](Skill-XP.md), [Armor Data Model](Armor-Data-Model.md), and [Open Questions](Open-Questions.md).
 
 | Skill | Growth split | Description and requirements | Notes |
 | --- | --- | --- | --- |

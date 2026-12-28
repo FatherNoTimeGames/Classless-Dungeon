@@ -32,7 +32,7 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 - **[CC Threshold](Enemy-Behavior.md):** Meter filling when CC effects land on elites/bosses. At 100 points, enemy Staggers.
 
-- **[Coverage Weight](Gear-Slots-&-Silhouette.md):** Armor XP allocation weight: Chest/Legs 2 shares each; Head/Hands/Boots 1 each. Qualifying combat actions generate a small role-neutral budget, with no type-specific or additional defensive award. Mastery benefits use the same weights; for a full five-slot loadout, each type grants its coverage shares / 7 of its reference skill-level benefit. Numerical strength and partial-suit handling remain open.
+- **[Coverage Weight](Gear-Slots-&-Silhouette.md):** Armor XP allocation weight: Chest/Legs 2 shares each; Head/Hands/Boots 1 each. Qualifying combat actions generate a separate, role-neutral budget, with no type-specific or additional defensive award. Mastery benefits use the same weights; for a full five-slot loadout, each type grants its coverage shares / 7 of its reference skill-level benefit. Numerical strength and partial-suit handling remain open.
 
 - **[Crafting Scraps](Hub-Economy-&-Crafting.md):** Generic crafting currency obtained by salvaging unwanted items.
 

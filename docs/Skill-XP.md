@@ -114,7 +114,11 @@ This resolves Strong Strike's budgets; multi-hit/periodic/triggered actions and 
 
 ## Armor Skill XP
 
-**Agreed rule:** A character's qualifying combat actions generate a small, role-neutral armor XP budget, divided among the armor types they have equipped. Tanks, damage dealers, healers, and other support characters use the same rule; no particular action category favors Heavy, Medium, or Light armor.
+**Confirmed pacing goal.** With equal starting levels and consistent qualifying practice, a full suit of one armor type should reach mastery around the same time as the specialist’s weapon and support skills. Consistent use of one armor type represents specialization too. Mixed suits divide the same budget by coverage.
+
+**Provisional calibration.** With a common XP curve, test an independent armor award equal to half the normalized weapon award for a simple weapon action. A 28 XP sword-and-shield action gives 14 Sword and 14 Shield, plus 14 Heavy Armor for a full Heavy suit. Switching only the helmet to Light splits that armor award into 12 Heavy and 2 Light. Check overall rates across rotations before setting final values.
+
+**Agreed rule:** A character's qualifying combat actions generate a separate, role-neutral armor XP budget, divided among the armor types they have equipped. Tanks, damage dealers, healers, and other support characters use the same rule; no particular action category favors Heavy, Medium, or Light armor.
 
 Use `A` for the armor XP budget, distinct from the weapon/support budget `X`. Dividing armor XP does not change the Hand Share XP recipients or multiply either budget. The size of `A` and its rate relative to other skill XP remain tuning work.
 
@@ -153,7 +157,7 @@ Exact useful-effect tests for support/utility actions and the combined rate from
 
 - Verify a level 1 character using each [starting function](Abilities-&-Spells.md#discovery--default-spells) can reach the first purchase pair without buying an ability. Include a shield user without Bulwark Slam, a caster holding a Focus who never auto-attacks, and utility skills with field actions. Focus eligibility and exact rates remain open.
 
-- Tune the small armor budget and define empty-slot handling, useful-effect tests, combined action rates, and capped-skill behavior. The role-neutral rule, 2/2/1/1/1 XP weights, and exclusion of type-specific/defensive bonuses are agreed. Mastery uses matching coverage weights; numerical strength and partial-suit handling remain separate work; see E05/E14 in [Open Questions](Open-Questions.md).
+- Tune the armor budget and define empty-slot handling, useful-effect tests, combined action rates, and capped-skill behavior. The role-neutral rule, 2/2/1/1/1 XP weights, and exclusion of type-specific/defensive bonuses are agreed. Mastery uses matching coverage weights; numerical strength and partial-suit handling remain separate work; see E05/E14 in [Open Questions](Open-Questions.md).
 - Implement the agreed role-separated tag/Inspector authoring approach; exact schema names, requirements syntax, and validation remain to be specified.
 - Test the Shield and Focus allocations and specify remaining hand configurations.
 - Define XP events and allocation for Magic and Utility skills, including their relationship to other action budgets.

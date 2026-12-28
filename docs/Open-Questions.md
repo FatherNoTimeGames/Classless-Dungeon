@@ -34,7 +34,7 @@ Use [current repository workflow and status](STATUS.md). Historical audit notes 
 
 ### E05 — Armor XP coverage allocation — Resolved
 
-**Resolution:** Chest and Legs contribute 2 armor XP shares each; Head, Hands, and Boots contribute 1 each. A fully equipped character has 7 shares (1+2+2+1+1). A Light helmet with the other four pieces Heavy receives 1/7 Light and 6/7 Heavy of the qualifying action's small, role-neutral armor XP budget. The former 8/9 and 1/9 were arithmetic errors, not a separate nine-share design.
+**Resolution:** Chest and Legs contribute 2 armor XP shares each; Head, Hands, and Boots contribute 1 each. A fully equipped character has 7 shares (1+2+2+1+1). A Light helmet with the other four pieces Heavy receives 1/7 Light and 6/7 Heavy of the qualifying action's separate, role-neutral armor XP budget. The former 8/9 and 1/9 were arithmetic errors, not a separate nine-share design.
 
 **Alternative not selected:** Equal one-share-per-piece allocation would give 4/5 Heavy and 1/5 Light in that example. The weighted option is now selected for both XP allocation and armor mastery benefits. Coverage expresses armor commitment and supports mixed training. Empty-slot handling and numerical mastery strength remain open under E14.
 
@@ -124,7 +124,7 @@ The two-mission history, mission-before-last anchor, roster-swap resets, and pro
 
 ### E14 — Armor XP and coverage-based mastery — Partially Resolved
 
-**Resolved XP structure:** Qualifying combat actions generate a small, role-neutral armor XP budget, divided among equipped armor types using E05's 2/2/1/1/1 weights. Reuse the action eligibility and normalization principles in [Skill XP](Skill-XP.md): effective intervals for auto-attacks, a common GCD-only award with bounded cooldown bonuses and authored exceptions for activated abilities, and no duplicate full awards from hits/ticks. There are no type-specific bonuses and no additional defensive-practice award for taking hits, dodging, or holding threat. Armor allocation is distinct from the conserved weapon/support hand budget.
+**Resolved XP structure:** Qualifying combat actions generate a separate, role-neutral armor XP budget, divided among equipped armor types using E05's 2/2/1/1/1 weights. Reuse the action eligibility and normalization principles in [Skill XP](Skill-XP.md): effective intervals for auto-attacks, a common GCD-only award with bounded cooldown bonuses and authored exceptions for activated abilities, and no duplicate full awards from hits/ticks. There are no type-specific bonuses and no additional defensive-practice award for taking hits, dodging, or holding threat. Armor allocation is distinct from the conserved weapon/support hand budget.
 
 **Remaining XP work:** Tune the armor budget/rate, useful-effect tests for support/utility actions, combined auto-attack/ability rates, multi-hit/tick/trigger boundaries, empty-slot allocation, rounding, and capped-skill redistribution. Do not restore the retired encounter-wide pool or add defensive/type-specific bonuses while resolving these details.
 

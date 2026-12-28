@@ -2,7 +2,7 @@
 
 # Gear Slots & Silhouette
 
-> **Design status:** Armor XP uses a small, role-neutral budget from qualifying combat actions and the coverage weights below. Armor mastery benefits use the same coverage weights as XP; numerical strength and partial-suit handling remain open. See [Skill XP](Skill-XP.md) and [Open Questions](Open-Questions.md).
+> **Design status:** Armor XP uses a separate, role-neutral budget from qualifying combat actions and the coverage weights below. Armor mastery benefits use the same coverage weights as XP; numerical strength and partial-suit handling remain open. See [Skill XP](Skill-XP.md) and [Open Questions](Open-Questions.md).
 
 Characters equip items across **9 slots**: 5 Armor, 2 Weapon, and 2 Jewelry. The silhouette is intentionally lean to preserve the Relative Delta Rule (see [Tuning & Validation](Tuning-&-Validation.md)) and to keep the controller-first character sheet navigable.
 
