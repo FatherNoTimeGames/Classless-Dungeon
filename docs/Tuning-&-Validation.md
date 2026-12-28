@@ -58,6 +58,10 @@ At the [Ability Point cap](Abilities-&-Spells.md#ability-points), price every op
 
 Check when the first and last [ability pairs](Abilities-&-Spells.md#threshold-choice-structure) become affordable, especially for skills sharing one action award. Compare those points with endgame entry. Test [diminishing mastery](Skills-&-Proficiencies.md#skill-caps-and-thresholds) separately from the equal-XP checks for ordinary levels below. Increasing XP costs alone delays proportional awards without reducing rewards per XP. Measure total rewards for equal XP spent below and above the threshold. Check that new skill training remains attractive without making constant skill switching essential.
 
+### Tank attention
+
+Test [tank priorities](Threat-&-Targeting.md#tank-priorities) under direct control and with a companion preset. Have an enemy break toward the healer before a heavy strike. Check whether the tank can recover threat and save an emergency defense for the strike. Flag wasted Taunts, premature interrupts or constant defensive refreshes. Try a build with several defensive trees to check for continuous emergency coverage.
+
 ## Tuning Protocol
 
 ### Ability Point validation

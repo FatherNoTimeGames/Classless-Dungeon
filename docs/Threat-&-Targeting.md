@@ -4,6 +4,12 @@
 
 This page owns threat generation, target selection, Sticky Aggro, healing grace, and leashing.
 
+## Tank priorities
+
+**Confirmed direction.** Give tanks time to manage enemy attention. Build routine protection into passive defenses and actions a tank already uses to manage threat or control enemies. Avoid defensive buffs that players or companion Directives must refresh on cooldown. Preserve distinct emergency buttons for dangerous moments.
+
+**Provisional.** Consider at most one dedicated emergency defense per relevant skill tree. Some trees may have none. Review the combined options available to a classless character before setting a limit. [Fortify](Ability-List.md#5-heavy-armor-armor) is a candidate. Exact distribution, stacking and cooldowns remain open.
+
 ## Early threat access
 
 **Confirmed.** Only Shield level 2 reveals basic Taunt for purchase alongside [Reinforced Bulwark](Ability-List.md#4-shield-support). Once purchased, Taunt remains usable without a shield. This lets a character retain threat recovery when changing equipment. Other skills can offer distinct threat abilities, including supplementary options in support skills. This preserves Shield’s identity while allowing other tank builds to control enemies without unlocking the same ability through multiple paths. Discovery does not determine equipment requirements after purchase.
