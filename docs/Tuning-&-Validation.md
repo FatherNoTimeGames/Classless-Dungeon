@@ -35,6 +35,8 @@ Compare two Swords, a two-handed Sword and Sword plus Axe. First hold total weap
 
 Test [Skill Point refunds](Abilities-&-Spells.md#skill-point-refunds) with 12 points spent and 3 available. Refund a 4-point purchase, then reset all. Expect 7 available and then 15. A second reset returns zero. Check passive removal, command availability, unrelated characters and unchanged training. During an expedition, verify new purchases still work and refunds are blocked.
 
+Test [ability pricing](Abilities-&-Spells.md#ability-pricing) by comparing one mastery purchase with a bundle of cheaper options costing the same total. Include routine fights and emergencies. Check whether a passive used constantly crowds out situational abilities.
+
 At the [Skill Point cap](Abilities-&-Spells.md#skill-points), price every option in Sword, Shield and Heavy Armor together. Compare that total with a character buying early options across many trees. Count paid actives and passives separately and check passive stacking. Verify that an eleventh learned active can be issued from the paused Command Menu without changing hotbar assignments.
 
 Check when the first and last [ability pairs](Abilities-&-Spells.md#threshold-choice-structure) become affordable, especially for skills sharing one action award. Compare those points with endgame entry. Test [diminishing mastery](Skills-&-Proficiencies.md#skill-caps-and-thresholds) separately from the equal-XP checks for ordinary levels below. Increasing XP costs alone delays proportional awards without reducing rewards per XP. Measure total rewards for equal XP spent below and above the threshold. Check that new skill training remains attractive without making constant skill switching essential.
