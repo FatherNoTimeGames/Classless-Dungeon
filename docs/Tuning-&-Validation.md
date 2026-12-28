@@ -29,7 +29,7 @@ Use the [Recruitment Lab](../tools/recruitment-lab/README.md) to compare startin
 
 ### Mastery pacing
 
-Test [off-hand practice](Skill-XP.md#off-hand-practice) with ordinary and magical shields. Match awards across a Sword move, a compatible Axe move and a useful heal. Verify identical Shield XP, zero Axe XP and no Sword XP from healing. Repeat with an ineffective heal and expect no award.
+Test [support practice](Skill-XP.md#support-practice) with ordinary and magical shields. Match awards across a Sword move, a compatible Axe move and a useful heal. Verify identical Shield XP, zero Axe XP and no Sword XP from healing. Repeat with an ineffective heal and expect no award. Check all six Fireball examples. Verify that a Staff cast gives no Two-Handed XP while a melee Staff attack still trains Two-Handed.
 
 Test [combined practice](Skill-XP.md#combined-casting-and-weapon-practice) with identical starting stats and character XP. Compare casting alone, attacks alone and both together over equal combat time. Replay the same qualifying events by source to verify that combined XP equals the two subtotals before caps. Record mastery timing, permanent training contributions and resulting attributes at matched character levels. Check that Ability Point totals remain equal.
 
