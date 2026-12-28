@@ -148,9 +148,11 @@ This resolves Strong Strike's budgets; multi-hit/periodic/triggered actions and 
 
 ## Defensive practice
 
-**Agreed direction.** On a qualifying incoming attack, the defender and each observing party member train their own highest final [defensive skill](Skill-List.md#defensive-skills). A tank whose strongest defense is Block earns Block XP whether the block succeeds or fails. A rogue watching the same attack earns Dodge XP if Dodge is highest for the rogue. No damage or successful roll is required. This exception to personal action requirements adds no armor XP.
+**Agreed direction.** A qualifying enemy action provides practice for the defender and observing party members regardless of success or damage. [Dodge, Parry and Block](Skill-List.md#defensive-skills) retain independent progress. Defensive practice adds no armor XP.
 
-Count the interaction once per character. Ties, observer eligibility, bypasses, rates and resolution order remain open. See [order and observation tests](Armor-Training-Study.md#defensive-practice).
+**Provisional observer rate.** Test 50% of direct practice for observers. A tank can absorb most attacks while the rest of the party still needs to survive area effects.
+
+**Open split to test.** Keep the existing Dodge, Parry, Block order. For a normal attack, give the defender 60% in the successful defense and 20% in each other defense. On full failure use the highest final chance for the larger share. Observers favor their own strongest defense. Compare with giving everything to the strongest skill. Test one award per person per action, with direct credit replacing observation for targets of the same area attack. Ties, visibility, multi-hit boundaries and bypassed defenses remain open. See [order and observation tests](Armor-Training-Study.md#defensive-practice).
 
 ## Armor Skill XP
 

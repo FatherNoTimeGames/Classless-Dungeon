@@ -123,3 +123,39 @@ for(const outcome of ['failed block','partial block','full avoidance']){
   console.log(outcome,earned)
 }
 assert.deepEqual(practice({...attack,qualifies:false}),[])
+
+// Proposed alternative. One award per character per qualifying enemy action.
+// All three skills are eligible in this fixture. Ties and bypasses remain open.
+function splitPractice(person, targets, observerRate=.5){
+  const direct=targets.has(person.name)
+  const best=Object.entries(person.defenses).reduce((a,b)=>a[1]>b[1]?a:b)[0]
+  const primary=targets.get(person.name) || best
+  const budget=direct?100:100*observerRate
+  return Object.keys(person.defenses).map(skill=>budget*(skill === primary ? .6 : .2))
+}
+const tank=attack.target, rogue=attack.observers[0]
+const single=new Map([['Tank',null]])
+const area=new Map([['Tank','Parry'],['Rogue','Block'],['A',null],['B',null],['C',null]])
+assert.deepEqual(splitPractice(tank,single),[20,20,60])
+assert.deepEqual(splitPractice(rogue,single),[30,10,10])
+assert.deepEqual(splitPractice(tank,area),[20,60,20])
+assert.deepEqual(splitPractice(rogue,area),[20,20,60])
+for(const rate of [.25,.5]){
+  const totals=[tank,rogue].map(person=>9*sumXP(person,single,rate)+sumXP(person,area,rate))
+  console.log('Observer rate, tank and rogue XP',rate,totals)
+}
+function sumXP(person,targets,rate){
+  return splitPractice(person,targets,rate).reduce((a,b)=>a+b,0)
+}
+// Starting roll chances stay fixed. Expected shares with first-success resolution.
+const chances=[.10,.15,.25]
+const outcomes=['Dodge','Parry','Block',null]
+let remaining=1
+const expected=[0,0,0]
+outcomes.forEach((skill,i)=>{
+  const probability=remaining*(chances[i]??1)
+  remaining-=probability
+  splitPractice(tank,new Map([['Tank',skill]])).forEach((v,j)=>expected[j]+=v*probability)
+})
+assert(Math.abs(expected.reduce((a,b)=>a+b,0)-100)<1e-8)
+console.log('Expected tank Dodge, Parry, Block XP',expected)
