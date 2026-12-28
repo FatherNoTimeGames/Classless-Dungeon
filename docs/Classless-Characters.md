@@ -11,7 +11,8 @@ Recruits have no fixed classes. Equipment, learned abilities and stat investment
 1. Roll an independent [innate combat trait](#innate-combat-traits) during character generation. Generate each recruit’s [base attributes](Core-Stats-&-Progression.md#new-hire-minimums) before choosing their equipment or [Tactical Directive preset](Tactical-Directives.md).
 2. Assess fit for Tank, Melee DPS, Ranged DPS, Magic DPS and Healer using those attributes. Start with each recruit’s strongest fit.
 3. Review the group on offer. If one role dominates, look for recruits who could also perform other roles well. Diversify their starting assignments where practical. Preserve their original attributes and allow repeated roles.
-4. Assign a matching preset, basic gear and compatible starting abilities from the authored options for that role. Each recruit should be able to do the job immediately. The player can later change direction.
+4. Choose starting equipment and a matching preset for the assigned role.
+5. Generate [prior training](#recruit-experience) from that loadout and role. Check that the recruit can perform the job with the available starting actions. Players can change direction later.
 
 **Example.** If five recruits favor Magic DPS, look for two or three with credible secondary roles. A high-WIS candidate could start as a Healer. A candidate with strong DEX could start as Ranged DPS. If few alternatives fit, keep the extra casters. This example sets neither a hiring pool size nor a role quota.
 
@@ -21,7 +22,11 @@ Recruits have no fixed classes. Equipment, learned abilities and stat investment
 
 **Confirmed direction.** Recruits can arrive with previous experience. At a given progression benchmark all comparable hires have the same character level so the player can compare them directly. Do not randomize character levels. Hire level increases at a diminishing rate as the player advances. The initial target is level 5 hires at player level 10. The reference level and curve are open. Choosing a different adventurer in the Hub makes the reference important.
 
-**Provisional.** Leave recruits’ [Skill Points](Abilities-&-Spells.md) unspent so the player chooses their build. Separate prior skill levels, available points and learned abilities. Explore role-appropriate starting skill levels with modest variation in how a common training budget is distributed. For [permanent growth](Core-Stats-&-Progression.md), test spreading completed skill XP contributions across prior character levels. Compare against played veterans who acquired the same training earlier. The distribution, starting point credit and growth calculation remain open. A higher character level alone does not guarantee an affordable or eligible ability. Check that the starting kit can perform its role even if the player saves points.
+**Confirmed training history.** Give comparable recruits the same total prior training budget. Vary when they completed eligible skill levels during their earlier character levels. Apply the [permanent growth rule](Core-Stats-&-Progression.md) using contributions earned by each level-up. Random timing alone must preserve the final training potential and skill levels.
+
+Use the actual weapons, support configuration and armor to determine relevant equipment skills. Include magic or utility practice when the starting role uses it. A sword-and-shield tank in Heavy Armor trains Sword, 1-Handed, Shield and Heavy Armor. Do not allocate random Axe XP just because an [Axe ability could work with a sword](Skill-XP.md#cross-compatible-ability-xp). This protects starting proficiency and keeps prior training useful.
+
+**Provisional.** Leave recruits’ [Skill Points](Abilities-&-Spells.md) unspent so the player chooses their build. Budget size, allocation weights, timing variation and starting point credit remain open. A higher character level alone does not guarantee an affordable or eligible ability. Check that the starting kit can perform its role even if the player saves points.
 
 ## Opening party progression
 
@@ -34,7 +39,7 @@ Recruits have no fixed classes. Equipment, learned abilities and stat investment
 | Tank with a shield | Healer | DPS | Recommend a taunt for the player and a passive for the healer when each qualifies. A rogue-style hire could demonstrate an ability with an explicit positional benefit. |
 | DPS | Healer | Tank | Recommend spending the tank’s available points on a taunt. Show how its [Directive](Tactical-Directives.md) becomes eligible. |
 
-**Open.** Set the healer opening, remaining recruit timing and whether to prescribe the DPS build. Test an early [weapon threat option](Threat-&-Targeting.md#early-threat-access) before granting a universal taunt. The [current catalog](Ability-List.md) has no level 2 Shield taunt. Define its placement, eligibility and price before scripting the recommendation. Show recommendations only when the relevant skill threshold and point cost are met. Test declining the recommendation. These opening ideas do not expand the [first playable](Prototypes.md).
+**Open.** Set the healer opening, remaining recruit timing and whether to prescribe the DPS build. Suggest [Shield Taunt](Threat-&-Targeting.md#early-threat-access) when eligible. Never require the purchase to continue. The [current catalog](Ability-List.md) has no level 2 Shield taunt. Define its placement, eligibility and price before scripting the recommendation. Show recommendations only when the relevant skill threshold and point cost are met. Test declining the recommendation. These opening ideas do not expand the [first playable](Prototypes.md).
 
 ## Innate combat traits
 
