@@ -16,7 +16,19 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Validation.** Apply a preset with a rule requiring both an unknown ability and missing gear. Learn the ability and verify that the gear warning remains. Equip the gear and verify that the rule becomes eligible without reapplying the preset. Unequip it and check that the rule becomes unavailable again.
 
-**Open.** Define the rules for each [starting role](Classless-Characters.md). Decide whether a ranged healer with a [melee staff](Weapon-Data-Model.md) may close distance solely to auto-attack. Test whether the party can handle an ordinary pull while the player concentrates on their own role.
+**Open.** Complete the rules for the [starting roles](Classless-Characters.md). Test whether the party can handle an ordinary pull while the player concentrates on their own role.
+
+## Default healer
+
+**Confirmed.** Prioritize healing and maintain a safe distance. When healing demand is low, contribute damage while preserving enough Mana to respond to injuries.
+
+- Cast an offensive spell only if the Mana remaining after its cost meets or exceeds the reserve. Healing can spend the reserve.
+- Use [free auto-attacks](Weapon-Data-Model.md) when safe and in range, even at low Mana. A Wand can attack from range. A Staff user never closes to melee solely to auto-attack.
+- Both loadouts can cast offensive spells. More elaborate responses to incoming damage can be explored through custom Directives.
+
+**Open.** Set the reserve and healing thresholds during tuning. Normal [cast locks and cooldowns](Combat-Timing-&-Actions.md) still apply.
+
+**Planned test.** Repeat a pull with each weapon. Check the healer’s position, try an offensive cast exactly at the reserve boundary and another that would cross it, then injure an ally. Verify that the healer can spend reserved Mana and record any delay from an earlier offensive cast.
 
 ## Established Rules
 
