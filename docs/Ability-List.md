@@ -34,7 +34,7 @@ This page catalogs the executable Abilities and Spells available to characters. 
 
 ## V1 Prototype Abilities
 
-These examples cover the starting function and first purchase pair per scoped skill. Sword and Bow reference the same Strong Strike. See [full character skill progression](Abilities-&-Spells.md#threshold-choice-structure) for the purchase count. Perception’s starter is still open.
+These are prototype test placements. Skirmisher’s Cut, Bulwark Slam, Bellow and Tumble remain available for testing. In [full-game progression](Abilities-&-Spells.md#discovery--default-spells) they are purchase candidates with thresholds to be assigned. Sword and Bow reference the same Strong Strike. See [full character skill progression](Abilities-&-Spells.md#threshold-choice-structure) for the purchase count. Perception’s starter is still open.
 
 The following abilities are specified for the V1 Prototype to test the core combat math, resource systems, threat mechanics, periodic effects, stealth, and auto-attack behavior. Resource costs are calibrated against the Level 1 baseline pools (100 Stamina; ~80 Mana).
 
@@ -64,7 +64,7 @@ The following abilities are specified for the V1 Prototype to test the core comb
 
 | Unlock / choice and ability | Cost and behavior |
 | --- | --- |
-| Level 1 - Skirmisher's Cut (Active) | (8 Stamina) Low-cost attack. Triggers a reduced Global Cooldown (0.8s). |
+| V1 test access - Skirmisher's Cut (Active) | (8 Stamina) Low-cost attack. Triggers a reduced Global Cooldown (0.8s). |
 | Level 2 Choice A - Riposte (Active) | (20 Stamina) Enters a defensive stance for 1.5s. If hit, fully mitigates damage and triggers an automatic counter-attack. |
 | Level 2 Choice B - Fluid Motion (Passive) | Reduces the Stamina cost of all 1-Handed martial abilities by 15%. |
 
@@ -72,7 +72,7 @@ The following abilities are specified for the V1 Prototype to test the core comb
 
 | Unlock / choice and ability | Cost and behavior |
 | --- | --- |
-| Level 1 - Bulwark Slam (Active) | (20 Stamina) Blunt damage. Interrupts enemy casts and generates high Threat. |
+| V1 test access - Bulwark Slam (Active) | (20 Stamina) Blunt damage. Interrupts enemy casts and generates high Threat. |
 | Level 2 Choice A - Shield Charge (Active) | (30 Stamina) Dashes forward, dealing Blunt damage and applying `debuff_stun` (CC Threshold check) to the first enemy hit. |
 | Level 2 Choice B - Reinforced Bulwark (Passive) | Increases Block Mitigation by +10%. This counts toward the 60% permanent soft cap and 75% absolute hard cap. |
 
@@ -80,7 +80,7 @@ The following abilities are specified for the V1 Prototype to test the core comb
 
 | Unlock / choice and ability | Cost and behavior |
 | --- | --- |
-| Level 1 - Bellow (Active) | (20 Stamina) AoE Threat generation. Applies `debuff_slow` to all enemies. |
+| V1 test access - Bellow (Active) | (20 Stamina) AoE Threat generation. Applies `debuff_slow` to all enemies. |
 | Level 2 Choice A - Fortify (Active) | (30 Stamina) Grants `buff_fortify`, increasing Armor Rating by +40 for 5 seconds. |
 | Level 2 Choice B - Unbreakable (Passive) | Grants immunity to Knockback and reduces Stun duration by 50%. |
 
@@ -88,7 +88,7 @@ The following abilities are specified for the V1 Prototype to test the core comb
 
 | Unlock / choice and ability | Cost and behavior |
 | --- | --- |
-| Level 1 - Tumble (Active) | (15 Stamina) Rolls forward a set distance, passing through enemies. Spammable mobility tool. |
+| V1 test access - Tumble (Active) | (15 Stamina) Rolls forward a set distance, passing through enemies. Spammable mobility tool. |
 | Level 2 Choice A - Feint (Active) | (25 Stamina) Grants `buff_stealthed`. This disables Auto-Attack and hides the unit until Stealth breaks according to the global rules in [Combat Overview](Combat-Overview.md). *(V1 placeholder; likely to be redesigned in the full ability pass).* |
 | Level 2 Choice B - Evasion Mastery (Passive) | Raises the normal Dodge Chance cap by 5 percentage points (75% → 80%) and grants +5% Movement Speed. Does not directly increase Dodge Chance. Early cap-component placement is under review; no new threshold or chance bonus is selected. |
 
