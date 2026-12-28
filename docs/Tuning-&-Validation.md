@@ -29,6 +29,8 @@ Use the [Recruitment Lab](../tools/recruitment-lab/README.md) to compare startin
 
 ### Mastery pacing
 
+For the [armor growth review](Core-Stats-&-Progression.md#inherent-vs-effective-stats), compare matched Heavy and Light training histories for sword-and-shield and greatsword users. Compare inherent stats after removing gear, then damage and defense with identical gear within each pair. Isolate armor growth changes before testing STR scaling or block mitigation changes.
+
 Compare full Heavy Armor, Light gloves with Heavy gear, an empty glove slot with Heavy gear and all armor slots empty. Hold actions constant and verify equal armor XP totals. Track [Unarmored](Skill-List.md#armor-skills) level completions, growth contributions and their timing. Check that removing gear cannot multiply training credit.
 
 Test [support practice](Skill-XP.md#support-practice) with ordinary and magical shields. Match awards across a Sword move, a compatible Axe move and a useful heal. Verify identical Shield XP, zero Axe XP and no Sword XP from healing. Repeat with an ineffective heal and expect no award. Check all seven Fireball examples. Verify that a bare-handed cast trains Unarmed/Fists and the spell school with no Dual Wield credit, regardless of armor worn. Verify that a Staff cast gives no Two-Handed XP while a melee Staff attack still trains Two-Handed.

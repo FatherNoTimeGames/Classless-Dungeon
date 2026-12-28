@@ -24,6 +24,10 @@ Recruits and generated enemies share seven core stats and derived-stat calculati
 
 ## Inherent vs. Effective Stats
 
+**Confirmed direction.** Armor training should leave modest differences in inherent attributes after gear is removed. A veteran of Heavy Armor should retain some Strength from carrying it. Armor choices should primarily shape survival. Review the existing splits and mastery benefits together, starting with Heavy Armor. The STR contribution, damage scaling and any role in blocking remain open.
+
+**Deferred visual idea.** Explore gradual physique changes driven by inherent attributes. Test one Strength blend shape and its fit with modular armor before committing to production.
+
 To protect the leveling curve from being distorted by loot, stats are split into two categories:
 - **Inherent Stats:** The character's "flesh and blood" baseline. This is the sum of their `stat_base` and all accumulated `stat_growth`.
 - **Effective Stats:** The character's Inherent Stats PLUS all bonuses from gear, buffs, and passives. Effective Stats are used for all combat calculations (damage, mitigation, etc.), but **only Inherent Stats** are used in the leveling growth formula.
