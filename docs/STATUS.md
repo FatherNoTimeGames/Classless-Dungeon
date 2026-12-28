@@ -26,4 +26,8 @@ The [Recruitment Lab](../tools/recruitment-lab/README.md) is available for compa
 
 Use this repository’s docs as the source of truth. Record each agreed decision and its reason on one owner page. Link related pages and distinguish confirmed, provisional, open and deferred work. Review changed pages, links and dependencies with every commit. Audit the full set at major milestones and every 20 commits, counting from the last audited revision using Git history.
 
-Migration source and last wiki revision reviewed: `afd3b990ce81d574d636a856da8e15b470f42d09`. All 63 source pages were carried over with relative links. The prior wiki audit history is retained in [Open Questions](Open-Questions.md). Last audited repository commit: `b7ccb5712c6f25d740995609e49189c475a5fbce`. The migration check compared all 63 pages with the source, validated relative links and reviewed control rules across the related pages. For the current count run `git rev-list --count b7ccb57..HEAD`.
+Migration source and last wiki revision reviewed: `afd3b990ce81d574d636a856da8e15b470f42d09`. All 63 source pages were carried over with relative links. The prior wiki audit history is retained in [Open Questions](Open-Questions.md).
+
+Last audited repository commit: `dd9f64358041f2e0632c835600acd7ae21d713d9`. Run `git rev-list --count dd9f643..HEAD` for the current interval.
+
+The 20-commit audit from `b7ccb57` through `dd9f643` checked all 64 docs pages, 1,060 local links across the docs and READMEs, and the 20 changed pages against their related rules. Nine legacy navigation stubs and the wiki sidebar remain for compatibility. E21 now reflects the Recruitment Lab. Reference, population and mock rendering tests passed. Shield Taunt placement and post-purchase equipment requirements remain open.
