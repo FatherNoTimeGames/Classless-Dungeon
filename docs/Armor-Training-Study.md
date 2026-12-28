@@ -22,7 +22,7 @@ Across all 64 combinations of starting STR and DEX from 3 through 10, the greats
 
 ## Block without a shield
 
-**Earlier comparison.** Test partial Block for everyone on blockable hits. At a matched proficiency, try 10% chance and 30% mitigation plus 0.5 percentage points per STR. A shield adds 15 percentage points of chance and 5 of mitigation. These are illustrative replacements for the baseline including Shield mastery. Avoid stacking the old bonus on top. Retain existing caps and bypass rules. At STR 20, expected damage reduction among attacks reaching Block is 4% without a shield and 11.25% with one. At 25% chance the existing Shield 20 baseline would prevent 12.5%. Test gear, buffs and Shield skill identity before changing the rules.
+**Earlier comparison.** Test partial Block for everyone on blockable hits. At a matched proficiency, try 10% chance and 30% mitigation plus 0.5 percentage points per STR. A shield adds 15 percentage points of chance and 5 of mitigation. These are illustrative replacements for the baseline including Shield mastery. Avoid stacking the old bonus on top. Retain existing caps and bypass rules. At STR 20, expected damage reduction among attacks reaching Block is 4% without a shield and 11.25% with one. At 25% chance the previous Shield 20 baseline would prevent 12.5%. Test gear, buffs and Shield skill identity before changing the rules.
 
 **Independent progression.** Compare passive Dodge, Parry and Block against existing sources before adding bonuses. Under the [defense order](Combat-Resolution.md#defensive-rolls), raising effective Dodge from 10% to 40% with 10% Parry and 10% Block reduces expected Blocks from 81 to 54 per 1,000 eligible attacks. Success-only XP would penalize later defenses. Test individual practice and observation. Check front-line versus back-line progression and farming incentives. Keep displacement and interruptions at encounter-appropriate rates.
 
@@ -30,7 +30,7 @@ Across all 64 combinations of starting STR and DEX from 3 through 10, the greats
 
 **Illustrative only.** Test [Block](Derived-Stats.md#block) levels 1–20. In percentage points, chance is `5 + 0.5 × Block` and mitigation is `25 + STR × (0.5 + 0.025 × Block)`. Hold the combined shield and mastery contribution at +15 chance and +5 mitigation. Apply the existing caps. Raising Block from 10 to 20 adds five points of chance and 2.5, 5 or 7.5 points of mitigation at STR 10, 20 or 30 respectively.
 
-At STR 20 and Block 20, expected reduction on attacks reaching Block rises from 6.75% to 15% with the shield. Check for wasted shield upgrades at the 30% chance cap and wasted permanent passives near 60% mitigation. Compare with STR alone determining inherent mitigation before adopting a formula.
+At STR 20 and Block 20, expected reduction on attacks reaching Block rises from 6.75% to 15% with the shield. The shield brings chance to 30%, ten points below the [provisional soft cap](Derived-Stats.md#block). Test further upgrades around that threshold and permanent passives near 60% mitigation. Compare with STR alone determining inherent mitigation before adopting a formula.
 
 ## Defensive practice
 

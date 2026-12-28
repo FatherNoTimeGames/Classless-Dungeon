@@ -12,8 +12,8 @@ Recruits and generated enemies share seven core stats and derived-stat calculati
 
 | Stat | Name | Function and related rules |
 | --- | --- | --- |
-| STR | Strength | Governs Physical Power. Damage scaling is determined by the equipped weapon item's authored 70/30 profile (see [Weapon Data Model](Weapon-Data-Model.md)). The Sword skill's default profile is 70 STR / 30 DEX; individual items may deviate. STR also feeds the Sword skill's Growth Split for `accumulated_skill_bonus`. |
-| DEX | Dexterity | Governs Precision. Damage scaling is determined by the equipped weapon item's authored 70/30 profile. The Dagger skill's default profile is 70 DEX / 30 AGI; individual items may deviate. DEX also feeds the Dagger skill's Growth Split for `accumulated_skill_bonus`. |
+| STR | Strength | Governs Physical Power and inherent [Block Mitigation](Derived-Stats.md#block). Damage scaling is determined by the equipped weapon item's authored 70/30 profile (see [Weapon Data Model](Weapon-Data-Model.md)). The Sword skill's default profile is 70 STR / 30 DEX; individual items may deviate. STR also feeds the Sword skill's Growth Split for `accumulated_skill_bonus`. |
+| DEX | Dexterity | Governs Precision and contributes to [Parry Chance](Derived-Stats.md#parry). Damage scaling is determined by the equipped weapon item's authored 70/30 profile. The Dagger skill's default profile is 70 DEX / 30 AGI; individual items may deviate. DEX also feeds the Dagger skill's Growth Split for `accumulated_skill_bonus`. |
 | VIT | Vitality | Governs Maximum Health. |
 | AGI | Agility | Governs Dodge Chance (Avoidance). Protects against both Physical Attacks and Projectile Magic. *(Note: Base movement speed is static for all characters to preserve RTwP tactical positioning; AGI does not increase movement speed).* |
 | INT | Intellect | Governs Maximum Mana capacity. Contributes spell/DoT damage according to the magic school's stat split. |
@@ -24,7 +24,7 @@ Recruits and generated enemies share seven core stats and derived-stat calculati
 
 ## Inherent vs. Effective Stats
 
-**Confirmed direction.** Armor training should leave modest differences in inherent attributes after gear is removed. A veteran of Heavy Armor should retain some Strength from carrying it. Armor choices should primarily shape survival. Review the existing splits and mastery benefits together, starting with Heavy Armor. The STR contribution, damage scaling and any role in blocking remain open.
+**Confirmed direction.** Armor training should leave modest differences in inherent attributes after gear is removed. A veteran of Heavy Armor should retain some Strength from carrying it. Armor choices should primarily shape survival. Review the existing splits and mastery benefits together, starting with Heavy Armor. The amount of STR gained, its damage scaling and its interaction with Block training remain open.
 
 **Deferred visual idea.** Explore gradual physique changes driven by inherent attributes. Test one Strength blend shape and its fit with modular armor before committing to production.
 

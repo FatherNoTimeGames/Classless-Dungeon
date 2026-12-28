@@ -20,7 +20,7 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 - **[Base Shell](Affixes-&-Modularity.md):** Foundational item template defining its slot and inherent weapon/armor properties. Every armor shell requires a set-family tag, including T0. Stat bonuses are affix-block properties.
 
-- **[Block](Combat-Resolution.md):** Defensive roll partially mitigating incoming damage. Governed by equipped Shield.
+- **[Block](Derived-Stats.md#block):** Partial mitigation available with or without a shield. Training improves chance and STR improves mitigation.
 
 - **[Buff](Status-Catalog.md):** Beneficial status effect applied to allies or self.
 
@@ -112,7 +112,7 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 - **[Perception](Skills-&-Proficiencies.md):** Character-owned detection of traps, false walls, and similar environmental features. Detailed abilities remain open; instant enemy-stat inspection is removed.
 
-- **[Parry](Combat-Resolution.md):** Secondary avoidance roll. Governed by equipped Weapon Skill Level. Fully mitigates damage.
+- **[Parry](Derived-Stats.md#parry):** Secondary avoidance roll based on Parry proficiency and DEX. Success prevents all damage.
 
 - **[Party Progression Reference](Enemy-Generation.md):** Initially, average active-party character level at mission launch. Enemy presets and the selected difficulty use this reference for the whole mission; gear and temporary effects do not change it. Historical party-stat snapshots are retired.
 

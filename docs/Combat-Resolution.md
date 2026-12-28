@@ -52,7 +52,7 @@ Damage and mitigation are split into **Physical** and **Elemental** categories.
 
 ## Accuracy and Mitigation
 
-To ensure fairness and eliminate "gearing taxes", Accuracy and Mitigation are decoupled from the core stat array.
+To ensure fairness and eliminate "gearing taxes", Accuracy and armor mitigation are decoupled from the core stat array.
 
 - **Accuracy (Chance to Hit):** Derived entirely from **Skill Level**. A character with Level 30 *Sword* has 30 Accuracy; a character with Level 30 *Fire Magic* has 30 Accuracy when casting direct Fire spells. This rolls against the target's AGI (Dodge).
 - **Status Application:** To eliminate "Double-RNG", statuses do not have a separate proc chance. If an ability explicitly states it applies a status "On Hit" (e.g., a Fireball applying Burn), the status is guaranteed to apply as long as the attack successfully bypasses the target's Dodge.
@@ -82,11 +82,11 @@ Final Hit Chance: 100% + 15 - 25 = 90%
 When an incoming attack successfully bypasses a target's Dodge (Avoidance), it is evaluated against secondary mitigation layers in the following strict order: Parry, Block, and finally Armor/Resistance.
 
 - **Dodge (Primary Avoidance):** Governed by **AGI** and **Light Armor proficiency**. If Dodge triggers, the attack is fully avoided. (See [Derived Stats](Derived-Stats.md) for exact formulas and caps).
-- **Parry (Secondary Avoidance):** Governed strictly by the target's **equipped Weapon Skill Level**.
-  - *Formula:* `Weapon Skill Level × 0.5`. Normal cap: 25%. Parry Mastery's authored +5-percentage-point cap increase raises it to 30% when applicable; it does not itself increase the calculated Parry Chance. Its early cap-component placement is under review. See [Derived Stats](Derived-Stats.md).
+- **Parry (Secondary Avoidance):** Use [Parry proficiency and DEX](Derived-Stats.md#parry).
+  - *Normal cap:* 25%. Parry Mastery's authored +5-percentage-point cap increase raises it to 30% when applicable; it does not itself increase the calculated Parry Chance. Its early cap-component placement is under review. See [Derived Stats](Derived-Stats.md).
   - *Effect:* If Parry triggers, it **fully mitigates** the incoming damage. Parry itself grants no counter-attack or GCD reset by default. A character may unlock a passive ability (via [Abilities & Spells](Abilities-&-Spells.md)) that grants a free counter-attack upon a successful Parry. The counter-attack is a **free instant attack** that bypasses both the GCD and the auto-attack timer.
 - **Block (Partial Mitigation):** Available with or without a shield. Use [Block proficiency, STR and equipment](Derived-Stats.md#block).
-  - *Block Chance Cap:* 30% total Block Chance.
+  - *Block Chance Cap:* Apply the [provisional chance soft cap](Derived-Stats.md#block).
   - *Block Mitigation:* STR determines the inherent amount. Shield benefits apply only while equipped.
   - *Permanent Soft Cap:* 60% Block Mitigation from permanent sources such as Shield skill, gear affixes, and passives.
   - *Absolute Hard Cap:* 75% Block Mitigation. Temporary long-cooldown abilities may exceed the 60% soft cap, but never the 75% hard cap.

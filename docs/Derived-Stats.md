@@ -23,12 +23,21 @@ Automatic armor proficiency benefits use the same coverage weights as XP: Chest/
 | Magic Resistance | WIS × 1.5 percentage points, with the WIS contribution capped at 40%. Add blanket Magic Resistance bonuses, such as Warding's +5 percentage points, to the same pool. Generic magic uses this pool, capped at 75%. For elemental magic, add the matching specific elemental resistance before applying the 75% total cap. |
 | Accuracy | Equal to the relevant Skill Level, plus flat modifiers from gear/statuses. Trades 1:1 against Dodge. Ordinary rolled hit chance is clamped 5–95%; explicit hit-roll bypasses follow [Combat Resolution](Combat-Resolution.md). |
 | Anti-Crit | 0.25% per armor skill level (all armor types), plus explicit gear and passives. |
-| Block Chance | [Block](#block) proficiency plus shield and other modifiers. Test cap 30%. |
+| Parry Chance | [Parry](#parry) proficiency and DEX. |
+| Block Chance | [Block](#block) proficiency plus shield and other modifiers. |
 | Block Mitigation | STR plus shield and other modifiers. Permanent soft cap 60%, absolute cap 75%. |
+
+## Parry
+
+**Confirmed direction.** Parry Chance depends on independent Parry proficiency and effective DEX. A success prevents all damage, so DEX affects how often the character parries. This replaces the weapon-level formula and lets defensive practice carry across weapon changes.
+
+**Open.** Compare a flat DEX contribution with one that increases as Parry improves. Test whether gear and training make the normal cap and mastery increase relevant. Coefficients and equipment eligibility remain open.
 
 ## Block
 
 **Confirmed direction.** All characters can partially block eligible attacks. Block proficiency determines inherent chance. STR determines inherent mitigation. A shield adds substantially to chance and modestly to mitigation. Shield mastery improves the equipped shield’s benefits. This lets a strong character brace without requiring a shield while preserving shield specialists’ reliability.
+
+**Provisional.** Target a soft cap near 40% for Block Chance on attacks reaching the Block roll. This leaves room for shield upgrades above the 30% training example. How gains above the soft cap work and whether chance needs a hard cap remain open. Block Mitigation has separate limits.
 
 **Open.** Test [STR scaling with Block training](Armor-Training-Study.md#strength-and-block-training). The old flat Shield mastery bonus of one percentage point per level up to 20 is superseded. Replacement values and chance cap tuning remain open.
 

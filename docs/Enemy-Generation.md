@@ -64,13 +64,13 @@ Rewards depend on both the mission's progression bracket and selected difficulty
 
 ## Generated Combat Values and Shared Caps
 
-The shared framework produces Max Health, Accuracy, Dodge, Parry where applicable, Shield Block Chance and Block Mitigation, Armor, blanket and specific Magic Resistances, Anti-Crit, damage range/type split, and auto-attack behavior. Weapon/natural-attack data and ability authoring still supply appropriate behavior; difficulty does not alter telegraphs.
+The shared framework produces Max Health, Accuracy, Dodge, Parry where applicable, Block Chance and Block Mitigation, Armor, blanket and specific Magic Resistances, Anti-Crit, damage range/type split, and auto-attack behavior. Weapon/natural-attack data and ability authoring still supply appropriate behavior; difficulty does not alter telegraphs.
 
 Retain the shared ordinary caps, explicit authored overrides, and firm absolute caps:
 
 - Dodge: normal cap 75%; an applicable authored +5-percentage-point cap increase raises it to 80%. Early cap-only benefits remain under review.
-- Parry: normal cap 25%; an applicable authored +5-percentage-point cap increase raises it to 30%. These modifiers do not themselves raise the underlying chance.
-- Block Chance: 30% max; Block Mitigation: 75% hard cap.
+- [Parry proficiency and DEX](Derived-Stats.md#parry): normal cap 25%; an applicable authored +5-percentage-point cap increase raises it to 30%. These modifiers do not themselves raise the underlying chance.
+- Use the shared [Block Chance soft cap](Derived-Stats.md#block) and 75% absolute Block Mitigation cap.
 - Armor: 75% max.
 - Magic Resistance: WIS contributes up to 40 percentage points; blanket bonuses add to the same pool. Generic magic resistance and each element's combined blanket + specific resistance cap at 75%, using the same rules as players in [Derived Stats](Derived-Stats.md).
 - Ordinary rolled hit chance: clamped 5–95% on both sides. `guaranteed_hit` bypasses hit/Dodge, Parry, and Block; `unavoidable` bypasses only hit/Dodge. Follow [Combat Resolution](Combat-Resolution.md) rather than treating the ordinary clamp as universal.

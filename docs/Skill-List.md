@@ -66,7 +66,7 @@ For [casts with both hands empty](Skill-XP.md#support-practice), the second reci
 
 ## Defensive skills
 
-**Confirmed direction.** Dodge, Parry and Block develop independently as passive skills. See [Block](Derived-Stats.md#block) for the agreed roles of STR and shields. Detailed tuning remains open. See [direct and observed practice](Skill-XP.md#defensive-practice).
+**Confirmed direction.** Dodge, Parry and Block develop independently as passive skills. See [Parry](Derived-Stats.md#parry) for DEX scaling and [Block](Derived-Stats.md#block) for STR and shields. Detailed tuning remains open. See [direct and observed practice](Skill-XP.md#defensive-practice).
 
 ## Armor Skills
 
