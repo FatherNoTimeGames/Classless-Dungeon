@@ -23,6 +23,10 @@ Ability purchases cannot be undone or refunded through a respec/reset. Character
 
 ## Threshold Choice Structure
 
+**Design target.** Aim for a consistent number of available abilities per skill, roughly ten, so players can anticipate the breadth of a new discipline. Decide whether to count starting functions and how to handle shared starters. The exact count, thresholds and applicability beyond character skills remain open. Keep the existing prototype roster separate.
+
+The XP-proportional point draft below describes ordinary progression. [Diminishing mastery](Skills-&-Proficiencies.md#skill-caps-and-thresholds) requires a separate post-cap adjustment whose formula is open.
+
 - Skill thresholds reveal abilities **in pairs**, offering a choice of what to purchase first. Apply this structure to every skill where practical, including player-owned skills and Hub crafting skills.
 - Character skills begin purchased choices at **Skill Level 2** after their level 1 starting ability. Numeric thresholds for player and Hub skills remain to be authored. Introduce meaningful choices at the first purchased threshold rather than several automatic progression unlocks first.
 - A pair can offer an **Active ability**, a **Passive ability**, or — at thresholds beyond Level 2 — an **upgrade or modified version of an already-known ability**, as appropriate to that skill. Player skill abilities remain meta progression passives.

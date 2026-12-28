@@ -17,11 +17,11 @@ First Aid remains character-owned. Its detailed mechanics are not yet designed; 
 
 ## Skill Caps and Thresholds
 
-The original minimum design target was **at least 20 levels**. A final maximum remains open. Gaps between ability thresholds widen as skills develop.
+**Confirmed direction — diminishing mastery.** At the soft cap, all ability choices for that skill have been revealed. Unpurchased choices still cost Skill Points. Higher levels continue to improve proficiency and grant permanent growth contributions and Skill Point credit at diminishing returns. This keeps long-term practice valuable while giving players a reason to try other skills. Individual combat bonuses retain their own limits.
 
-**Proposal for discussion.** Explore a soft cap near 100 for character skills and a curve comparable to [general character XP](Core-Stats-&-Progression.md#character-xp). Preserve [improvement through use](Skill-XP.md) and independent skill tracks. Compare single-skill and mixed builds over the same expedition history. Matching numeric XP costs alone does not produce matching pacing when action XP is split.
+**Provisional.** Test endgame entry around character level 50 and a skill soft cap of 50. The earlier 100 was illustrative. These are independent milestones because [character XP](Core-Stats-&-Progression.md#character-xp) is shared and [skill XP](Skill-XP.md) depends on use. Compare a specialist and a hybrid over the same expeditions. Keep widening gaps between [ability choices](Abilities-&-Spells.md#threshold-choice-structure).
 
-Before adopting the proposal, review [Accuracy, Parry and Block](Combat-Resolution.md), [armor benefits](Armor-Data-Model.md), paid catch-up, [Skill Points](Abilities-&-Spells.md), permanent growth and capped-share redistribution. Decide separately what continues beyond 100. A cap on one benefit does not cap the skill itself.
+**Open.** Choose the threshold, post-mastery rates and any ultimate limit. Review [Accuracy, Parry and Block](Combat-Resolution.md), [armor benefits](Armor-Data-Model.md), paid catch-up and capped-share redistribution. A soft cap alone does not stop a skill earning XP. See [validation](Tuning-&-Validation.md#mastery-pacing).
 
 Use the shared starting-function, paired-choice, and per-owner Skill Point model in [Abilities & Spells](Abilities-&-Spells.md) wherever practical, including player skills and Hub crafting skills. Starting abilities enable use and XP gain; later thresholds reveal pairs for purchase. Choosing one ability does not permanently exclude the other. Skill Point earning rates relative to ability availability remain open.
 

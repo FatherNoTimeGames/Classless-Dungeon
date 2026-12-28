@@ -58,7 +58,7 @@ Stat growth is directly influenced by a character's active skill investments. Eq
 
 ### Permanent Training Contribution — Agreed Rule
 
-An eligible combat-earned skill level grants permanent growth potential **proportional to its incremental XP cost**, distributed through the skill's canonical Growth Split:
+Through the [skill soft cap](Skills-&-Proficiencies.md#skill-caps-and-thresholds), an eligible combat-earned skill level grants permanent growth potential **proportional to its incremental XP cost**, distributed through the skill's canonical Growth Split:
 
 ```text
 training_contribution = growth_scale × completed_level_xp_cost / reference_xp_cost

@@ -27,6 +27,10 @@ This page owns reference builds, pacing targets, upgrade feel, headroom audits, 
 
 Use the [Recruitment Lab](../tools/recruitment-lab/README.md) to compare starting budgets, training histories and secondary role assignment. Test whether the relative advantage of high innate stats fades under equal training and whether experienced veterans remain competitive. Distinguish absolute from relative gaps. Compare several seeds and record role coverage and fit losses before recommending recruitment settings.
 
+### Mastery pacing
+
+Check when the first and last [ability pairs](Abilities-&-Spells.md#threshold-choice-structure) become affordable, especially for skills sharing one action award. Compare those points with endgame entry. Test [diminishing mastery](Skills-&-Proficiencies.md#skill-caps-and-thresholds) separately from the equal-XP checks for ordinary levels below. Increasing XP costs alone delays proportional awards without reducing rewards per XP. Measure total rewards for equal XP spent below and above the threshold. Check that new skill training remains attractive without making constant skill switching essential.
+
 ## Tuning Protocol
 
 ### Skill Point Reward Draft — Planned Validation
