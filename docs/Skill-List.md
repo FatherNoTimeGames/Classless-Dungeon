@@ -23,6 +23,10 @@ Melee weapon skills govern close-quarters physical tools and caster staves. They
 | Unarmed/Fists | 70 STR / 30 AGI | Baseline melee (Blunt). *(Inherent to all characters).* |  |
 | Staff | 70 WIS / 30 INT | 2H, melee-delivered 100% Magic default. | Earlier Blunt/Magic descriptions concern variant history, not a second default. See [Weapon Data Model](Weapon-Data-Model.md) / E17 in [Open Questions](Open-Questions.md). |
 
+### Staff abilities
+
+**Provisional.** Support both [casting through a Staff](Skill-XP.md#casting-with-a-staff) and melee play. Explore two or three melee-oriented choices among ten, or give more abilities uses in both roles. Leave the mix open until melee and caster builds have meaningful choices at several tiers.
+
 ## Weapon Skills (Ranged)
 
 Ranged weapon skills govern projectiles and caster wands.

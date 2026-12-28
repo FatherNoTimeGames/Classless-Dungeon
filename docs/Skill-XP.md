@@ -42,7 +42,11 @@ Strong Strike now uses normal equipped-hand routing; its former weapon-only exce
 
 ### Casting with a Focus
 
-**Provisional direction.** Qualifying casts train the spell’s school and the equipped Focus even when the caster never attacks with a weapon. A dedicated single-school caster starting both skills together should reach both masteries around the same time. This gives a spell-only character a way to develop their support skill through ordinary play. Holding a weapon during a cast gives it no practice. The award size, routing without a Focus and combined rates for casters who also attack remain open.
+**Provisional direction.** Qualifying casts train the spell’s school and the equipped Focus even when the caster never attacks with a weapon. A dedicated single-school caster starting both skills together should reach both masteries around the same time. This gives a spell-only character a way to develop their support skill through ordinary play. Equipping a weapon alone grants no practice. Whether a Wand also participates in the cast remains open.
+
+### Casting with a Staff
+
+**Agreed direction.** When the Staff channels a spell, the cast trains the school and Staff. Two-Handed trains through melee Staff attacks alongside Staff. The Staff can therefore develop through either role. Exact spell awards, other equipment combinations and combined training rates remain open.
 
 ### Hand Share XP
 

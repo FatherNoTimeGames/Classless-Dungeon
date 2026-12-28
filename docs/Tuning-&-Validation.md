@@ -29,6 +29,8 @@ Use the [Recruitment Lab](../tools/recruitment-lab/README.md) to compare startin
 
 ### Mastery pacing
 
+Compare [Staff casting](Skill-XP.md#casting-with-a-staff) alone with casting plus melee strikes. Check that only the strikes train Two-Handed. Measure Staff practice from both sources alongside Focus practice from casts and Wand attacks.
+
 Compare [Fire Magic and Focus](Skill-XP.md#casting-with-a-focus) from equal starting levels with auto-attacks disabled. Check first reveals and mastery times. Repeat with Wand attacks enabled and measure how much faster Focus advances when both actions train it. Compare with a martial specialist over the same combat time.
 
 Start Sword, Shield and [full Heavy Armor](Skill-XP.md#armor-skill-xp) together and check that equal practice produces comparable mastery timing. Compare mixed coverage, healing and attack rotations over equal combat time. Measure permanent growth separately and check that a consumed modifier does not double-count armor practice. Verify the [support-first schedule](Skills-&-Proficiencies.md#skill-caps-and-thresholds) at equal skill levels. Then swap shields for a second sword and confirm Dual Wield reveals use its own level. Record points available at each reveal and whether players change their purchases or simply wait for the next pair.
