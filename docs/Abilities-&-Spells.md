@@ -43,6 +43,8 @@ The XP-proportional point draft below describes ordinary progression. [Diminishi
 
 ## Skill Points
 
+**Open for reconsideration.** Evaluate a cap on total Skill Points per character together with reallocating purchases while preserving skill levels, revealed choices and training history. This could maintain tradeoffs while allowing experimentation. The current no-refund rule stands pending a decision. Review passive benefits, equipped actions and companion Directives when considering refunds.
+
 Abilities are acquired through discovery and deliberate purchases. Skill Points are the currency previously called Ability Points; they are not a second currency.
 
 - Skill Points are **general-use per owner**: an owner can spend their pool across their own skills rather than maintaining a currency for each skill.

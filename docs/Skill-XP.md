@@ -42,7 +42,7 @@ Strong Strike now uses normal equipped-hand routing; its former weapon-only exce
 
 ### Hand Share XP
 
-**Confirmed pacing goal.** At comparable qualifying practice, two Swords and a two-handed Sword should advance Sword at similar rates. Extra support skills come with the equipment and should not penalize specialization. Deliberately practicing different weapon families can spread that progress. Under the draft below, two Swords receive 12 Sword XP per 30 while a two-handed Sword receives 20. This misses the goal. The replacement weights and support skill pacing remain open.
+**Confirmed pacing goal.** At comparable qualifying practice, two Swords and a two-handed Sword should advance Sword at similar rates. **Confirmed support goal.** At comparable sustained use, both 1-Handed and Dual Wield should reach mastery around the time 2-Handed does for a greatsword user. Compare ordinary attacks and activated weapon abilities together. Extra support skills come with the equipment and should not penalize specialization. Deliberately practicing different weapon families can spread that progress. Under the draft below, two Swords receive 12 Sword XP per 30 while a two-handed Sword receives 20. This misses the goal. The replacement weights and how to achieve support parity remain open. Check total Skill Point credit and permanent growth before accepting a solution.
 
 **Status: PROVISIONAL BASELINE — open to discussion and tuning.** This applies to the entire hand-share system, including recipient selection, multiplicities, and allocation weights. The examples below are the current working baseline, not locked design. Any revised allocation must conserve the action's total XP budget.
 
