@@ -6,7 +6,7 @@ The Hub is the between-expedition base for party management, equipment, training
 
 ## Core Functions
 
-- **Party Management:** Hire, dismiss, and select the directly controlled character before departure. See [Classless Characters](Classless-Characters.md).
+- **Party Management:** Hire, dismiss, and select the directly controlled character before departure. See [opening party progression](Classless-Characters.md#opening-party-progression) for the first companion and hire. See [Classless Characters](Classless-Characters.md).
 - **Equipment Management:** Equip and unequip gear and manage the shared party inventory. See [Equipment & Build Synergy](Equipment-&-Build-Synergy.md).
 - **Ability Mastery:** Learn discovered abilities and spend the relevant owner's general-use Skill Points. Character purchases are also available mid-run through the Character Sheet; the Hub is not an exclusive character-learning gate. See [Abilities & Spells](Abilities-&-Spells.md).
 - **Training Grounds:** Recruits left behind can passively gain Skill XP in a chosen weapon or armor skill. See [Skills & Proficiencies](Skills-&-Proficiencies.md).

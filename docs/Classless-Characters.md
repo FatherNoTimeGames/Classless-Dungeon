@@ -17,6 +17,25 @@ Recruits have no fixed classes. Equipment, learned abilities and stat investment
 
 **Open.** Define how to assess fit, when to offer more variety and which loadouts each role supports. Keep recruit quality separate from the question of which starting job suits someone.
 
+## Recruit experience
+
+**Confirmed direction.** Recruits can arrive with previous experience. As the player advances, typical hire levels increase at a diminishing rate and the level gap widens. Around player level 10, level 5 hires should appear. The reference level, distribution and curve are open. Choosing a different adventurer in the Hub makes the reference important.
+
+**Provisional.** Leave recruits’ [Skill Points](Abilities-&-Spells.md) unspent so the player chooses their build. Separate prior skill levels, available points and learned abilities. Specify how pre-hire experience affects each and [permanent growth](Core-Stats-&-Progression.md). A higher character level alone does not guarantee an affordable or eligible ability. Check that the starting kit can perform its role even if the player saves points.
+
+## Opening party progression
+
+**Confirmed direction.** Establish the five-person party early in stages. Introduce [threat](Threat-&-Targeting.md) through manageable encounters before requiring reliable threat recovery.
+
+**Provisional tutorial.** Use the preferred starting role to tailor the opening without locking future builds. The first companion joins before the first hire. The first hire becomes party member three.
+
+| Player start | First companion | First hire | Teaching opportunity |
+| --- | --- | --- | --- |
+| Tank with a shield | Healer | DPS | Recommend a taunt for the player and a passive for the healer when each qualifies. A rogue-style hire could demonstrate an ability with an explicit positional benefit. |
+| DPS | Healer | Tank | Recommend spending the tank’s available points on a taunt. Show how its [Directive](Tactical-Directives.md) becomes eligible. |
+
+**Open.** Set the healer opening, remaining recruit timing and whether to prescribe the DPS build. Prefer testing an early purchasable taunt before granting one universally. The [current catalog](Ability-List.md) has no level 2 Shield taunt. Define its placement, eligibility and price before scripting the recommendation. Show recommendations only when the relevant skill threshold and point cost are met. Test declining the recommendation. These opening ideas do not expand the [first playable](Prototypes.md).
+
 ## Innate combat traits
 
 **Confirmed.** Each adventurer starts with one positive combat trait. The player chooses the first character’s trait. Recruits receive a random trait independent of attributes, quality, equipment and role. Keep the roll when balancing the starting roles on offer. Show it before hiring. Changing equipment, presets or the directly controlled adventurer preserves the trait.
