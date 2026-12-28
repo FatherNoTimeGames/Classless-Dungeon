@@ -29,6 +29,8 @@ Use the [Recruitment Lab](../tools/recruitment-lab/README.md) to compare startin
 
 ### Mastery pacing
 
+Test [combined practice](Skill-XP.md#combined-casting-and-weapon-practice) with identical starting stats and character XP. Compare casting alone, attacks alone and both together over equal combat time. Replay the same qualifying events by source to verify that combined XP equals the two subtotals before caps. Record mastery timing, permanent training contributions and resulting attributes at matched character levels. Check that Ability Point totals remain equal.
+
 Compare [Staff casting](Skill-XP.md#casting-with-a-staff) alone with casting plus melee strikes. Check that only the strikes train Two-Handed. Measure Staff practice from both sources alongside Focus practice from casts and Wand attacks.
 
 Compare [Fire Magic and Focus](Skill-XP.md#casting-with-a-focus) from equal starting levels with auto-attacks disabled. Check first reveals and mastery times. Verify that casting alone grants zero Wand XP and firing the Wand alone grants zero Fire Magic XP. Repeat with both actions and measure the effect on Focus mastery timing. Compare with a martial specialist over the same combat time.

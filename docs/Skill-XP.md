@@ -44,11 +44,15 @@ Strong Strike now uses normal equipped-hand routing; its former weapon-only exce
 
 **Provisional direction.** Qualifying casts train the spell’s school and the equipped Focus even when the caster never attacks with a weapon. A dedicated single-school caster starting both skills together should reach both masteries around the same time. This gives a spell-only character a way to develop their support skill through ordinary play. Equipping a weapon alone grants no practice.
 
-**Confirmed Wand role.** A Wand is an independent magical sidearm. With a Wand and Focus equipped, casting Fireball trains Fire Magic and Focus. Firing the Wand trains Wand and Focus through the [weapon split](#hand-share-xp). Only using both actions trains all three. The combined rate of Focus practice remains open.
+**Confirmed Wand role.** A Wand is an independent magical sidearm. With a Wand and Focus equipped, casting Fireball trains Fire Magic and Focus. Firing the Wand trains Wand and Focus through the [weapon split](#hand-share-xp). Only using both actions trains all three.
 
 ### Casting with a Staff
 
-**Agreed direction.** When the Staff channels a spell, the cast trains the school and Staff. Two-Handed trains through melee Staff attacks alongside Staff. The Staff can therefore develop through either role. Exact spell awards, other equipment combinations and combined training rates remain open.
+**Agreed direction.** When the Staff channels a spell, the cast trains the school and Staff. Two-Handed trains through melee Staff attacks alongside Staff. The Staff can therefore develop through either role. Exact spell awards and other equipment combinations remain open.
+
+### Combined casting and weapon practice
+
+**Confirmed.** Count each qualifying action once. Focus earns its normal share from both casts and Wand attacks. Staff earns its normal share from both channeled spells and melee strikes. The same skill can advance faster because the character practiced it through two distinct actions. Apply no extra bonus or penalty for overlap. Preserve each action’s allocation and the usual rules for multi-hit effects. [Measure mastery and growth](Tuning-&-Validation.md#mastery-pacing) before adding any special limits.
 
 ### Hand Share XP
 
