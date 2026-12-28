@@ -202,7 +202,7 @@ The repository includes design documentation and the Recruitment Lab. The game i
 
 **Pre-implementation checkpoint:** Review V1 abilities directly with the user before implementing them in Godot. Settle the test roster and essential behavior/values using [Ability List](Ability-List.md) and [Ability Tag Assignments](Ability-Tag-Assignments.md), including provisional placements and explicit prototype simplifications. [Prototypes](Prototypes.md) records this checkpoint.
 
-The original estimate was 27 skill catalog entries. Removing Scrutiny leaves 26 previously specified entries and one unfilled Perception Level 1 detection slot; older Perception Level 2 entries also need review. Strong Strike still appears under both Sword and Bow. Distinguish authored entries, planning slots, and unique implementations when estimating work.
+The original estimate was 27 skill catalog entries. See [current catalog coverage](Ability-Tag-Assignments.md) for counts after the Shield revision. Perception still has one unfilled Level 1 detection slot and its older Perception Level 2 entries also need review. Strong Strike still appears under both Sword and Bow. Distinguish authored entries, planning slots, and unique implementations when estimating work.
 
 **Inventory clarification:** Deduplicating Strong Strike gives 25 named skill-table abilities; adding universal Auto-Attack gives 26 distinct named catalog abilities. [Ability Tag Assignments](Ability-Tag-Assignments.md) covers all 26 plus the unfilled Perception starting slot. Named later concepts are tracked separately and do not count as complete abilities.
 

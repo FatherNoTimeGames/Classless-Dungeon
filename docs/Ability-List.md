@@ -70,13 +70,15 @@ The following abilities are specified for the V1 Prototype to test the core comb
 
 ### 4. Shield (Support)
 
-[Basic Taunt](Threat-&-Targeting.md#early-threat-access) belongs to Shield discovery. Its purchase tier and execution requirements remain open. The V1 test pair below is unchanged.
+The first pair offers active threat recovery or passive defense. [Taunt discovery and use](Threat-&-Targeting.md#early-threat-access) are confirmed. V1 test access remains subject to the roster review.
 
 | Unlock / choice and ability | Cost and behavior |
 | --- | --- |
 | V1 test access - Bulwark Slam (Active) | (20 Stamina) Blunt damage. Interrupts enemy casts and generates high Threat. |
-| Level 2 Choice A - Shield Charge (Active) | (30 Stamina) Dashes forward, dealing Blunt damage and applying `debuff_stun` (CC Threshold check) to the first enemy hit. |
+| Level 2 Choice A - Taunt (Active) | Recover an enemy’s attention. Range, cost, timing and delivery rules remain open. |
 | Level 2 Choice B - Reinforced Bulwark (Passive) | Increases Block Mitigation by +10%. This counts toward the 60% permanent soft cap and 75% absolute hard cap. |
+
+**Later Shield unlock — Shield Charge.** (30 Stamina) Dashes forward, dealing Blunt damage and applying `debuff_stun` (CC Threshold check) to the first enemy hit. Exact tier and paired option remain open. Retain as a candidate for V1 Stun testing.
 
 ### 5. Heavy Armor (Armor)
 
