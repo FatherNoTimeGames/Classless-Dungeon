@@ -166,7 +166,7 @@ Use `A` for the armor XP budget, distinct from the weapon/support budget `X`. Di
 | Hands | 1 |
 | Boots | 1 |
 
-With all five slots equipped, there are **7 shares**. Add the shares belonging to each armor type and distribute that action's armor budget proportionally. Four Heavy pieces with a Light helmet receive **6A / 7 Heavy XP** and **A / 7 Light XP**; all allocations total `A`. A full suit of one type receives the whole armor budget, rather than a separate full award for every piece. Empty-slot handling and capped-skill redistribution still require explicit rules.
+There are **7 shares** across the five armor slots. Empty armor slots assign their usual weight to [Unarmored](Skill-List.md#armor-skills). Add the shares belonging to each armor type and distribute that action's armor budget proportionally. Four Heavy pieces with a Light helmet receive **6A / 7 Heavy XP** and **A / 7 Light XP**; all allocations total `A`. A full suit of one type receives the whole armor budget, rather than a separate full award for every piece. With Heavy gear in every armor slot except the empty glove slot, a 14 XP armor award gives 12 Heavy and 2 Unarmored. All five armor slots empty give 14 Unarmored. Weapons have no effect on these shares. Capped-skill redistribution remains open.
 
 ### Eligibility and Action Normalization
 
@@ -191,7 +191,7 @@ Exact useful-effect tests for support/utility actions and the combined rate from
 
 - Verify a level 1 character using each [starting function](Abilities-&-Spells.md#discovery--default-spells) can reach the first purchase pair without buying an ability. Include a shield user without Bulwark Slam, a caster holding a Focus who never auto-attacks, and utility skills with field actions. Exact rates remain open.
 
-- Tune the armor budget and define empty-slot handling, useful-effect tests, combined action rates, and capped-skill behavior. The role-neutral rule, 2/2/1/1/1 XP weights, and exclusion of type-specific/defensive bonuses are agreed. Mastery uses matching coverage weights; numerical strength and partial-suit handling remain separate work; see E05/E14 in [Open Questions](Open-Questions.md).
+- Tune the armor budget and define useful-effect tests, combined action rates, and capped-skill behavior. The role-neutral rule, 2/2/1/1/1 XP weights, and exclusion of type-specific/defensive bonuses are agreed. Mastery uses matching coverage weights; numerical strength and partial-suit handling remain separate work; see E05/E14 in [Open Questions](Open-Questions.md).
 - Implement the agreed role-separated tag/Inspector authoring approach; exact schema names, requirements syntax, and validation remain to be specified.
 - Test the Shield and Focus allocations and specify remaining hand configurations.
 - Define remaining spell and utility awards, including numerical rates for casts of different durations.

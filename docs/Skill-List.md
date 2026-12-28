@@ -66,9 +66,11 @@ For [casts with both hands empty](Skill-XP.md#support-practice), the second reci
 
 ## Armor Skills
 
-**Open concept — Unarmored.** Explore treating uncovered slots as a separate discipline for monks and other builds. One option assigns empty slots their existing [coverage weights](Skill-XP.md#equipped-coverage-shares), sharing the same armor budget with worn pieces. Compare with requiring all armor slots empty. Decide how to distinguish the benefit from Light Armor, account for lost gear bonuses and avoid rewarding accidental gaps too strongly. No growth split, purchases or bonuses are set.
+**Agreed direction — Unarmored.** Empty armor slots train this discipline during qualifying actions using their [normal shares](Skill-XP.md#equipped-coverage-shares). Completed combat-earned levels contribute to [permanent growth](Core-Stats-&-Progression.md#permanent-training-contribution--agreed-rule) like other armor skills. This gives a character missing gloves a training choice and supports dedicated unarmored builds. There is no extra XP or growth multiplier for removing equipment.
 
-Armor skills govern survivability, mitigation layers, and avoidance. All armor skills grant scaling Anti-Crit and feed the stat growth engine based on the physical demands of the armor type.
+**Open.** Choose the stat split and inherent defenses. Explore a purchased passive with a larger benefit as more coverage is left empty, especially at zero pieces worn. Test whether specialization remains rewarding without making gear hunting redundant. Visual progression remains a design concern.
+
+Armor skills govern survivability, mitigation layers, and avoidance. Heavy, Medium and Light Armor grant scaling Anti-Crit and feed the stat growth engine based on the physical demands of the armor type.
 
 Armor XP comes from a separate, role-neutral budget for qualifying combat actions, divided by equipped type: Chest/Legs contribute 2 shares each and Head/Hands/Boots 1 each. Reuse action normalization; there are no type-specific or additional defensive-practice awards. Automatic armor mastery benefits use those same coverage weights; numerical strength and partial-suit handling remain open. The table describes skill identities, not combat-role restrictions. See [Skill XP](Skill-XP.md), [Armor Data Model](Armor-Data-Model.md), and [Open Questions](Open-Questions.md).
 

@@ -16,7 +16,7 @@ Characters equip items across **9 slots**: 5 Armor, 2 Weapon, and 2 Jewelry. The
 | Hands | Minor (1 XP share) | |
 | Boots | Minor (1 XP share) | |
 
-These weights divide the armor XP budget: Chest and Legs contribute 2 shares each; Head, Hands, and Boots contribute 1 each. With all five slots equipped, 4 Heavy pieces plus a Light helmet give 6 Heavy shares and 1 Light share: **6/7 Heavy and 1/7 Light**. The same role-neutral rule applies to qualifying combat actions without type-specific or additional defensive-practice awards. Smaller shares slow cross-training. Armor mastery uses the same coverage weights: with all five slots equipped, each type grants its coverage shares / 7 of its reference skill-level benefit. See [Skill XP](Skill-XP.md) and [Open Questions](Open-Questions.md).
+These weights divide the armor XP budget: Chest and Legs contribute 2 shares each; Head, Hands, and Boots contribute 1 each. With all five slots equipped, 4 Heavy pieces plus a Light helmet give 6 Heavy shares and 1 Light share: **6/7 Heavy and 1/7 Light**. The same role-neutral rule applies to qualifying combat actions without type-specific or additional defensive-practice awards. Empty slots direct their XP shares to [Unarmored](Skill-List.md#armor-skills). Smaller shares slow cross-training. Armor mastery uses the same coverage weights: with all five slots equipped, each type grants its coverage shares / 7 of its reference skill-level benefit. See [Skill XP](Skill-XP.md) and [Open Questions](Open-Questions.md).
 
 ## Weapon Slots (2)
 

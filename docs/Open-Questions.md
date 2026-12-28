@@ -36,7 +36,7 @@ Use [current repository workflow and status](STATUS.md). Historical audit notes 
 
 **Resolution:** Chest and Legs contribute 2 armor XP shares each; Head, Hands, and Boots contribute 1 each. A fully equipped character has 7 shares (1+2+2+1+1). A Light helmet with the other four pieces Heavy receives 1/7 Light and 6/7 Heavy of the qualifying action's separate, role-neutral armor XP budget. The former 8/9 and 1/9 were arithmetic errors, not a separate nine-share design.
 
-**Alternative not selected:** Equal one-share-per-piece allocation would give 4/5 Heavy and 1/5 Light in that example. The weighted option is now selected for both XP allocation and armor mastery benefits. Coverage expresses armor commitment and supports mixed training. Empty-slot handling and numerical mastery strength remain open under E14.
+**Alternative not selected:** Equal one-share-per-piece allocation would give 4/5 Heavy and 1/5 Light in that example. The weighted option is now selected for both XP allocation and armor mastery benefits. Coverage expresses armor commitment and supports mixed training. Empty armor slots train [Unarmored](Skill-List.md#armor-skills). Partial-suit mastery effects and numerical strength remain open under E14.
 
 **Source pages:** `Gear-Slots-&-Silhouette.md`, `Armor-Data-Model.md`.
 
@@ -126,7 +126,7 @@ The two-mission history, mission-before-last anchor, roster-swap resets, and pro
 
 **Resolved XP structure:** Qualifying combat actions generate a separate, role-neutral armor XP budget, divided among equipped armor types using E05's 2/2/1/1/1 weights. Reuse the action eligibility and normalization principles in [Skill XP](Skill-XP.md): effective intervals for auto-attacks, a common GCD-only award with bounded cooldown bonuses and authored exceptions for activated abilities, and no duplicate full awards from hits/ticks. There are no type-specific bonuses and no additional defensive-practice award for taking hits, dodging, or holding threat. Armor allocation is distinct from the conserved weapon/support hand budget.
 
-**Remaining XP work:** Tune the armor budget/rate, useful-effect tests for support/utility actions, combined auto-attack/ability rates, multi-hit/tick/trigger boundaries, empty-slot allocation, rounding, and capped-skill redistribution. Do not restore the retired encounter-wide pool or add defensive/type-specific bonuses while resolving these details.
+**Remaining XP work:** Tune the armor budget/rate, useful-effect tests for support/utility actions, combined auto-attack/ability rates, multi-hit/tick/trigger boundaries, rounding, and capped-skill redistribution. Do not restore the retired encounter-wide pool or add defensive/type-specific bonuses while resolving these details.
 
 **Retired brainstorm:** Heavy/Medium XP bonuses for taking hits (more for Heavy), Light bonuses for dodges/spells, Medium bonuses for attacks, and all worn types for highest threat were considered. These bonuses are not part of the adopted role-neutral system; armor types are not assigned to combat roles by XP triggers.
 
