@@ -42,6 +42,12 @@ Damage type split is separate from stat scaling split. For example, a Club may s
 | Throwing | 70 DEX / 30 LCK | Pierce/Blunt or authored physical split | Ranged physical weapon. LCK scaling does not make it magical. |
 | Wand | 70 INT / 30 WIS | 100% Magic | 1-Handed ranged magic filler. |
 
+### Caster equipment variants
+
+- **Confirmed.** A WIS-oriented Wand provides a one-handed ranged option for support builds. It uses the existing Wand skill. A 70 WIS / 30 INT weapon damage profile is provisional. [Wand skill growth](Skill-List.md) remains 70 INT / 30 WIS under the existing growth rule. Spell scaling remains school-specific.
+- **Confirmed.** A Scepter is a melee mace variant. Maces use the current Club skill. The Scepter’s exact scaling and damage split remain open.
+- **Design direction.** Reserve new ranged weapon skills for distinct ways to play. A different primary attribute alone fits an item variant. See [off-hand equipment](Gear-Slots-&-Silhouette.md) for Tomes.
+
 ### Deviation Rules
 
 - **Common items** should usually follow the weapon type's default stat scaling and damage type split.

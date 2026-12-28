@@ -7,6 +7,7 @@
 The first playable is awaiting scope approval. No Godot implementation yet.
 
 - **Confirmed.** [Combat direction](Design-Principles.md) follows the experience of playing one role in a dungeon party. [Direct control](Classless-Characters.md) stays with the character chosen in the Hub. [Companions](Tactical-Directives.md) run Directive presets from [recruitment](Classless-Characters.md), with matching basic gear. The same rules become editable in V2.
+- **Equipment.** [Caster variants](Weapon-Data-Model.md) give support builds a ranged Wand option and place Scepters in the melee mace family. Exact item values and recruit availability remain open.
 - **Next decision.** Define healer positioning and loadouts for the [five starting roles with controlled variation](Classless-Characters.md). Then settle the [first encounter](Prototypes.md) and review [ability specifications](Ability-Tag-Assignments.md) before building.
 - **Provisional.** The [global cooldown](Combat-Timing-&-Actions.md) remains 1.2 seconds pending discussion. Compare pacing while playing a single character.
 - **Known gaps.** [Enemy fixtures](Enemy-Catalog.md) lack full numbers. [Threat](Threat-&-Targeting.md) grace refresh and interrupt delivery are open. The [seed affixes](Affixes-&-Modularity.md) provide no eligible Minor for T1 armor or jewelry under the [loot budget](Loot-Generation.md).

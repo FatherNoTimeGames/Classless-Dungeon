@@ -38,7 +38,7 @@ Weapon proficiencies are split by **Weapon Type** (e.g., Sword, Axe, Club, Staff
 - A Greatsword trains both *Sword* and *2-Handed*. These are proficiency tracks, not minimum skill requirements to equip it; see [Equipment & Build Synergy](Equipment-&-Build-Synergy.md).
 - This allows a character who has mastered the *2-Handed* use case via Axes to easily swing a 2H Sword later, as they already possess the grip and stance training.
 - **Caster Weapons & Auto-Attack Delivery:** A weapon's type determines its auto-attack delivery and typical stat profile:
-  - *Wand:* 1-Handed, ranged auto-attack, INT-scaling profile. The pure-caster sidearm.
+  - *Wand:* 1-Handed, ranged auto-attack, INT-oriented by default with a [WIS-oriented variant](Weapon-Data-Model.md). The pure-caster sidearm.
   - *Staff:* 2-Handed, melee auto-attack, hybrid profiles authored per item/subtype (e.g., 70 WIS / 30 INT for battlemage damage; 70 WIS / 30 VIT for monk-style durability). Gives hybrid archetypes a melee weapon that still feeds magical kits.
   - All other types follow their physical form (bows/crossbows ranged; swords/axes/hammers/clubs melee).
 
