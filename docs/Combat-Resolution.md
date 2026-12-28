@@ -82,7 +82,7 @@ Final Hit Chance: 100% + 15 - 25 = 90%
 When an incoming attack successfully bypasses a target's Dodge (Avoidance), it is evaluated against secondary mitigation layers in the following strict order: Parry, Block, and finally Armor/Resistance.
 
 - **Dodge (Primary Avoidance):** Governed by **AGI** and **Light Armor proficiency**. If Dodge triggers, the attack is fully avoided. (See [Derived Stats](Derived-Stats.md) for exact formulas and caps).
-- **Parry (Secondary Avoidance):** Use [Parry proficiency and DEX](Derived-Stats.md#parry).
+- **Parry (Secondary Avoidance):** Use [Parry proficiency, DEX and attacker Accuracy](Derived-Stats.md#parry). Apply the Accuracy adjustment once when Parry is reached, including when `unavoidable` skips Dodge. The ordinary hit-roll clamp applies only to the hit roll.
   - *Normal cap:* 25%. Parry Mastery's authored +5-percentage-point cap increase raises it to 30% when applicable; it does not itself increase the calculated Parry Chance. Its early cap-component placement is under review. See [Derived Stats](Derived-Stats.md).
   - *Effect:* If Parry triggers, it **fully mitigates** the incoming damage. Parry itself grants no counter-attack or GCD reset by default. A character may unlock a passive ability (via [Abilities & Spells](Abilities-&-Spells.md)) that grants a free counter-attack upon a successful Parry. The counter-attack is a **free instant attack** that bypasses both the GCD and the auto-attack timer.
 - **Block (Partial Mitigation):** Available with or without a shield. Use [Block proficiency, STR and equipment](Derived-Stats.md#block).

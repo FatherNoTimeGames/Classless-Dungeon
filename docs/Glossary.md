@@ -6,7 +6,7 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 ## A
 
-- **[Accuracy](Skills-&-Proficiencies.md):** Measure of mastery with equipped tools. Derived from Skill Level. Rolls against Dodge Chance.
+- **[Accuracy](Derived-Stats.md#parry):** Relevant skill level plus modifiers. Opposes Dodge and Parry. Block is unaffected.
 
 - **[Affix Block](Affixes-&-Modularity.md):** Reusable, authored component attached to item shells. Provides stat bonuses, damage modifiers, status effects.
 
@@ -112,7 +112,7 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 - **[Perception](Skills-&-Proficiencies.md):** Character-owned detection of traps, false walls, and similar environmental features. Detailed abilities remain open; instant enemy-stat inspection is removed.
 
-- **[Parry](Derived-Stats.md#parry):** Secondary avoidance roll based on Parry proficiency and DEX. Success prevents all damage.
+- **[Parry](Derived-Stats.md#parry):** Secondary avoidance roll based on Parry proficiency and DEX, reduced by attacker Accuracy. Success prevents all damage.
 
 - **[Party Progression Reference](Enemy-Generation.md):** Initially, average active-party character level at mission launch. Enemy presets and the selected difficulty use this reference for the whole mission; gear and temporary effects do not change it. Historical party-stat snapshots are retired.
 

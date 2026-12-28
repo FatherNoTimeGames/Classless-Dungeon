@@ -69,7 +69,7 @@ The shared framework produces Max Health, Accuracy, Dodge, Parry where applicabl
 Retain the shared ordinary caps, explicit authored overrides, and firm absolute caps:
 
 - Dodge: normal cap 75%; an applicable authored +5-percentage-point cap increase raises it to 80%. Early cap-only benefits remain under review.
-- [Parry proficiency and DEX](Derived-Stats.md#parry): normal cap 25%; an applicable authored +5-percentage-point cap increase raises it to 30%. These modifiers do not themselves raise the underlying chance.
+- [Parry proficiency, DEX and opposing Accuracy](Derived-Stats.md#parry): normal cap 25%; an applicable authored +5-percentage-point cap increase raises it to 30%. These modifiers do not themselves raise the underlying chance.
 - Use the shared [Block Chance soft cap](Derived-Stats.md#block) and 75% absolute Block Mitigation cap.
 - Armor: 75% max.
 - Magic Resistance: WIS contributes up to 40 percentage points; blanket bonuses add to the same pool. Generic magic resistance and each element's combined blanket + specific resistance cap at 75%, using the same rules as players in [Derived Stats](Derived-Stats.md).
