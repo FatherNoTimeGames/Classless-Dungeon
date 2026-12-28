@@ -85,10 +85,9 @@ When an incoming attack successfully bypasses a target's Dodge (Avoidance), it i
 - **Parry (Secondary Avoidance):** Governed strictly by the target's **equipped Weapon Skill Level**.
   - *Formula:* `Weapon Skill Level × 0.5`. Normal cap: 25%. Parry Mastery's authored +5-percentage-point cap increase raises it to 30% when applicable; it does not itself increase the calculated Parry Chance. Its early cap-component placement is under review. See [Derived Stats](Derived-Stats.md).
   - *Effect:* If Parry triggers, it **fully mitigates** the incoming damage. Parry itself grants no counter-attack or GCD reset by default. A character may unlock a passive ability (via [Abilities & Spells](Abilities-&-Spells.md)) that grants a free counter-attack upon a successful Parry. The counter-attack is a **free instant attack** that bypasses both the GCD and the auto-attack timer.
-- **Block (Partial Mitigation):** Governed by the base **Block Chance** of an equipped Shield, plus any modifiers from abilities, gear, or passives.
+- **Block (Partial Mitigation):** Available with or without a shield. Use [Block proficiency, STR and equipment](Derived-Stats.md#block).
   - *Block Chance Cap:* 30% total Block Chance.
-  - *Base Block Mitigation:* 30%.
-  - *Shield Support Skill Bonus:* +1% Block Mitigation per Shield skill level, max +20% at skill level 20.
+  - *Block Mitigation:* STR determines the inherent amount. Shield benefits apply only while equipped.
   - *Permanent Soft Cap:* 60% Block Mitigation from permanent sources such as Shield skill, gear affixes, and passives.
   - *Absolute Hard Cap:* 75% Block Mitigation. Temporary long-cooldown abilities may exceed the 60% soft cap, but never the 75% hard cap.
   - *Effect:* If Block triggers, it mitigates incoming damage by the unit's current Block Mitigation value. Block does **not** prevent "On Hit" status application: the weapon still made contact, so On-Hit statuses apply at full strength and duration.

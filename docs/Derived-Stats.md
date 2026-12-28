@@ -23,8 +23,14 @@ Automatic armor proficiency benefits use the same coverage weights as XP: Chest/
 | Magic Resistance | WIS × 1.5 percentage points, with the WIS contribution capped at 40%. Add blanket Magic Resistance bonuses, such as Warding's +5 percentage points, to the same pool. Generic magic uses this pool, capped at 75%. For elemental magic, add the matching specific elemental resistance before applying the 75% total cap. |
 | Accuracy | Equal to the relevant Skill Level, plus flat modifiers from gear/statuses. Trades 1:1 against Dodge. Ordinary rolled hit chance is clamped 5–95%; explicit hit-roll bypasses follow [Combat Resolution](Combat-Resolution.md). |
 | Anti-Crit | 0.25% per armor skill level (all armor types), plus explicit gear and passives. |
-| Block Chance | Base Block Chance from the equipped Shield, plus modifiers from abilities, gear, or passives. Cap: 30% total. |
-| Block Mitigation | Base 30%, plus Shield Support Skill at +1% per skill level (max +20% at skill level 20), plus gear/passive/ability modifiers. Permanent sources soft cap at 60%. Absolute hard cap is 75%. Temporary long-cooldown abilities may exceed the 60% soft cap up to the 75% hard cap. |
+| Block Chance | [Block](#block) proficiency plus shield and other modifiers. Test cap 30%. |
+| Block Mitigation | STR plus shield and other modifiers. Permanent soft cap 60%, absolute cap 75%. |
+
+## Block
+
+**Confirmed direction.** All characters can partially block eligible attacks. Block proficiency determines inherent chance. STR determines inherent mitigation. A shield adds substantially to chance and modestly to mitigation. Shield mastery improves the equipped shield’s benefits. This lets a strong character brace without requiring a shield while preserving shield specialists’ reliability.
+
+**Open.** Test [STR scaling with Block training](Armor-Training-Study.md#strength-and-block-training). The old flat Shield mastery bonus of one percentage point per level up to 20 is superseded. Replacement values and chance cap tuning remain open.
 
 ## Related Pages
 

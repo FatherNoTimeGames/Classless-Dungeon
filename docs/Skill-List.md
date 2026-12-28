@@ -46,7 +46,7 @@ Support skills govern *how* a weapon is wielded. Their XP is allocated alongside
 
 | Skill | Growth split | Description and requirements | Notes |
 | --- | --- | --- | --- |
-| Shield | 70 VIT / 30 STR | Levels when wielding a Shield in the off-hand. Increases Block Mitigation by +1% per Shield skill level, max +20% at skill level 20, and unlocks Shield-specific abilities. |  |
+| Shield | 70 VIT / 30 STR | Levels when wielding a Shield in the off-hand. Improves the equipped shield’s benefits and unlocks Shield-specific abilities. See [Block](Derived-Stats.md#block). |  |
 | Focus | 70 WIS / 30 INT | Confirmed support skill for an equipped [off-hand Focus](Gear-Slots-&-Silhouette.md), including Tomes. Different Focus items share one skill line. | This fixed split supports Mana regeneration and complements Wand growth. Changing the equipped Focus leaves the split unchanged. [XP shares](Skill-XP.md), abilities and passive benefits remain open. |
 | Fencer | 70 AGI / 30 DEX | Levels when wielding a 1H weapon (or Unarmed) with an **empty** off-hand. Grants baseline Dodge and Crit bonuses, and unlocks mobility/parry abilities. |  |
 | Dual Wield | 70 DEX / 30 AGI | Levels when wielding two 1H weapons. Grants guaranteed off-hand strikes but applies a scaling damage penalty per hit. |  |
@@ -66,7 +66,7 @@ For [casts with both hands empty](Skill-XP.md#support-practice), the second reci
 
 ## Defensive skills
 
-**Confirmed direction.** Dodge, Parry and Block develop independently as passive skills. Their exact effects and relationship to existing attributes, equipment and proficiency bonuses remain open. See [direct and observed practice](Skill-XP.md#defensive-practice).
+**Confirmed direction.** Dodge, Parry and Block develop independently as passive skills. See [Block](Derived-Stats.md#block) for the agreed roles of STR and shields. Detailed tuning remains open. See [direct and observed practice](Skill-XP.md#defensive-practice).
 
 ## Armor Skills
 
