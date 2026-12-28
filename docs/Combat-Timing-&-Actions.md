@@ -92,7 +92,7 @@ When the game is paused, a Command Menu opens automatically. The same pause butt
 - Commands still obey GCD, cast locks, resources, range, status locks, cooldowns, and ability availability.
 - Each unit can queue a maximum of **3 pause commands** for now.
 - A queue limit of **1 per unit** should be prototyped later to compare feel.
-- After queued commands complete or expire, companions resume default behavior with any configured Directives. The player retains control of their chosen character.
+- After queued commands complete or expire, companions resume their active Directive set. The player retains control of their chosen character.
 - Focus-like targeting during pause is handled by **Attack Target**.
 - Persistent focus logic belongs in Tactical Directives.
 - Mark-type effects, including source-specific bonus damage against a marked target, are specified in [Ability List](Ability-List.md) and [Status Catalog](Status-Catalog.md).

@@ -372,4 +372,6 @@ Multiple routes, entrances, exits, and different mission experiences within fixe
 
 ## Directive Authoring Open Work
 
+See [Tactical Directives](Tactical-Directives.md) for confirmed preset behavior and open compatibility decisions.
+
 The established rules define the philosophy, slot limit, and pause override. Evaluation priority, scheduling, condition/action schemas, target selection, retry rules, conflict handling, and the editing UI are not yet specified. Do not infer those rules from the existence of ten slots.

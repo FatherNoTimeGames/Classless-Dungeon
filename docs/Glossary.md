@@ -162,7 +162,7 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 ## T
 
-- **[Tactical Directives](Tactical-Directives.md):** Player-programmed behavior logic for party members. 10 directive slots per character.
+- **[Tactical Directives](Tactical-Directives.md):** Companion behavior rules supplied by a preset or authored by the player. 10 directive slots per character.
 
 - **[Telegraph](Combat-Feedback.md):** Consistent authored visual/audio indicator of an incoming action. No skill or other mechanic modifies telegraphs. All reactable enemy behaviors remain telegraphed.
 

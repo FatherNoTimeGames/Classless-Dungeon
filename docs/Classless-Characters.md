@@ -2,17 +2,17 @@
 
 # Classless Characters
 
-Characters are blank-slate recruits without fixed classes. Equipment, learned abilities, and stat investment determine their roles. Establishing and refining the party is primarily an early/mid-game consideration; the game should emphasize developing that party rather than building an army or repeatedly replacing veterans. Late recruitment can remain an option without making recruitment optimization an expected endgame activity.
+Recruits have no fixed classes. At generation, each recruit receives a starting role from a small set of [Tactical Directive presets](Tactical-Directives.md) and basic equipment suited to that role. This gives recruits a useful starting job while leaving future development open. Equipment, learned abilities, and stat investment determine their roles. Establishing and refining the party is primarily an early/mid-game consideration; the game should emphasize developing that party rather than building an army or repeatedly replacing veterans. Late recruitment can remain an option without making recruitment optimization an expected endgame activity.
 
 Acquired equipment has no character-level, attribute, or proficiency equip gates. It helps newer recruits contribute while they develop their own skills and abilities; see [Equipment & Build Synergy](Equipment-&-Build-Synergy.md).
 
 ## Direct Control & The Party
 
-**Confirmed.** Create a starting character and recruit the rest of the party. In the Hub, choose one adventurer to play for the entire expedition. The other four members of a full party act autonomously using [default behavior and Tactical Directives](Tactical-Directives.md). Selecting a companion to give an order never transfers direct control.
+**Confirmed.** Create a starting character and recruit the rest of the party. In the Hub, choose one adventurer to play for the entire expedition. The other four members of a full party act autonomously using [Tactical Directives](Tactical-Directives.md). Selecting a companion to give an order never transfers direct control.
 
 - **Full Party Size:** Five characters.
 - **Hub Swapping:** The player chooses which party member they directly control in the Hub between expeditions. The controlled character cannot be changed during an expedition. See [Hub & Persistence](Hub-&-Persistence.md) for party management and the mission progression reference.
-- **In-Run Continuity:** If the directly controlled character is killed, downed, or mind-controlled during a run, the player cannot swap to another character mid-fight. The player must rely on the [Combat Overview](Combat-Overview.md) Pause Commands and the companions’ default behavior and any configured [Tactical Directives](Tactical-Directives.md) to manage the rest of the squad and recover the situation.
+- **In-Run Continuity:** If the directly controlled character is killed, downed, or mind-controlled during a run, the player cannot swap to another character mid-fight. The player must rely on the [Combat Overview](Combat-Overview.md) Pause Commands and the companions’ active [Tactical Directives](Tactical-Directives.md) to manage the rest of the squad and recover the situation.
 
 ## Roster and Lasting Builds
 

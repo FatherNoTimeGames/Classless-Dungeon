@@ -25,7 +25,7 @@ The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum 
 **Before Godot implementation:** Review the V1 abilities directly with the user and settle the test roster, each ability's purpose and essential behavior/values, and any deliberate prototype simplifications. Use [Ability List](Ability-List.md) and the review queue in [Ability Tag Assignments](Ability-Tag-Assignments.md) to resolve missing data, tags, timing, XP boundaries, and provisional skill placements. Record prototype choices separately from final-game progression.
 
 **Goal:** Prove the core combat math, RTwP feel, resource flow, and basic loot loop.
-**Party control — confirmed.** Follow [Hub-only character selection](Classless-Characters.md) in every playable party test. The previous all-manual test plan is superseded. Full programmable Directives remain in V2.
+**Party control — confirmed.** Follow [Hub-only character selection](Classless-Characters.md) in every playable party test. The previous all-manual test plan is superseded. Use the [Tactical Directive system](Tactical-Directives.md) for any autonomous companion test, even with only one preconfigured preset. Player editing remains in V2.
 
 **Proposed first playable — open for approval.** In one placeholder room, control a shield user alongside one autonomous healer against the Ember Caster. Test one routine pull, then repeat with a pause order to move the healer out of danger. Does the player stay engaged in their own combat while directing a companion? Expand if the healer handles routine healing, follows the order and resumes healing without a character switch or repeated prompting. Use fixed builds and a reset button. Decide when basic autonomy enters V1 and review the test abilities before implementation.
 
@@ -60,7 +60,7 @@ The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum 
 **Party Control:** The player continues to play one character and can customize companion behavior through Tactical Directives and issue tactical overrides via Pause Commands.
 
 ### In Scope (Must Build)
-*   **Tactical Directives:** Condition/Action logic slots, threat evaluation, and autonomous ability usage.
+*   **Tactical Directives:** Expose preset selection, editing and custom rule creation. Expand coverage of conditions, actions, threat evaluation and autonomous ability use.
 *   **Progression-Based Enemy Generator:** Shared actor attributes and combat formulas with authored enemy presets. Average active-party character level at mission launch supplies the initial progression reference; Easy/Normal/Hard adjust challenge and rewards around Normal. Freeze the selected baseline for the whole mission, including later spawns. Historical snapshots, roster resets, and gear/passive damping are retired. Curves, traits, difficulty values, and rewards remain tuning work in [Enemy Generation](Enemy-Generation.md).
 *   **Hub Crafting Bench:**
     *   Forge T0 Base Shells using Scraps + basic Materials.

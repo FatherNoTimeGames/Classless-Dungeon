@@ -2,13 +2,17 @@
 
 # Tactical Directives
 
-Tactical Directives are player-programmed behavior rules for party members. This is the system previously referred to as AI Directives. Its purpose is to execute the player's strategy predictably and explainably.
+Tactical Directives are preset or player-authored behavior rules for party members. This is the system previously referred to as AI Directives. Its purpose is to execute the player's strategy predictably and explainably.
 
 ## Default behavior and orders
 
-**Confirmed.** Companions act on their own even with no player-authored rules. An explicit order temporarily overrides routine behavior. Once the order finishes or expires, the companion resumes autonomous behavior. See [party control](Classless-Characters.md) and [pause commands](Combat-Timing-&-Actions.md).
+**Confirmed.** A role preset is a starting set of Tactical Directives. The same rules and ten-slot limit govern both default and customized behavior. This lets companions contribute immediately and lets players inspect and adjust the behavior they already know.
 
-**Open.** Decide which actions defaults cover, how equipped abilities influence those choices, and how player-authored rules interact with defaults. Test whether the party can handle an ordinary pull while the player concentrates on their own role.
+[Recruitment](Classless-Characters.md) supplies the starting preset. Once editing is available, players can modify that recruit’s set, build a new one from scratch or apply another preset. Changing presets does not teach abilities or bypass equipment requirements.
+
+**Orders.** An explicit order temporarily overrides routine behavior. Once the order finishes or expires, the companion resumes autonomous behavior. See [party control](Classless-Characters.md) and [pause commands](Combat-Timing-&-Actions.md).
+
+**Open.** Define the initial preset roster and rules. Decide how to handle a missing ability or incompatible equipment when changing presets, including what happens when requirements are met later. Test whether the party can handle an ordinary pull while the player concentrates on their own role.
 
 ## Established Rules
 
@@ -27,7 +31,7 @@ Directive presets and conditions/actions are data-driven content authored throug
 
 ## Prototype Scope
 
-See [Prototypes](Prototypes.md) for the distinction between basic autonomy and programmable rules.
+See [Prototypes](Prototypes.md) for the distinction between running presets and editing rules.
 
 ## Related Pages
 
