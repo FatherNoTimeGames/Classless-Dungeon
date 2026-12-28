@@ -42,7 +42,9 @@ Strong Strike now uses normal equipped-hand routing; its former weapon-only exce
 
 ### Casting with a Focus
 
-**Provisional direction.** Qualifying casts train the spell’s school and the equipped Focus even when the caster never attacks with a weapon. A dedicated single-school caster starting both skills together should reach both masteries around the same time. This gives a spell-only character a way to develop their support skill through ordinary play. Equipping a weapon alone grants no practice. Whether a Wand also participates in the cast remains open.
+**Provisional direction.** Qualifying casts train the spell’s school and the equipped Focus even when the caster never attacks with a weapon. A dedicated single-school caster starting both skills together should reach both masteries around the same time. This gives a spell-only character a way to develop their support skill through ordinary play. Equipping a weapon alone grants no practice.
+
+**Confirmed Wand role.** A Wand is an independent magical sidearm. With a Wand and Focus equipped, casting Fireball trains Fire Magic and Focus. Firing the Wand trains Wand and Focus through the [weapon split](#hand-share-xp). Only using both actions trains all three. The combined rate of Focus practice remains open.
 
 ### Casting with a Staff
 
