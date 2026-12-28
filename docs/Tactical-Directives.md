@@ -12,7 +12,11 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Orders.** An explicit order temporarily overrides routine behavior. Once the order finishes or expires, the companion resumes autonomous behavior. See [party control](Classless-Characters.md) and [pause commands](Combat-Timing-&-Actions.md).
 
-**Open.** Define the initial preset roster and rules. Decide how to handle a missing ability or incompatible equipment when changing presets, including what happens when requirements are met later. Test whether the party can handle an ordinary pull while the player concentrates on their own role.
+**Preset compatibility — confirmed.** Players can apply a preset even when a character lacks a required ability or item. Keep each affected Directive visible in its original position, show all unmet requirements and skip it during evaluation. Other eligible rules continue to work. When the character meets all requirements, automatically re-enable the affected rule in place. Recheck compatibility after ability and equipment changes. This preserves the player’s plan and shows what the recruit still needs.
+
+**Validation.** Apply a preset with a rule requiring both an unknown ability and missing gear. Learn the ability and verify that the gear warning remains. Equip the gear and verify that the rule becomes eligible without reapplying the preset. Unequip it and check that the rule becomes unavailable again.
+
+**Open.** Define the initial preset roster and rules. Test whether the party can handle an ordinary pull while the player concentrates on their own role.
 
 ## Established Rules
 

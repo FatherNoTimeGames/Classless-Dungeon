@@ -7,7 +7,7 @@
 The first playable is awaiting scope approval. No Godot implementation yet.
 
 - **Confirmed.** [Combat direction](Design-Principles.md) follows the experience of playing one role in a dungeon party. [Direct control](Classless-Characters.md) stays with the character chosen in the Hub. [Companions](Tactical-Directives.md) run Directive presets from [recruitment](Classless-Characters.md), with matching basic gear. The same rules become editable in V2.
-- **Next decision.** Decide what happens when a preset calls for an unlearned ability or incompatible gear. Define the first companion preset. Then settle the [first encounter](Prototypes.md) and review [ability specifications](Ability-Tag-Assignments.md) before building.
+- **Next decision.** Define the first companion preset using the [confirmed compatibility rules](Tactical-Directives.md). Then settle the [first encounter](Prototypes.md) and review [ability specifications](Ability-Tag-Assignments.md) before building.
 - **Provisional.** The [global cooldown](Combat-Timing-&-Actions.md) remains 1.2 seconds pending discussion. Compare pacing while playing a single character.
 - **Known gaps.** [Enemy fixtures](Enemy-Catalog.md) lack full numbers. [Threat](Threat-&-Targeting.md) grace refresh and interrupt delivery are open. The [seed affixes](Affixes-&-Modularity.md) provide no eligible Minor for T1 armor or jewelry under the [loot budget](Loot-Generation.md).
 - **Deferred goal.** Revisit a web theorycrafting tool inspired by GrimTools once classless build rules stabilize. A possible first test is comparing one build’s derived stats in the game and browser using the same versioned data. Scope, hosting and implementation remain open.
