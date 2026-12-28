@@ -31,6 +31,8 @@ Use this repository’s docs as the source of truth. Record each agreed decision
 
 Migration source and last wiki revision reviewed: `afd3b990ce81d574d636a856da8e15b470f42d09`. All 63 source pages were carried over with relative links. The prior wiki audit history is retained in [Open Questions](Open-Questions.md).
 
-Last audited repository commit: `dd9f64358041f2e0632c835600acd7ae21d713d9`. Run `git rev-list --count dd9f643..HEAD` for the current interval.
+Last audited repository commit: `667eb352fca5a06f80ba3b576ec3c401fbb49951`. Run `git rev-list --count 667eb35..HEAD` for the current interval.
 
 The 20-commit audit from `b7ccb57` through `dd9f643` checked all 64 docs pages, 1,060 local links across the docs and READMEs, and the 20 changed pages against their related rules. Nine legacy navigation stubs and the wiki sidebar remain for compatibility. E21 now reflects the Recruitment Lab. Reference, population and mock rendering tests passed. Shield Taunt placement and equipment requirements were open at that checkpoint.
+
+The audit from `dd9f643` through `667eb35` covered 20 commits and 26 changed pages. Checks passed for 64 design pages, 1,107 local links including the READMEs, retired progression terminology and the existing Recruitment Lab tests. Combined practice rates and their effect on growth still need simulation.
