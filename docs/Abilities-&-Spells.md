@@ -81,7 +81,9 @@ owner_point_remainder = available_credit - skill_points_awarded
 
 **Confirmed direction.** Prices rise across tiers and should reflect how much an ability contributes in play. Consider how often it helps, what it accomplishes and what it costs to use. Include prevention, control and support when comparing choices. Early abilities should remain useful after mastery.
 
-**Provisional.** Start both options in each successive pair at 1, 2, 3, 4 and 5 points per ability. This lets the first point buy either level 2 choice. At these prices a complete tree costs 30 points and three cost 90. Use 90 as a test cap and revisit it if prices change. Whether individual abilities within a pair can differ in price remains open.
+**Confirmed.** Both abilities revealed in a pair cost the same so players can choose based on build fit. If one consistently offers greater value, adjust its effect or move it to a more suitable tier while designing the pair.
+
+**Provisional.** Start both options in each successive pair at 1, 2, 3, 4 and 5 points per ability. This lets the first point buy either level 2 choice. At these prices a complete tree costs 30 points and three cost 90. Use 90 as a test cap and revisit it if prices change.
 
 ## Skill Point refunds
 
