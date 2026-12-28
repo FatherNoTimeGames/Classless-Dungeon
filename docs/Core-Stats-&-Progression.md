@@ -75,6 +75,8 @@ Skill levels earned in combat are permanent. The `accumulated_skill_bonus` grant
 
 ### New Hire Minimums
 
+[Starting role assignment](Classless-Characters.md#recruitment-and-starting-roles) uses these attributes after generation.
+
 **Recruit-generation direction:** Constrain total starting stats through a fixed budget or narrow total range, favoring different strengths over universally superior rolls. Exact totals and distribution are not selected. An ideal distribution for a particular build may still exist, but its advantage should not make late-game recruit hunting the expected progression path. Veterans retain their earned progression.
 
 The original numeric baseline below is retained pending reconciliation with the constrained-total rule; its minimum alone is not a complete generation specification and does not approve an all-maximum recruit.

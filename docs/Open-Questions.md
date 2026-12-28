@@ -252,6 +252,8 @@ Obsolete loose blocks can be recycled toward newer recipes with generous partial
 
 ### Equipment Access and Recruitment — Direction Established
 
+[Starting roles](Classless-Characters.md#recruitment-and-starting-roles) follow attribute generation. The earlier wiki discussed investing in a veteran versus hiring a high-potential prodigy. Whether exceptional or poor recruits differ in total points, in suitability for particular builds or both remains open. No quality bands or probabilities are confirmed.
+
 Acquired gear has no character-level, attribute, class, or proficiency equip gates. Slot/hand compatibility and ability-use requirements remain. Gear helps recruit catch-up without replacing personal skill/ability progression; validate mixed-level-party scaling accordingly.
 
 Party establishment/recruitment is primarily an early/mid-game consideration; building an army or repeatedly replacing veterans is not the intended focus. Constrain starting-stat totals through a fixed budget or narrow range so recruits offer different strengths rather than universally superior rolls. Exact totals/distribution, compatibility with the preserved 3–10 per-stat / minimum-28 baseline, and the strength of role-optimal candidates remain to be determined. See [Classless Characters](Classless-Characters.md) and [Core Stats & Progression](Core-Stats-&-Progression.md).
