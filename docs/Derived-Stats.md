@@ -8,6 +8,8 @@ Derived combat and resource values use Effective Stats and relevant proficiencie
 
 Automatic armor proficiency benefits use the same coverage weights as XP: Chest/Legs 2 each, Head/Hands/Boots 1 each. With all five slots equipped, multiply each type's reference skill-level benefit by its coverage shares / 7. The Light Dodge and armor Anti-Crit entries below are those reference baselines, not full bonuses from one piece. Sum the coverage-scaled Anti-Crit contributions of the equipped types. Numerical coefficients and partial-suit handling remain open to tuning/definition. See [Armor Data Model](Armor-Data-Model.md) and [Open Questions](Open-Questions.md).
 
+**Under review.** See [defensive masteries](Abilities-&-Spells.md#defensive-masteries) for purchase rules and cap comparisons. The figures below remain provisional.
+
 **Cap precedence:** Explicit ability cap increases modify ordinary caps in percentage points. Parry Mastery's +5 points changes the normal 25% Parry cap to 30%; Evasion Mastery's +5 points changes the normal 75% Dodge cap to 80% when learned/applicable. Their early placement remains under review. Increasing a cap adds nothing to the underlying uncapped chance; it only improves effective chance when that value exceeds the old cap. Separately declared absolute caps, such as Block Mitigation's 75%, remain firm; an ordinary cap modifier does not override them. Multiple cap-increase stacking and upper bounds beyond these authored exceptions still need definition. See [Abilities & Spells](Abilities-&-Spells.md) and E11 in [Open Questions](Open-Questions.md).
 
 ## Derived Stat Conversions

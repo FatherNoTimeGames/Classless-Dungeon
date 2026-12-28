@@ -37,6 +37,12 @@ Count the [starting function](#discovery--default-spells) separately. Strong Str
 - Choices determine learning order, not permanent exclusion. **Every ability must remain learnable**, subject to its availability requirements and Ability Point cost. Buying one member of a pair does not lock the other.
 - At Skill Level 2 specifically, **Strong Strike upgrades are excluded** from the choice pool.
 
+### Defensive masteries
+
+**Confirmed.** A character may buy and benefit from all three defensive mastery passives for Dodge, Parry and Block. Each requires its own skill qualification and Ability Point purchase. A dodge tank can invest in backup defenses without losing access to Dodge mastery. These purchases are separate from automatic skill proficiency benefits.
+
+**Open.** Review the two existing cap increases and the proposed Block mastery together. Test whether a dedicated dodge tank can exceed 50% effective Dodge against representative endgame attackers. Compare closer soft caps against the [current tuning baseline](Derived-Stats.md). Account for Accuracy, attack eligibility, partial Block mitigation and the cost of reaching all three caps. Exact caps, costs and skill requirements remain open.
+
 **Cap-increase progression:** Abilities whose only benefit is raising a stat cap belong later in progression, when approaching that cap is relevant. Raising a cap does not raise the underlying stat. An ability that also directly increases the affected stat can be appropriate earlier because it has immediate value; placement and magnitude still require tuning. Existing early cap components in Parry Mastery and Evasion Mastery need review under this rule. A counter-attack or movement bonus is a separate useful effect, not a direct increase to Parry or Dodge chance. No replacement threshold or new chance bonus is selected here.
 
 **Confirmed character purchase rule.** The associated skill level is the only unlock requirement. Once revealed, either option can be bought for its listed price, even as the first purchase in that tree. No earlier purchase, minimum tree spend or other skill is required. Training continues without purchases. Equipment and combat conditions still govern use. Design upgrades around free functions or make them independently usable so a refund cannot strand a later purchase.
