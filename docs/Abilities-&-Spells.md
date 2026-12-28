@@ -33,13 +33,13 @@ The XP-proportional point draft below describes ordinary progression. [Diminishi
 
 - Skill thresholds reveal abilities **in pairs**, offering a choice of what to purchase first. Apply this structure to every skill where practical, including player-owned skills and Hub crafting skills.
 - Character skills begin purchased choices at **Skill Level 2** after their level 1 starting ability or function. Numeric thresholds for player and Hub skills remain to be authored. Introduce meaningful choices at the first purchased threshold rather than several automatic progression unlocks first.
-- A pair can offer an **Active ability**, a **Passive ability**, or — at thresholds beyond Level 2 — an **upgrade or modified version of an already-known ability**, as appropriate to that skill. Player skill abilities remain meta progression passives.
+- A pair can offer an **Active ability**, a **Passive ability**, or — at thresholds beyond Level 2 — an **upgrade or modified version of a starting function**, as appropriate to that skill. Player skill abilities remain meta progression passives.
 - Choices determine learning order, not permanent exclusion. **Every ability must remain learnable**, subject to its availability requirements and Skill Point cost. Buying one member of a pair does not lock the other.
 - At Skill Level 2 specifically, **Strong Strike upgrades are excluded** from the choice pool.
 
 **Cap-increase progression:** Abilities whose only benefit is raising a stat cap belong later in progression, when approaching that cap is relevant. Raising a cap does not raise the underlying stat. An ability that also directly increases the affected stat can be appropriate earlier because it has immediate value; placement and magnitude still require tuning. Existing early cap components in Parry Mastery and Evasion Mastery need review under this rule. A counter-attack or movement bonus is a separate useful effect, not a direct increase to Parry or Dodge chance. No replacement threshold or new chance bonus is selected here.
 
-**Progression independence:** Purchasing a newly available ability is not required for a skill to continue earning XP or gaining levels. Revealing a pair offers a purchase decision without requiring an immediate selection. Ability availability requirements still apply when spending points. A proposed purchase requirement would change this rule; none is adopted.
+**Confirmed character purchase rule.** The associated skill level is the only unlock requirement. Once revealed, either option can be bought for its listed price, even as the first purchase in that tree. No earlier purchase, minimum tree spend or other skill is required. Training continues without purchases. Equipment and combat conditions still govern use. Design upgrades around free functions or make them independently usable so a refund cannot strand a later purchase.
 
 ## Skill Points
 

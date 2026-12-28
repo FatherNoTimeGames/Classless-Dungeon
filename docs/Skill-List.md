@@ -98,6 +98,10 @@ Non-combat, tactical, or field-support skills that manipulate the battlefield, i
 | Beast Taming | 70 WIS / 30 AGI | Taming, commanding, and synergizing with animal companions. | Canonical Name: Beast Taming. Retain the `beast_taming` tag; the alternate "Animal Handling" label from the condensed export is not adopted. |
 | Stealth | 70 AGI / 30 DEX | Physical concealment, sneaking, backstabs, and trap disarming. (Distinct from the magical cloaking of Shadow Magic). |  |
 
+### Possible additional skills
+
+**Open concepts.** Consider Anatomy skills trained by attacking the corresponding enemy type, plus Leadership and Logistics. Decide ownership, qualifying events, point credit and growth effects before adding them to the simulation. Multiple skills may train during one action. Check whether additional practice accelerates [point income](Abilities-&-Spells.md#skill-points). Perception and Stealth are already character skills. Cartography remains player-owned.
+
 ## Player-Owned Skills
 
 These skills belong to the player independently of recruits. Their abilities are meta progression passives, and they do not interact with character training. Character growth splits, Hand Share XP, and character skill caps do not automatically apply.
