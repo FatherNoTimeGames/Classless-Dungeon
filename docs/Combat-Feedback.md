@@ -124,7 +124,7 @@ Players should be able to create multiple combat log views.
 
 ## Tactical Directive Explanation
 
-When an ally acts because of Tactical Directives, the combat log must explain why.
+When an ally acts because of Tactical Directives, the combat log must explain why. The [party intent display](Interface-Design.md#party-intent) uses the same rule and reason. Turning off that display preserves the log.
 
 Example success:
 

@@ -35,6 +35,14 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 
 **Open.** Choose indicator placement and test the remaining button mappings. See [pause rules](Combat-Timing-&-Actions.md#pause-commands) for confirmed A, B and Start behavior.
 
+### Party intent
+
+**Confirmed.** During tactical pause, show the entire party’s current intent by default, including autonomous actions and confirmed orders. Offer a selected-member-only view. During live combat, default to the selected member for these aids to reduce clutter. Keep the usual party and enemy status indicators visible according to the HUD settings.
+
+Let players independently toggle target lines, movement paths, current ability icons, numbered destinations for queued movement orders and [Directive explanations](Combat-Feedback.md#tactical-directive-explanation). Preserve [combat telegraphs](Combat-Feedback.md#telegraphs--readability) in every view. Focus changes affect the display only.
+
+**Test.** Pause while a healer casts on the tank and a damage dealer moves out of a hazard. Queue another move. Check that the current target, current path, queued destination and hazard remain distinguishable. Switch to the selected-member view, then resume and verify that the orders remain intact.
+
 ### Tactical pause queue
 
 **Confirmed.** Warn when a selected ability costs more resources than the character currently has. Allow confirmation despite this warning. Prevent confirmation if required equipment is missing.
