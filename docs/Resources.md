@@ -12,7 +12,7 @@ The resource framework is extensible. Stamina and Mana are the initial types; ad
 
 - Ordinary movement costs no Stamina.
 - Abilities declare each required resource type and cost.
-- Insufficient spendable resources block the action; Stamina reserved by a pending modifier is unavailable to other abilities.
+- Insufficient spendable resources block the action; Resources reserved by a pending modifier or a timed spell are unavailable to other abilities.
 - Communicate insufficiency through UI, audio, and the combat log.
 
 ### Downing and Resurrection
@@ -41,7 +41,15 @@ available_stamina = current_stamina - reserved_stamina
 
 **Example:** At 100 Stamina, readying Strong Strike leaves 100 current, 10 reserved, and 90 available. Executing the modified attack leaves 90 current, 0 reserved, and 90 available. Cancelling before execution instead leaves 100 current, 0 reserved, and 100 available, assuming no other spending/regeneration occurred.
 
-Cost/cap changes or external drains while a reservation exists require further rules; do not silently allow overspending or negative availability. This section does not change ordinary ability costs or define new Mana reservation behavior.
+Cost/cap changes or external drains while a reservation exists require further rules; do not silently allow overspending or negative availability. See the separate timed-spell reservation below for Mana.
+
+### Timed Spell Reservations
+
+**Confirmed.** Timed spells reserve their Mana cost when casting starts. Successful execution spends that reservation exactly once. Interruption or cancellation before execution releases it without spending Mana or awarding skill XP. Use the same available-resource accounting as for pending attack modifiers, with Mana held separately from Stamina. A reservation does not create extra regeneration capacity.
+
+For example, a Mending Light cast costs 15 Mana. Starting at 60 Mana leaves 60 current and 45 available while casting. A completed cast leaves 45 current and available; an interrupted cast instead leaves 60 current and available, ignoring regeneration and other effects. The GCD and cast locks follow [Combat Timing & Actions](Combat-Timing-&-Actions.md#cast-bars--casting-states). Ordinary effect resolution and meaningful-use XP rules still apply after execution; a completed cast's costs are not refunded simply because its effect is ineffective.
+
+**Open.** Author the cost boundaries of channelled and multi-delivery spells, resource drains and capacity changes during reservations. Do not permit negative spendable balances.
 
 ## Stamina Authoring Rules
 

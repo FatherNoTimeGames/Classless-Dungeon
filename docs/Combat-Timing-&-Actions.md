@@ -43,7 +43,9 @@ Cast bars are part of the core combat simulation because they define timing, int
 - **Visible Cast Times:** Major spells, heals, channels, and other timed abilities display cast bars.
 - **Full Cast Interruptibility:** A cast is interruptible for its full duration unless the cast or caster has an explicit uninterruptible property.
 - [Interrupt Directives](Tactical-Directives.md#directive-types) follow the same full-duration interruptibility rule.
-- **Cast Locks:** While casting, a unit may be prevented from taking other actions unless an ability specifically allows it.
+- **Cast locks — confirmed:** A timed spell prevents movement and auto-attacks by default. An ability may explicitly permit either. An interrupted or cancelled cast releases these locks immediately; a qualifying manual order or higher-priority Interrupt can still cancel a cancellable cast.
+- **Cast resource and timing rules — confirmed:** Reserve Mana at the start of a timed spell, spend on successful execution, and release the unspent reservation on interruption or cancellation. Start the standard GCD when casting begins; interruption does not refund or restart it. See [Resources](Resources.md#timed-spell-reservations). Award no skill XP for an interrupted, undelivered cast.
+- **Open:** Exact auto-attack timer behavior during a cast lock, personal cooldown timing for future timed abilities, and channel-specific delivery/cost rules. A cast lock does not create additional stored attacks.
 - **Failure Feedback:** Failed casts must clearly state why they failed: interrupted, out of range, insufficient resource, on cooldown, disabled by status, etc.
 
 ## Positioning & Facing
