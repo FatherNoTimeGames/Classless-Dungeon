@@ -57,3 +57,21 @@ Compare uncapped chance before Accuracy. The initial case uses the Dodge convers
 With [half Accuracy influence](Derived-Stats.md#accuracy-influence) against 20 Accuracy, initial Parry still falls to zero. Trial level 20 chances with a 40% limit are 29.21%, 24.26% and 40% when each roll is reached. Check early Parry viability separately.
 
 **Open cap comparison.** Model each soft cap as a limit for ordinary permanent sources in this test. Compare a 40% starting limit plus a 30-point passive against 40% plus 15 from proficiency and 15 from the passive. At 65 earned Dodge against 20 Accuracy, the first gives 30% without the passive and 55% with it. The second gives 45% and 55% at full proficiency. Neither passive grants actual chance. Neither changes the trial level 20 results without extra bonuses. A specialist needs over 60 earned Dodge and a cap above 60 to dodge more than half these attacks. Check real affix budgets and threat costs before choosing limits. No new caps or gear bonuses are adopted.
+
+## Base chance and leveling gear
+
+**Definition.** Base chance is the level-one starting chance and how it changes with inherent attributes alone. Exclude proficiency bonuses, armor, equipment, purchased passives, buffs, caps and opposing Accuracy. Show those contributions separately. The earlier level-one trial includes other sources.
+
+**Exploratory.** Try one percentage point of Dodge per AGI and one of Parry per DEX. Try 5% innate Block. STR affects the amount blocked. At the Reference recruit’s 9 AGI and 6 DEX this gives 9%, 6% and 5%. Each starting attribute ranges from 3 to 10. This candidate replaces the earlier scaling only within this test.
+
+**Provisional direction.** Let proficiency raise the ordinary soft cap. Include gear acquired throughout leveling when judging when a [mastery purchase](Abilities-&-Spells.md#defensive-masteries) helps. The split and gear system remain open.
+
+Use the same separate careers above. Add one point per defensive skill level after the first, another half point per Light Armor level after the first for Dodge, and 15 points for the shield package only on Block. This tests a stronger Dodge practice bonus than the previous trial. Model the ordinary threshold rising linearly from 40% to 55% over skill levels 1–20. Compare the first level reaching it with three hypothetical net equipment bonuses to one defense at a time. Each column adds the indicated points times levels gained. These are sensitivity tests, not assumed drops.
+
+| Defense | No extra gear | +1 per level | +2 per level |
+| --- | ---: | ---: | ---: |
+| Dodge | Beyond test | 15 | 11 |
+| Parry | Beyond test | Beyond test | 14 |
+| Shielded Block | Beyond test | 18 | 11 |
+
+No mastery purchase was assumed. At level 20 the middle scenario earns 66.71%, 52.26% and 58% respectively before limits and Accuracy. Raising a cap to 70% alone would leave all three below 70%. Revisit with real affixes and variable practice histories before assigning purchase levels or bonuses.

@@ -224,3 +224,35 @@ for(const level of [1,10,20]) {
       effectiveDefense(type==='Shielded'?'Block':type,raw,40,20),'extra to 70',70-raw)
   }
 }
+
+// Candidate: base is the level-one intercept, independent of training and gear.
+function baseChances(agi,dex) {
+  return {Dodge:agi,Parry:dex,Block:5}
+}
+for(const stat of [3,6,9,10,20]) {
+  console.log('Attribute only',stat,baseChances(stat,stat))
+  assert.equal(baseChances(stat+1,stat).Parry,stat)
+  assert.equal(baseChances(stat,stat+1).Dodge,stat)
+}
+assert.deepEqual(baseChances(9,6),{Dodge:9,Parry:6,Block:5})
+// Isolate one defense per run. Gear is a net bonus in points, not a drop schedule.
+for(const type of ['Dodge','Parry','Block']) {
+  const first=[null,null,null]
+  for(let level=1;level<=20;level++) {
+    const stats=career({level,support:'Shield',armor:type==='Dodge'?'Light':'Heavy'})
+    const base=baseChances(stats[3],stats[1])[type]
+    const steps=level-1
+    const trained=base+steps+(type==='Dodge' ? 0.5*steps : 0)
+    const equipped=trained+(type==='Block'?15:0)
+    const cap=40+15*steps/19
+    const totals=[0,1,2].map((rate,i)=>{
+      const raw=equipped+rate*steps
+      if(raw>=cap && first[i]===null) first[i]=level
+      return +raw.toFixed(2)
+    })
+    if([1,10,15,20].includes(level)) console.log(type,level,base.toFixed(2),trained.toFixed(2),totals,cap.toFixed(2))
+    if(level===1) assert.equal(base,trained)
+    if(level===20) assert.equal(cap,55)
+  }
+  console.log('First cap',type,first)
+}
