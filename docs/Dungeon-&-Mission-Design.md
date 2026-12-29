@@ -4,7 +4,7 @@
 
 Follow the [release content rules](Art-&-Audio-Direction.md#production-direction) for dungeon layouts and art.
 
-Dungeons should support multiple routes, possibilities, entrances, and exits. Different missions within the same dungeon should have different feels and uses of its spaces.
+Dungeons should support multiple routes, possibilities, entrances, and exits. Different missions within the same dungeon should have distinct objectives and route experiences, with familiar rooms reused where appropriate. The [mission-first listing](Interface-Design.md#mission-selection) identifies the location and rewards.
 
 **Prototype direction.** Use one large reusable dungeon. Blackrock Spire in World of Warcraft is the structural reference. Vary the entry, objective location and exit so expeditions can share some rooms while exploring different parts of the complex. Use [The Bellworks](bellworks/README.md) as a replaceable prototype design. Keep the actual geography separate from mission assignments.
 
@@ -45,6 +45,10 @@ Missions scale with party progression and offer Easy, Normal, and Hard with diff
 - Encounter and boss placement, including how the roster and Intel summaries are authored.
 - Fog persistence and matching previously charted areas to the active mission.
 - Prototype/content milestones.
+
+## Free-roam expeditions
+
+**Deferred idea.** Revisit a Monster Hunter-inspired free-roam mode after crafting and resource acquisition are better established. Decide whether exploring without an assigned mission offers meaningful resource or discovery opportunities. No change to the confirmed opening expedition loop or first playable scope.
 
 ## Multi-group raids
 

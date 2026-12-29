@@ -25,11 +25,17 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 
 **Confirmed design goal.** Make service NPCs feel like characters with their own identities and progression. Their interfaces should communicate the individual behind a service and make relevant NPC-owned skills inspectable. Respect the existing separation of recruit, player and Hub NPC progression in [Hub Economy & Crafting](Hub-Economy-&-Crafting.md). **Confirmed.** Present a service NPC's character-like skills and progression sheet as a tab on their normal service interface. Reuse Character Sheet components as appropriate. Keep the service itself immediately accessible. Exact tab contents, skill purchases and detailed NPC progression remain open.
 
+### Mission selection
+
+**Confirmed.** Use a mission-first listing inspired by Monster Hunter's quest selection, rather than grouping all missions under dungeon names. Each entry identifies the mission objective, dungeon/location, and clear reward information. Distinguish assured completion rewards from possible loot. Preserve intelligence restrictions on undiscovered information. Selecting a mission opens expedition preparation.
+
+Faction functionality is planned for a later milestone. Reserve a place for it in the selection flow without adding faction contracts or reputation to the first playable. See [Factions](Hub-Economy-&-Crafting.md#factions) and [Mission design](Dungeon-&-Mission-Design.md).
+
 ### Expedition preparation
 
 **Confirmed.** Keep individual Tactical Directives in each character's Character Sheet Tactics tab. The Party tab of expedition preparation provides a Character Sheet button and a Tactical Directives button on each character row. The latter opens that character’s Tactics tab directly. Both use the existing Character Sheet. Present shared [Party Tactics and role assignments](Tactical-Directives.md#party-tactics-and-role-assignments) separately from individual rules.
 
-Keep Launch Expedition available across every expedition preparation tab. Use the current persistent party configuration, including any changes since the last run. Do not require players to visit each tab before launching. Existing mission eligibility and launch rules still apply. The tab contents and mission selection workflow remain open.
+Keep Launch Expedition available across every expedition preparation tab. Use the current persistent party configuration, including any changes since the last run. Do not require players to visit each tab before launching. Existing mission eligibility and launch rules still apply. The exact tab contents remain open.
 
 ## Expedition HUD
 
