@@ -23,7 +23,7 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 
 **Confirmed direction.** Present the full-game Hub as an illustrated settlement with selectable locations and direct menu access to its services. Keep D-pad navigation available without requiring traversal. In the management prototype, use the same functional navigation with a neutral background and only implemented services. Keep the illustration replaceable.
 
-**Confirmed design goal.** Make service NPCs feel like characters with their own identities and progression. Their interfaces should communicate the individual behind a service and make relevant NPC-owned skills inspectable. Respect the existing separation of recruit, player and Hub NPC progression in [Hub Economy & Crafting](Hub-Economy-&-Crafting.md). Detailed NPC presentation and access to their progression remain open.
+**Confirmed design goal.** Make service NPCs feel like characters with their own identities and progression. Their interfaces should communicate the individual behind a service and make relevant NPC-owned skills inspectable. Respect the existing separation of recruit, player and Hub NPC progression in [Hub Economy & Crafting](Hub-Economy-&-Crafting.md). **Confirmed.** Present a service NPC's character-like skills and progression sheet as a tab on their normal service interface. Reuse Character Sheet components as appropriate. Keep the service itself immediately accessible. Exact tab contents, skill purchases and detailed NPC progression remain open.
 
 ## Expedition HUD
 
