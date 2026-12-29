@@ -72,7 +72,7 @@ Superseded specifications are explicitly marked as historical, including [Retire
 - [Enemy Generation](Enemy-Generation.md)
 - [Enemy Behavior](Enemy-Behavior.md)
 - [Enemy Catalog](Enemy-Catalog.md)
-- [Dungeon & Mission Design](Dungeon-&-Mission-Design.md)
+- [Dungeon & Mission Design](Dungeon-&-Mission-Design.md) · [The Bellworks prototype](bellworks/README.md)
 - [Hub & Persistence](Hub-&-Persistence.md)
 - [Calendar](Calendar.md)
 - [Recovery & Injuries](Recovery-&-Injuries.md)

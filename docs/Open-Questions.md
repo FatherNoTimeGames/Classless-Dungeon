@@ -321,7 +321,7 @@ No skill or other mechanic modifies telegraphs. Intel and knowledge progression 
 
 ## Dungeon and Mission Open Work
 
-Multiple routes, entrances, exits, and different mission experiences within fixed dungeon geography are the direction in [Dungeon & Mission Design](Dungeon-&-Mission-Design.md), with Blackrock Depths as a structural reference. Placements, objectives, and active entrances/exits vary. Mission eligibility, authoring, and arrival/departure rules remain open.
+Multiple routes, entrances, exits, and different mission experiences within fixed dungeon geography are the direction in [Dungeon & Mission Design](Dungeon-&-Mission-Design.md), with the [prototype layout](bellworks/README.md) available for testing. Placements, objectives, and active entrances/exits vary. Mission eligibility, authoring, and arrival/departure rules remain open.
 
 ## Affix Concepts and Deferred Work
 

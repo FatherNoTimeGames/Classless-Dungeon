@@ -6,13 +6,13 @@ Follow the [release content rules](Art-&-Audio-Direction.md#production-direction
 
 Dungeons should support multiple routes, possibilities, entrances, and exits. Different missions within the same dungeon should have different feels and uses of its spaces.
 
-**Reference:** Blackrock Depths (BRD) in World of Warcraft, as a model for a dungeon supporting varied routes and purposes. This is a structural reference, not a requirement to copy its content or scale.
+**Prototype direction.** Use one large reusable dungeon. Blackrock Spire in World of Warcraft is the structural reference. Vary the entry, objective location and exit so expeditions can share some rooms while exploring different parts of the complex. Use [The Bellworks](bellworks/README.md) as a replaceable prototype design. Keep the actual geography separate from mission assignments.
 
 ## Opening difficulty
 
 **Confirmed direction.** Level-one encounters should be forgiving enough that maintaining threat is unnecessary for success. Generate and display threat normally. Let the player experience initial skill gains, ability reveals and Ability Point purchases before threat control becomes important.
 
-**Provisional pacing.** Ramp the danger quickly, aiming for meaningful threat management by the second dungeon. That expedition may contain the first boss. Test naturally earned threat tools, including the optional [Shield Taunt](Threat-&-Targeting.md#early-threat-access), before introducing encounters that punish uncontrolled targeting. The exact XP curve, boss placement and encounter values remain open.
+**Provisional pacing.** Ramp the danger quickly, aiming for meaningful threat management by the second expedition through the same dungeon. That expedition may contain the first boss. Test naturally earned threat tools, including the optional [Shield Taunt](Threat-&-Targeting.md#early-threat-access), before introducing encounters that punish uncontrolled targeting. The exact XP curve, boss placement and encounter values remain open.
 
 Use the [party positioning target](Tactical-Directives.md#repositioning) when assessing ordinary encounter layouts and healing range.
 
