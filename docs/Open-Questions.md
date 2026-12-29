@@ -194,7 +194,7 @@ Concurrent GCD/personal cooldowns are agreed. 1.2 seconds remains the recorded G
 
 ### E21 — Documentation status and missing plans
 
-The repository includes design documentation, the Recruitment Lab and the [Phase 1 headless combat simulation](Phase-1-Combat.md). Distinguish scoped features from implemented ones, especially for Directives, persistence and the art and item-level outlines. See [current status](STATUS.md).
+The repository includes design documentation, the Recruitment Lab and the [controller room](Phase-2-Combat.md) with its [headless combat simulation](Phase-1-Combat.md). Distinguish scoped features from implemented ones, especially for Directives, persistence and the art and item-level outlines. See [current status](STATUS.md).
 
 **Source pages:** `Prototypes.md`, `Ability-List.md`, `Home.md`, `Tactical-Directives.md`, `Hub-&-Persistence.md`.
 

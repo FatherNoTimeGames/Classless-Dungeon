@@ -17,6 +17,9 @@ var cooldowns := {}
 var gcd_until := 0
 var regen_after := 0
 var swing_due := 0
+var holding := false
+var manual_cast := false
+var manual_swing := false
 var auto_enabled := false
 var auto_rule := ""
 var pending: CombatAbility

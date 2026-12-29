@@ -4,6 +4,6 @@ A single-player, classless party dungeon crawler. Prepare a team in the Hub, wat
 
 [Current status](docs/STATUS.md) · [Design index](docs/Home.md) · [Prototype plan](docs/Prototypes.md)
 
-[Run the Phase 1 combat laboratory](docs/Phase-1-Combat.md) in Godot 4.8. It simulates the opening party against the Ironclad Brute and reports decisions and outcomes in the console. The graphical playable loop is still in development.
+[Play the Phase 2 combat room](docs/Phase-2-Combat.md) in Godot 4.8. Open `game/project.godot`, press F5, then Start or Space. Move the healer out of marked fire, edit party Directives or run the Ironclad Brute encounter. The [Phase 1 console laboratory](docs/Phase-1-Combat.md) remains available for seeded comparisons.
 
 The design lives in `docs/`. The original GitHub wiki remains available for historical reference.

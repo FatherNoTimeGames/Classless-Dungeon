@@ -2,7 +2,7 @@
 
 [Status](STATUS.md) · [Confirmed loop](Prototypes.md#first-playable-management-loop) · [Implementation principles](Coding-Principles.md)
 
-**Design review of 03a3e88.** The question is whether a player can explain a party decision, change something in the Hub and see the consequence on a second expedition. The confirmed scope now includes the full Directive editor, the provisional opening encounter baseline and Hub autosaves. Technical choices below remain recommendations for implementation. Existing milestone commitments still live in Prototypes. The [Phase 1 report](Phase-1-Combat.md) records what is implemented and tested.
+**Design review of 03a3e88.** The question is whether a player can explain a party decision, change something in the Hub and see the consequence on a second expedition. The confirmed scope now includes the full Directive editor, the provisional opening encounter baseline and Hub autosaves. Technical choices below remain recommendations for implementation. Existing milestone commitments still live in Prototypes. See the [simulation report](Phase-1-Combat.md) and [controller room report](Phase-2-Combat.md) for implementation and test results.
 
 ## Recommended playtest
 

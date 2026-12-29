@@ -40,3 +40,25 @@ static func strike(actor: Fighter, victim: Fighter, rng: RandomNumberGenerator) 
 			damage += pockets[kind]
 	return {"result":result,"raw":raw,"amount":minf(damage,victim.hp),"critical":critical,
 		"pockets":pockets,"rates":rates,"rolls":rolls}
+
+## Area magic skips the Dodge roll. Crit, Parry, Block and resistance still apply.
+static func fire_area(actor: Fighter, victim: Fighter, rng: RandomNumberGenerator) -> Dictionary:
+	var rates := victim.defenses(actor.accuracy())
+	var result := "hit"
+	var rolls := {}
+	for kind in ["parry","block"]:
+		rolls[kind] = rng.randf()*100
+		if rolls[kind] < rates[kind]:
+			result = kind
+			break
+	var amount := 0.0
+	var critical := false
+	if result != "parry":
+		rolls.crit = rng.randf()*100
+		critical = rolls.crit < actor.critical()-victim.progress.skill(victim.data.armor)*0.25
+		amount = actor.data.area_damage * (actor.cfg.crit_multiplier if critical else 1.0)
+		if result == "block":
+			amount *= 1.0 - rates.reduction/100
+		amount *= 1.0 - victim.mitigation(true)/100
+	return {"result":result,"amount":minf(amount,victim.hp),"critical":critical,
+		"action":"marked_fire","rates":rates,"rolls":rolls}

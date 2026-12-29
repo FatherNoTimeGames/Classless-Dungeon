@@ -56,6 +56,8 @@ func validate() -> String:
 		if not is_equal_approx(total,1.0):
 			return "Damage fractions must sum to 1 on " + w.id
 		if u == enemy:
+			if u.area_damage < 0 or (u.area_damage > 0 and (u.area_radius <= 0 or u.area_tell <= 0 or u.area_cooldown < u.area_tell or u.area_delay < 0)):
+				return "Invalid marked area timing or radius."
 			continue
 		if u.ratings.size() != 5 or u.family.is_empty() or u.armor not in tuning.growth_pairs or u.support not in tuning.growth_pairs or w.skill not in tuning.growth_pairs:
 			return "Check loadout for " + u.id

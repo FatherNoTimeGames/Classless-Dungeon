@@ -6,8 +6,10 @@ var tank: Fighter
 var enemy: Fighter
 var threat: ThreatTable
 var abilities := {}
+var limit: int
 
 func _init(spec: EncounterSpec, table: ThreatTable, main: Fighter) -> void:
+	limit = spec.tuning.directive_limit
 	party = table.party
 	enemy = table.owner
 	tank = main
@@ -86,7 +88,13 @@ func blocked(actor: Fighter, a: CombatAbility, other: Fighter, ms: int) -> Strin
 ## Return intent only. During a cast only higher-priority Interrupts can replace it.
 func decide(actor: Fighter, ms: int) -> Dictionary:
 	var reasons := {}
+	var active := 0
 	for rule in actor.rules:
+		if rule.enabled:
+			active += 1
+			if limit > 0 and active > limit:
+				reasons[rule.id] = "test limit"
+				break
 		if actor.cast:
 			if rule.id == actor.cast_rule:
 				break

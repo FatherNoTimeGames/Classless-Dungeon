@@ -5,6 +5,8 @@ extends Resource
 @export_group("Timing")
 @export_range(0.01, 5) var gcd := 1.2
 @export_range(0.01, 1) var decision_interval := 0.1
+## Zero evaluates every enabled rule. Positive limits preserve the entire list.
+@export_range(0,100,1,"or_greater") var directive_limit := 0
 @export var stamina_regen := 8.0
 @export var stamina_delay := 2.0
 @export var mana_per_wis := 0.4
@@ -52,3 +54,8 @@ extends Resource
 	"wand":["int","wis"], "light_magic":["wis","int"], "focus":["wis","int"],
 	"heavy":["str","vit"], "medium":["vit","agi"], "light":["agi","wis"]
 }
+
+@export_group("Tactical orders")
+@export_range(1, 3) var order_limit := 3
+@export var resource_wait := 5.0
+@export var retreat_distance := 5.0

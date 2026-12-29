@@ -17,6 +17,7 @@ var brain: DirectiveEvaluator
 var events: Array[Dictionary] = []
 var engaged := false
 var orders := {}
+var hazard: MarkedFire
 var _aggro := ""
 var _grace := ""
 
@@ -35,6 +36,7 @@ func _init(spec: EncounterSpec, combat_seed: int) -> void:
 		party.append(member)
 	tank = units[spec.tank_id]
 	enemy = Fighter.new(spec.enemy,cfg,true)
+	hazard = MarkedFire.new(spec.enemy)
 	units[enemy.id] = enemy
 	threat = ThreatTable.new(enemy,party,tank)
 	brain = DirectiveEvaluator.new(spec,threat,tank)
@@ -80,6 +82,7 @@ func cancel(actor: Fighter, reason: String) -> void:
 	if actor.cast:
 		record("interrupted",actor.id,{"action":actor.cast.id,"target":actor.patient,
 			"released_mana":actor.cast.mana,"reason":reason})
+		actor.manual_cast = false
 		actor.cast = null
 		actor.patient = ""
 		actor.cast_rule = ""
@@ -91,14 +94,18 @@ func cancel_modifier(actor: Fighter) -> void:
 		actor.pending = null
 		actor.modifier_rule = ""
 
-## Minimal input seam for the interrupt test. The controller queue belongs to Phase 2.
 func move_order(actor_id: String, point: Vector2) -> bool:
-	var actor: Fighter = units.get(actor_id)
-	if not actor or actor.enemy or actor.hp <= 0 or not point.is_finite() or outcome != "":
-		return false
-	orders[actor_id] = point
-	record("move_order",actor_id,{"x":point.x,"y":point.y})
-	return true
+	return TacticalOrders.submit(self,units.get(actor_id),{"action":"move","point":point})
+
+func down(actor: Fighter) -> void:
+	cancel(actor,"downed")
+	cancel_modifier(actor)
+	orders.erase(actor.id)
+	if actor.enemy:
+		hazard.active = false
+	else:
+		threat.values[actor.id] = 0.0
+	record("down",actor.id)
 
 func evaluate(actor: Fighter) -> void:
 	if actor.hp <= 0 or actor.id in orders or (not engaged and actor != tank):
@@ -115,6 +122,9 @@ func evaluate(actor: Fighter) -> void:
 		if not actor.cast:
 			actor.auto_enabled = false
 		return
+	execute(actor,choice)
+
+func execute(actor: Fighter, choice: Dictionary) -> void:
 	var other: Fighter = units[choice.target]
 	var a: CombatAbility = brain.abilities[choice.action]
 	if actor.cast:
@@ -178,6 +188,7 @@ func deliver(actor: Fighter) -> void:
 		actor.progress.action(a.school,0,cfg.ability_xp*a.xp_factor)
 		threat.add(actor,effective*cfg.heal_threat,ms,true)
 		update_target()
+	actor.manual_cast = false
 	actor.cast = null
 	actor.patient = ""
 	actor.cast_rule = ""
@@ -185,6 +196,7 @@ func deliver(actor: Fighter) -> void:
 
 func swing(actor: Fighter, target: Fighter) -> void:
 	var weapon := actor.data.weapon
+	actor.manual_swing = false
 	var result := CombatResolution.strike(actor,target,rng)
 	actor.swing_due = ms + roundi(weapon.interval*1000)
 	target.hp -= result.amount
@@ -218,9 +230,7 @@ func swing(actor: Fighter, target: Fighter) -> void:
 		result.threat = result.amount
 	record("strike",actor.id,result)
 	if target.hp <= 0:
-		cancel(target,"downed")
-		cancel_modifier(target)
-		record("down",target.id)
+		down(target)
 	update_target()
 	wake_party()
 
@@ -229,7 +239,9 @@ func advance(actor: Fighter, target: Fighter) -> void:
 		return
 	var weapon := actor.data.weapon
 	var gap := actor.position.distance_to(target.position)-weapon.reach
-	if gap > 0.001 and actor.id not in orders:
+	if actor.id in orders and not actor.manual_swing and orders[actor.id][0].wait >= 0:
+		return
+	if gap > 0.001 and (actor.id not in orders or actor.manual_swing) and not actor.holding:
 		actor.position = actor.position.move_toward(target.position,minf(gap,actor.data.speed*STEP/1000.0))
 	if ms >= actor.swing_due and actor.position.distance_to(target.position) <= weapon.reach+0.001:
 		swing(actor,target)
@@ -243,25 +255,20 @@ func step() -> void:
 		if actor.hp <= 0:
 			continue
 		actor.regen(ms-STEP,STEP/1000.0)
-		if actor.id in orders:
-			cancel(actor,"move")
-			actor.position = actor.position.move_toward(orders[actor.id],actor.data.speed*STEP/1000.0)
-			advance(actor,enemy)
-			if actor.position == orders[actor.id]:
-				orders.erase(actor.id)
-				actor.next_check = ms+STEP
-		else:
+		if not TacticalOrders.tick(self,actor):
 			evaluate(actor)
-			if actor.cast:
-				deliver(actor)
-			advance(actor,enemy)
+		if actor.cast:
+			deliver(actor)
+		advance(actor,enemy)
 		if enemy.hp <= 0:
 			outcome = "victory"
 			for member in party:
 				member.progress.award_defeat(enemy.data.defeat_xp)
 			break
 	if outcome.is_empty():
-		advance(enemy,threat.target)
+		hazard.tick(self)
+		if not hazard.active:
+			advance(enemy,threat.target)
 		if not threat.target:
 			outcome = "wipe"
 	if not outcome.is_empty():

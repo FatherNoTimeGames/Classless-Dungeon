@@ -3,12 +3,14 @@ config_version=5
 
 [application]
 config/name="Classless Dungeon"
-run/main_scene="res://laboratory.tscn"
+run/main_scene="res://room/room.tscn"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 
 [display]
 window/size/viewport_width=1280
 window/size/viewport_height=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
 
 [rendering]
 renderer/rendering_method="gl_compatibility"

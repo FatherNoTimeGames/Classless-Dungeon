@@ -2,19 +2,19 @@
 
 [Status](STATUS.md) · [Opening encounter sheet](First-Playable-Fixture.md) · [Build sequence](First-Playable-Review.md#build-sequence-and-checks) · [Godot project](../game/project.godot)
 
-**Implemented and tested in Godot 4.8 stable.** Can the same team produce a repeatable fight, explain its decisions and respond to a changed Directive? The first encounter passes those checks. The graphical controller room follows in Phase 2.
+**Implemented and tested in Godot 4.8 stable.** Can the same team produce a repeatable fight, explain its decisions and respond to a changed Directive? The first encounter passes those checks. See the [Phase 2 controller room](Phase-2-Combat.md) for the graphical test.
 
 ## Run the encounter
 
-Import `game/project.godot` into Godot 4.8 and press F6 with `laboratory.tscn` open, or press F5. The scene runs one simulation, prints a summary in the editor Output panel and exits. A window may briefly appear. The command line provides a detailed trace.
+Import `game/project.godot` into Godot 4.8 and press F6 with `laboratory.tscn` open. F5 now starts the controller room. The scene runs one simulation, prints a summary in the editor Output panel and exits. A window may briefly appear. The command line provides a detailed trace.
 
 From the repository root, with Godot 4.8 on PATH, run the following commands. Import first on fresh checkouts so Godot indexes the project classes.
 
 ```sh
 cd game
 godot --headless --import
-godot --headless
-godot --headless -- --seed=1 --trace
+godot --headless res://laboratory.tscn
+godot --headless res://laboratory.tscn -- --seed=1 --trace
 godot --headless --script tests/verify.gd
 godot --headless --script tests/sample.gd
 ```
@@ -59,8 +59,8 @@ With normal resources the combined budgets are 288 and 252, or 144 and 126 per h
 ## Integration notes
 
 - [Content definitions](../game/data/encounter.gd) validate the scenario and references. The Inspector exposes the tuning, party, weapons, abilities and rules. Keep profile resources read-only in combat. [Fighter](../game/combat/fighter.gd) owns the mutable state and duplicates each preset rule for editing.
-- [Battle](../game/combat/battle.gd) advances in 10 ms steps, in roster order followed by the enemy. A later scene can accumulate elapsed time and call `step()` repeatedly, without using animation timing for combat. Pause freezes the simulation. A single Move To input per actor is available for cast interruption tests.
+- [Battle](../game/combat/battle.gd) advances in 10 ms steps, in roster order followed by the enemy. The controller scene accumulates elapsed time and calls `step()` repeatedly, without using animation timing for combat. Pause freezes the simulation. Move To now uses the shared command queue.
 - [Directive evaluation](../game/combat/directives.gd) filters subjects and nested all/any conditions, ranks eligible allies and reports skipped priorities. The evaluator uses readiness checks, event wakeups and a 100 ms fallback. Interrupts can only replace lower rules. A missed opener holds routine ally attacks until pickup.
 - [Resolution](../game/combat/resolution.gd), [threat](../game/combat/threat.gd) and [progression](../game/combat/progress.gd) are separate from presentation. Practice is credited before defeat XP. A shared campaign, expedition save and mission rewards belong to later stages.
 
-**Implementation assumptions and limits.** The party begins in weapon range on an open floor. The Brute starts on the tank and moves at a provisional 2 m/s. Use a 2 m threat distance boundary. Full armor suits use one type per character. The test includes one enemy, all living allies count as observers, and the attack connects at execution without projectile travel. Skill and character level transitions above 20 are outside this fixture. The first module only models the opening action types and purchases. It has no dungeon navigation, line-of-sight obstacles, roster UI, order queue, save writer, status engine or character respec. The Ember Caster, graphical editor, controller feel and device performance have not been tested.
+**Implementation assumptions and limits.** The party begins in weapon range on an open floor. The Brute starts on the tank and moves at a provisional 2 m/s. Use a 2 m threat distance boundary. Full armor suits use one type per character. The test includes one enemy, all living allies count as observers, and the attack connects at execution without projectile travel. Skill and character level transitions above 20 are outside this fixture. The original Phase 1 build only modeled the opening action types and purchases. It had no dungeon navigation, line-of-sight obstacles, roster UI, order queue, save writer, status engine or character respec. For subsequent Caster, order and editor tests see [Phase 2](Phase-2-Combat.md#verification).

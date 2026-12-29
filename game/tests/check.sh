@@ -14,6 +14,10 @@ run_godot --import
 run_godot --script tests/verify.gd
 cat "$log"
 grep -Eq '^[0-9]+ checks, 0 failures$' "$log"
-run_godot -- --seed=1
+run_godot res://laboratory.tscn -- --seed=1
 cat "$log"
 grep -q '^Outcome: victory' "$log"
+run_godot --quit-after 4
+run_godot --script tests/room.gd
+cat "$log"
+grep -Eq '^[0-9]+ room checks, 0 failures$' "$log"

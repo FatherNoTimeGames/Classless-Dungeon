@@ -21,3 +21,10 @@ extends Resource
 @export var crit := 5.0
 @export var accuracy := 1.0
 @export var defeat_xp := 35.0
+
+@export_group("Marked fire attack")
+@export var area_damage := 0.0
+@export var area_radius := 3.0
+@export var area_tell := 2.0
+@export var area_delay := 3.0
+@export var area_cooldown := 8.0
