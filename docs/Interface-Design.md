@@ -35,6 +35,10 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 
 **Open.** Choose indicator placement and test the remaining button mappings. See [pause rules](Combat-Timing-&-Actions.md#pause-commands) for confirmed A, B and Start behavior.
 
+### Tactical pause queue
+
+**Proposed layout.** Show each party member's current autonomous action and remaining cast time separately from their queued orders. Use the D-pad to navigate party rows and order slots. Add an order in an empty slot or replace or remove an existing order. Follow the [command rules](Combat-Timing-&-Actions.md#command-rules) for capacity and interruption.
+
 ## Character Sheet
 
 **Partially confirmed.** Detailed page hierarchy, layout, navigation and management interactions remain to be designed. Respect [gear slots](Gear-Slots-&-Silhouette.md), [shared inventory and Hub rules](Hub-&-Persistence.md), [ability purchases and refunds](Abilities-&-Spells.md), [character progression](Core-Stats-&-Progression.md), [skill progression](Skill-XP.md), and [derived stats](Derived-Stats.md). Purchased abilities are known without being equipped; the hotbar and tactical directives are separate ways of accessing them.

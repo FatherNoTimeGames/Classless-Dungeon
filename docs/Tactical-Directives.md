@@ -74,7 +74,7 @@ Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit 
 
 [Recruitment](Classless-Characters.md) supplies the starting preset. Once editing is available, players can modify that recruit’s set, build a new one from scratch or apply another preset. Changing presets does not teach abilities or bypass equipment requirements.
 
-**Orders.** An explicit order temporarily overrides routine behavior. Once the order finishes or expires, the companion resumes autonomous behavior. See [party control](Classless-Characters.md) and [pause commands](Combat-Timing-&-Actions.md).
+**Orders.** An explicit order temporarily overrides routine behavior under the [manual interruption rules](Combat-Timing-&-Actions.md#command-rules). Once the order finishes or expires, the companion resumes autonomous behavior. See [party control](Classless-Characters.md) and [pause commands](Combat-Timing-&-Actions.md).
 
 **Preset compatibility — confirmed.** Players can apply a preset even when a character lacks a required ability or item. Keep each affected Directive visible in its original position, show all unmet requirements and skip it during evaluation. Other eligible rules continue to work. When the character meets all requirements, automatically re-enable the affected rule in place. Recheck compatibility after ability and equipment changes. This preserves the player’s plan and shows what the recruit still needs.
 

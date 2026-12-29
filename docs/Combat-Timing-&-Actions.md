@@ -110,7 +110,10 @@ Pause is a tactical tool for issuing immediate corrections. It is not a free-cas
 
 ### Command Rules
 
-- Pause commands temporarily override Tactical Directives.
+- **Confirmed.** A manual command at the front of the queue immediately interrupts a cancellable autonomous action when play resumes. This lets the player move a healer out of danger even near the end of a cast. Discard the unfinished cast without delivering its pending effect. Previously delivered effects stand. Editing the queue while paused does not advance combat or interrupt anything.
+- Respect [uncancellable actions](#cast-bars--casting-states). The manual order takes precedence over further autonomous choices.
+- **Open.** Decide whether a currently blocked command should interrupt an otherwise cancellable action and how long the order should wait.
+- **Test.** Pause with 0.1 seconds left on an autonomous heal. Confirm a valid Move To and resume. Expect immediate movement and no heal. Repeat after removing the order before resuming. The heal should continue.
 - Commands still obey GCD, cast locks, resources, range, status locks, cooldowns, and ability availability.
 - Each unit can queue a maximum of **3 pause commands** for now.
 - A queue limit of **1 per unit** should be prototyped later to compare feel.
