@@ -2,7 +2,7 @@
 
 [Status](STATUS.md) · [Confirmed loop](Prototypes.md#first-playable-management-loop) · [Implementation principles](Coding-Principles.md)
 
-**Design review of 03a3e88.** The question is whether a player can explain a party decision, change something in the Hub and see the consequence on a second expedition. The sequence and exclusions below are recommendations for approval. Existing milestone commitments still live in Prototypes. Godot development has not started.
+**Design review of 03a3e88.** The question is whether a player can explain a party decision, change something in the Hub and see the consequence on a second expedition. The confirmed scope now includes the full Directive editor, the provisional opening encounter baseline and Hub autosaves. Technical choices below remain recommendations for implementation. Existing milestone commitments still live in Prototypes. Godot development has not started.
 
 ## Recommended playtest
 
@@ -24,6 +24,7 @@
 | Combat | Independent swings and GCD, ordinary defenses, threat, Mana, Stamina, healing, one telegraph, downing and wipe | Other V1 ability tables, status suites, stealth, interrupts against enemy casts and remaining enemy fixtures follow separately |
 | Progression | Both XP streams, adjustable rates, attribute growth, Ability Points, one purchasable pair, Hub refunds and a direct equipment comparison | Extend trees and tune growth after observing real histories |
 | Interface | Functional Hub, Character Sheet, HUD, pause queue, one results view with three tabs, compact meter with expansion into the same statistics | Lifetime and multi-run analysis, broader configuration, final presentation can follow |
+| Persistence | [Hub autosaves](Hub-&-Persistence.md#hub-autosaves) for party changes and settled results | Mid-expedition saving and resumption deferred |
 | Economy | Fixed mission reward, optional collectible, shared inventory and retained versus lost items | Complete V1 drop generator, five-item vendor and debug salvage separately. Keep faction work, crafting, injuries, direct control and free roam outside this cut |
 
 **Resolved scope decision.** Bring the full functional editor into the first playable. Reuse the same registered target, condition and action definitions for authored presets and custom rules. Keep the initial vocabulary small and include nested conditions, preset management, independent character lists, validation, persistence and controller editing. This tests player-authored behavior without delaying it until V2.
@@ -73,7 +74,13 @@ Use one Godot 4 project under `game/`, typed GDScript, native scenes, [Resources
 | Presentation | Actor scenes, camera, HUD and one primary window. Read current state and submit player intent | Replace sprites and themes using the [existing check](Coding-Principles.md#replaceable-presentation). Refreshing a view cannot roll a result or execute a command |
 | Combat records | Record accepted actions and outcomes once, then derive logs, explanations, compact meter, expanded performance and results | Link events by actor, action, source rule or order, target and simulation time. Reconcile all views to the same run totals |
 
-Keep these responsibilities in ordinary scripts grouped by feature. A single session scene can own the running state. Avoid a global singleton per subsystem. Use one versioned Hub checkpoint after a settled expedition if disk persistence is included. Start with a continuous two-run session. Mid-run save and recovery requirements are open.
+Keep these responsibilities in ordinary scripts grouped by feature. A single session scene can own the running state. Avoid a global singleton per subsystem. Use the [Hub checkpoint](Hub-&-Persistence.md#hub-autosaves) as the persistence boundary. Test the two-run loop both continuously and with a restart.
+
+### First implementation step
+
+**Recommended.** Use the same simulation for headless tests and the eventual controller scene. Start with a fixed-seed Brute encounter using the [approved trio](First-Playable-Fixture.md#starting-party). Give the simulation the initial combatants, rules, positions and seed. Advance it in fixed steps and collect timed decisions, costs, outcomes and XP. A minimal test runner supplies inputs directly. The later scene sends orders to that same simulation and reads its results.
+
+Verify repeatability with the same seed and inputs. At 60% ally Health, isolate a single heal rule and change its threshold from 50% to 70%. Confirm the decision changes when Mana, range and timing allow. Trace an interrupted heal and a consumed Strong Strike. Check the independent weapon and activated awards and record the effect of attack speed before changing tuning. Defer the graphical editor, save writer and route traversal to their respective build steps.
 
 ### Navigation and clock
 
@@ -96,7 +103,7 @@ Use separate totals for effective healing, overhealing, generated threat and for
 | 1. Headless encounter | Can we explain each outcome? Run the trio against a Brute with a fixed seed. Verify swing timing, modifier costs, threat, effective healing and XP. Exercise the evaluator with nested conditions and priority changes. Test a missed opener followed by a successful tank pickup |
 | 2. Controller combat room | Can the player intervene? With the Ember Caster, pause, move the healer outside the telegraph, resume and inspect a return to routine. Check that cancelling Mending Light releases reserved Mana, preserves the elapsed GCD, releases movement and attack locks, and grants no XP or heal. Check the same encounter hands-off. Exercise the full editor with controller input, including a committed change while paused. Test camera focus, queued order expiry, auto-pause and the sprite swap |
 | 3. Mission traversal | Can the group complete the objective without steering? Verify the sign, optional detour, backtracking, exit and unreachable-target feedback. Moving a hidden objective must leave decisions unchanged until evidence appears |
-| 4. Two-run loop | Can a Hub change be verified on return? Test resupply, equipment, growth, results and re-entry with the same characters. Check that character rule edits and saved presets persist across the expedition return. Exercise success, withdrawal, abandonment and wipe. Confirm no duplication after reopening results |
+| 4. Two-run loop | Can a Hub change be verified on return? Test resupply, equipment, growth, results and re-entry with the same characters. Check that character rule edits and saved presets persist across the expedition return. Exercise success, withdrawal, abandonment and wipe. Restart from the Hub, load and relaunch. Check the [save and retry cases](Hub-&-Persistence.md#hub-autosaves) |
 | 5. Handheld playtest | Can a player explain what happened with the D-pad and buttons alone? Compare the meter with the log. Check that a large menu preserves pause, selecting a target preserves focus, and an interrupted action explains why it stopped |
 
 **Numerical checks.** Over 16.8 s beginning with the first swing due after one interval, 12 Sword attacks and 7 Greatsword attacks each budget 16.8 times the common auto XP rate before the equal weapon/support split. Compare activated awards separately. If Strong Strike is consumed on every swing, it yields 12 versus 7 additional ability awards. Record that difference before changing balance. A heal restoring 20 of a possible 30 HP generates 30 threat in total, or 15 per enemy against two engaged enemies. For the provisional half-Accuracy rule, 15 Accuracy versus 25% Dodge gives 82.5% to pass the initial hit roll. Apply subsequent defenses separately.
@@ -104,5 +111,5 @@ Use separate totals for effective healing, overhealing, generated threat and for
 ## Decision order
 
 1. Staged ability review and the opening subset/encounter tuning baseline are approved. Treat agreed tuning as replaceable fixtures. Later ability batches require their own reviews.
-2. Settle first-playable persistence scope and remaining major architecture decisions. Resolve routine fixture implementation details within the approved design.
+2. Hub autosaves are confirmed. Resolve routine fixture and implementation details within the approved design.
 3. Begin Godot only on request. Use the build checks to determine when to expand. Review cost and playtest evidence before revising any release target.

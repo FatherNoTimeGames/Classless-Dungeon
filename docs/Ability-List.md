@@ -6,7 +6,7 @@ This page catalogs the executable Abilities and Spells available to characters. 
 
 [Ability Tag Assignments](Ability-Tag-Assignments.md) maps existing abilities to role-separated metadata and records remaining authoring/review work. [Ability Tags & Authoring](Ability-Tags-&-Authoring.md) owns the vocabulary. A discovery skill does not automatically set equipment requirements or XP routing. "Guaranteed hit" bypasses hit/Dodge, Parry, and Block; the narrower `unavoidable` policy bypasses only hit/Dodge and requires explicit tooltip wording.
 
-**V1 review checkpoint:** Discuss and settle the V1 test roster and essential ability specifications before Godot implementation. Review missing behavior/values, timing, tags, XP boundaries, and provisional placements using the queue in [Ability Tag Assignments](Ability-Tag-Assignments.md). [Prototypes](Prototypes.md) records the checkpoint; prototype test access and final-game progression remain distinct.
+**Staged V1 review.** The [opening subset](First-Playable-Fixture.md#actions-and-initial-presets) is approved for testing. Review the remaining abilities by batch before implementing each batch. Review missing behavior/values, timing, tags, XP boundaries, and provisional placements using the queue in [Ability Tag Assignments](Ability-Tag-Assignments.md). [Prototypes](Prototypes.md) records the checkpoint; prototype test access and final-game progression remain distinct.
 
 ## Universal Abilities
 
@@ -72,7 +72,7 @@ The following abilities are specified for the V1 Prototype to test the core comb
 
 ### 4. Shield (Support)
 
-The first pair offers active threat recovery or passive defense. [Taunt discovery and use](Threat-&-Targeting.md#early-threat-access) are confirmed. V1 test access remains subject to the roster review.
+The first pair offers active threat recovery or passive defense. [Taunt discovery and use](Threat-&-Targeting.md#early-threat-access) are confirmed. Both purchases are part of the opening fixture once Shield reaches level 2.
 
 | Unlock / choice and ability | Cost and behavior |
 | --- | --- |
@@ -114,7 +114,7 @@ The first pair offers active threat recovery or passive defense. [Taunt discover
 | Level 2 Choice A - Radiant Rebuke (Active) | (4 Mana) Ranged Holy projectile. Deals Holy damage. Standard spammable damage filler. |
 | Level 2 Choice B - Aura of Warding (Passive) | Grants `buff_aura_of_warding`, increasing Magic Resistance for self and nearby allies by 5 percentage points. Adds to the same blanket pool as WIS, protecting against generic and elemental magic. Total resistance to generic magic or any individual element caps at 75%. |
 
-**Undead interaction:** Every Light Magic healing ability, including direct heals, HoTs, and future healing spells, deals Holy damage to undead using the school's 70 WIS / 30 INT split. Allied healing spells can critically damage friendly undead, whose Anti-Crit applies normally. Damage defenses and threat apply. The Mending Light row above describes its normal healing outcome. Ordinary Light resurrection's planned reagent cost is separate from routine healing; Mending Light remains Mana-only. Legal-target/hit rules for the damage outcome and V1 test coverage still need the pre-Godot review. See [Healing & Undead](Healing-&-Undead.md).
+**Undead interaction:** Every Light Magic healing ability, including direct heals, HoTs, and future healing spells, deals Holy damage to undead using the school's 70 WIS / 30 INT split. Allied healing spells can critically damage friendly undead, whose Anti-Crit applies normally. Damage defenses and threat apply. The Mending Light row above describes its normal healing outcome. Ordinary Light resurrection's planned reagent cost is separate from routine healing; Mending Light remains Mana-only. Legal-target/hit rules for the damage outcome and V1 test coverage still need review before implementing undead interactions. See [Healing & Undead](Healing-&-Undead.md).
 
 ### 9. Perception (Utility)
 

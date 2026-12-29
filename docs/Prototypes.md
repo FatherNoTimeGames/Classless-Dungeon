@@ -49,7 +49,7 @@ See the [scope and architecture review](First-Playable-Review.md) for the confir
 2. Dispatch the party. Observe autonomous traversal, engagement and combat in a limited section of the shared dungeon.
 3. Allow tactical pause and explicit orders. On completion or expiry, resume the character’s routine. A run must be possible without intervention.
 4. Show earned loot, shared [character XP](Core-Stats-&-Progression.md#character-xp) and individual [practice](Skill-XP.md). Preserve rewards into the Hub. Advance the [day counter](Calendar.md#day-advancement) once on every expedition conclusion. Show [expedition results](Combat-Feedback.md#expedition-results) and support [adjustable XP rates](Tuning-&-Validation.md#expedition-xp-rates).
-5. Review the outcome, adjust the party and dispatch again. Keep the same characters and earned progress.
+5. Review the outcome, adjust the party and dispatch again. Keep the same characters and earned progress. Verify [Hub autosaves](Hub-&-Persistence.md#hub-autosaves) by restarting between runs.
 
 **Expansion check.** Complete two consecutive runs. Let the first proceed without navigation input. On the second, trace a decision to a Directive, verify an override and resumption, then confirm that a Hub change affects the next run. A lost fight must also provide a way back to planning. Review the results before adding breadth.
 

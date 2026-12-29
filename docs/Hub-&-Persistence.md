@@ -2,7 +2,7 @@
 
 # Hub & Persistence
 
-The Hub is the between-expedition base for party management, equipment, training, information gathering, recovery, and trade. [Calendar](Calendar.md) owns the day-based loop; [Recovery & Injuries](Recovery-&-Injuries.md) owns the agreed recovery framework. Detailed persistence and interface rules remain open.
+The Hub is the between-expedition base for party management, equipment, training, information gathering, recovery, and trade. [Calendar](Calendar.md) owns the day-based loop; [Recovery & Injuries](Recovery-&-Injuries.md) owns the agreed recovery framework. The first playable uses [Hub autosaves](#hub-autosaves).
 
 See [Hub interface](Interface-Design.md#hub-interface) for the illustrated settlement direction and service NPC presentation. The prototype scope below remains unchanged.
 
@@ -21,6 +21,22 @@ See [Hub interface](Interface-Design.md#hub-interface) for the illustrated settl
 ## Expedition planning
 
 The [expedition preparation interface](Interface-Design.md#expedition-preparation) supports launch from every preparation tab. Players may review the current [Party Tactics and role assignments](Tactical-Directives.md#party-tactics-and-role-assignments) before dispatch. Returning to the Hub preserves changes made in the dungeon.
+
+## Hub autosaves
+
+**Confirmed for the first playable.** Autosave committed Hub changes and save once the complete expedition result has been applied. Load back into the Hub. This lets players resume planning across sessions without serializing a live battle. **Deferred.** Saving or resuming an expedition in progress.
+
+Save character identity, progression (including fractional growth and practice), learned abilities and spent points, roster, equipped items and shared inventory. Preserve individual Directive lists, player presets, Party Tactics, role assignments, discovered geography, the calendar and recovery deadlines. Keep each item instance in one location. Save the player's discoveries separately from each mission's current enemies and loot.
+
+**Proposed implementation.** Keep one versioned campaign checkpoint using stable IDs. Write a replacement separately, validate it and retain the last good checkpoint if saving fails. Show failed saves and allow retry. Finish pending Hub writes before departure. Loading after an interruption mid-run returns to the last successful Hub checkpoint. Unsaved progress from that run is lost. Explicit abandonment and a wipe are resolved outcomes and use the [failure rules](Recovery-&-Injuries.md#failed-expeditions).
+
+Apply the result once, including its unique run ID, retained progress, purchases, permitted loot, [calendar advance](Calendar.md#day-advancement) and recovery. Save this state as one unit. Reopening the results view or retrying a failed write must never apply that result again. Load by validating references and rebuilding derived values. Exclude temporary combat state, pending commands, threat, uncommitted edits and unextracted items.
+
+**Acceptance checks**
+
+- Equip the reward, edit a nested healer rule, save a preset, restart and launch again. Verify the equipped item exists once, the rule priorities survived, and stored map knowledge does not reveal fresh loot.
+- Start on Day 5 and wipe after a skill gain, an ability purchase and a loot pickup. Reload on Day 6 with the skill and purchase intact and the pickup gone. Pass two days with a restart between them. Confirm recovery on Day 8.
+- Compare withdrawal and completion. Keep extracted items in both and award completion only for success. Simulate a failed write and retry, then reopen results and verify a single day advance and no duplicate XP or rewards.
 
 ## Party Swapping
 
