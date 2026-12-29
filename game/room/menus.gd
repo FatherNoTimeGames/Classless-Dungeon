@@ -92,11 +92,41 @@ func build(page: String) -> void:
 	var b: Battle = ui.fight
 	var opt: Dictionary = ui.book.options
 	match page:
+		"tactics":
+			ui.heading = "Party Tactics"
+			ui.cycle_row("Exploration","strategy",RouteKnowledge.MODES)
+			ui.cycle_row("Risk tolerance","caution",["High","Normal","Low"])
+			ui.toggle_row("Collect chest items","collect")
+			ui.cycle_row("Marked fire in missions","mission_mark",["Ignore","Notify","Pause"])
+			ui.row("Main Tank",b.tank.id.capitalize(),ui.push.bind("assign"))
+			ui.row("Route journal","",ui.push.bind("journal"))
+		"journal":
+			ui.heading = "Route journal"
+			var run: Expedition = ui.expedition
+			for i in range(run.journal.size()-1,-1,-1):
+				ui.row(run.journal[i],"",Callable(),run.journal[i])
+			if run.nav:
+				for fork in run.nav.trace:
+					for alt in fork.options:
+						ui.row(run.nav.chart[fork.from].title,alt.label,Callable(),"%s · score %d · %d tied for first" % [alt.why,alt.score,fork.ties])
+		"abandon":
+			ui.heading = "Abandon expedition?"
+			ui.row("Keep going","",ui.back)
+			ui.row("Abandon","Lose loot",abandon,"Keep earned XP. All items from this run are lost.")
 		"pause":
+			if ui.on_map():
+				ui.heading = "Travel paused"
+				ui.row("Resume","Start",ui.start)
+				ui.row("Party Tactics","",ui.push.bind("tactics"))
+				ui.row("Party","",ui.push.bind("party"))
+				ui.row("Route journal","",ui.push.bind("journal"))
+				ui.row("Combat log","",ui.push.bind("log"))
+				return
 			ui.heading = "Tactical pause"
 			for member in b.party:
 				var count: int = b.orders.get(member.id,[]).size()
 				ui.row(ui.label_for(member),"%d / %d" % [count,b.cfg.order_limit],queue_for.bind(member),ui.intent(member),member.hp <= 0)
+			if ui.expedition: ui.row("Party Tactics","",ui.push.bind("tactics"))
 			ui.row("Party","",ui.push.bind("party"))
 			ui.row("Combat log","",ui.push.bind("log"))
 			ui.row("Resume","Start",ui.start)
@@ -127,16 +157,30 @@ func build(page: String) -> void:
 				"Low resources. Confirm to wait up to %.1f s." % b.cfg.resource_wait if warning else "D-pad or bumpers to cycle   ·   X to inspect")
 		"point":
 			ui.heading = "Move "+ui.label_for(actor)
+			var outside := b.bounds.has_area() and not b.bounds.has_point(point)
 			ui.row("Confirm destination","%.1f m   ·   %.1f s" % [point.distance_to(actor.position),point.distance_to(actor.position)/maxf(0.01,actor.data.speed)],submit.bind({"action":"move","point":point}),
-				"D-pad to move   ·   LB / RB to snap   ·   A to queue")
+				"Outside this room. Choose a point on the floor." if outside else "D-pad to move   ·   LB / RB to snap   ·   A to queue",outside)
 		"menu","results":
 			ui.heading = "Combat room" if page == "menu" else b.outcome.capitalize()
-			if page == "results":
+			if ui.expedition:
+				if page=="results": results(ui.expedition)
+				else:
+					ui.heading = ui.expedition.plan.mission.get("name","Expedition")
+					if ui.staged or b.outcome: ui.row("New expedition","",ui.launch)
+				ui.row("Party Tactics",RouteKnowledge.MODES[opt.strategy],ui.push.bind("tactics"))
+				ui.row("Route journal","",ui.push.bind("journal"))
+				if not b.outcome and not ui.staged:
+					ui.row("Head for exit","",request_exit,"Finish the current leg and seek the exit. Skip outstanding objectives.")
+					ui.row("Abandon expedition","",ui.push.bind("abandon"))
+			else:
+				ui.row("Missing Wages","Expedition",ui.launch)
+			if page == "results" and not ui.expedition:
 				ui.row("Replay encounter","",ui.restart.bind(ui.ember,ui.drill),"Fresh characters with your saved Directives.")
 			ui.row("Party","",ui.push.bind("party"))
 			ui.row("Party performance","",ui.push.bind("performance"))
 			ui.row("Combat log","",ui.push.bind("log"))
 			ui.row("Display and alerts","",ui.push.bind("options"))
+			if ui.expedition and not ui.staged and not b.outcome: return
 			ui.row("Rescue drill","Ember Caster",ui.restart.bind(true,true),"Wounded tank, healer near the marked ground.")
 			ui.row("Full health","Ember Caster",ui.restart.bind(true),"Restart the test with fresh characters.")
 			ui.row("Weigh House","Ironclad Brute",ui.restart.bind(false),"Restart the test with fresh characters.")
@@ -176,7 +220,7 @@ func build(page: String) -> void:
 			ui.cycle_row("Per combat second","metric",["Damage","Healing","Threat"])
 			for m in b.party:
 				var v: Array = ui.totals[m.id]
-				ui.row(ui.label_for(m),"%.1f / s" % (v[opt.metric]*1000/maxi(1,b.ms)),ui.inspect.bind(m),
+				ui.row(ui.label_for(m),ui.rate(m,opt.metric)+" / s",ui.inspect.bind(m),
 					"Damage %.0f    Healing %.0f    Threat %.0f" % [v[0],v[1],v[2]])
 		"log":
 			ui.heading = "Combat log"
@@ -188,6 +232,9 @@ func build(page: String) -> void:
 			ui.toggle_row("Compact meter","meter")
 			ui.cycle_row("Meter statistic","metric",["DPS","HPS","TPS"])
 			for key in ["mark","expired","down","mana"]:
+				if key=="mark" and ui.expedition:
+					ui.cycle_row("Marked fire in missions","mission_mark",["Ignore","Notify","Pause"])
+					continue
 				ui.cycle_row({"mark":"Marked fire","expired":"Expired order","down":"Downed","mana":"Low Mana"}[key],key,["Ignore","Notify","Pause"])
 			for key in ["scope","paths","lines","icons","numbers","explain"]:
 				ui.toggle_row({"scope":"All intents during pause","paths":"Movement paths","lines":"Target lines","icons":"Action icons","numbers":"Order numbers","explain":"Directive explanations"}[key],key)
@@ -206,3 +253,23 @@ func build(page: String) -> void:
 					ui.row(ui.label_for(member),"%.1f threat" % b.threat.values[member.id],Callable())
 		_:
 			ui.editor.build(page)
+
+func request_exit() -> void:
+	ui.expedition.request_exit()
+	ui.close_pages()
+
+func abandon() -> void:
+	ui.expedition.finish("abandonment","Abandoned · expedition loot lost")
+	ui.refresh_field()
+	ui.close_pages()
+	ui.push("results")
+
+func results(run: Expedition) -> void:
+	ui.row("Replay mission","",ui.launch,"Start a fresh party with saved tactics and charted rooms.")
+	ui.row("Objective","Recovered" if run.recovered else "Outstanding",Callable(),run.headline)
+	ui.row("Time fighting","%.2f s" % (run.combat_ms*0.001),ui.push.bind("performance"))
+	for item in run.items:
+		ui.row(item.item,"Tier %d" % item.tier,Callable(),"Retained in this result. Hub inventory comes later.")
+	if run.items.is_empty(): ui.row("Loot","None",Callable())
+	for u in run.battle.party:
+		ui.row(ui.label_for(u),"Lv %d  ·  %.0f XP" % [u.progress.level,u.progress.character_xp],player_sheet.bind(u),"Character XP remaining toward the next level. Open sheet for practice.")

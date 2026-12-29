@@ -20,6 +20,18 @@ func preview() -> void:
 	ui.close_pages()
 	ui.edit(ui.fight.units.healer)
 	snapshot(ui,"rules")
+	ui.book.options.strategy = 2
+	ui.launch()
+	snapshot(ui,"departure")
+	ui.start()
+	ui._process(26)
+	snapshot(ui,"sign")
+	ui._process(13)
+	snapshot(ui,"caster")
+	ui._process(11)
+	snapshot(ui,"fork")
+	ui._process(45)
+	snapshot(ui,"extraction")
 	quit()
 
 func snapshot(ui,tag: String) -> void:
@@ -28,7 +40,8 @@ func snapshot(ui,tag: String) -> void:
 	d.font = ui.get_theme_default_font()
 	ui.rebuild()
 	ui.field.update_camera(ui,0)
-	ui.field.paint(ui,d)
+	if ui.on_map(): ui.travel_view.paint(ui,d)
+	else: ui.field.paint(ui,d)
 	for piece in ui.field.pieces.values():
 		d.offset = piece.position
 		piece.sketch(d)

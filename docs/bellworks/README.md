@@ -10,6 +10,8 @@ The foundry once hauled ore in from the west and shipped finished bells downrive
 
 The large plan shows all physical connections. Small plans omit closed passages. White traces show one valid route through each goal, including stretches used twice. These are designer checks. The party gets only [player-visible information](../Tactical-Directives.md#autonomous-exploration). No forced waypoints or hidden bearings.
 
+[Play Missing Wages](../Phase-3-Traversal.md). The JSON records above are the editable sources. After changing either file, run `python3 docs/bellworks/sync.py` from the repository root and commit the refreshed Godot copy with the source.
+
 ## Expedition cards
 
 ### 1. Missing Wages

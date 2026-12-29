@@ -18,10 +18,12 @@ var events: Array[Dictionary] = []
 var engaged := false
 var orders := {}
 var hazard: MarkedFire
+var peaceful := false
+var bounds := Rect2()
 var _aggro := ""
 var _grace := ""
 
-func _init(spec: EncounterSpec, combat_seed: int) -> void:
+func _init(spec: EncounterSpec, combat_seed: int, standby := false) -> void:
 	var issue := spec.validate() if spec else "Missing encounter resource."
 	if not issue.is_empty():
 		outcome = "invalid"
@@ -35,16 +37,50 @@ func _init(spec: EncounterSpec, combat_seed: int) -> void:
 		units[unit.id] = member
 		party.append(member)
 	tank = units[spec.tank_id]
-	enemy = Fighter.new(spec.enemy,cfg,true)
-	hazard = MarkedFire.new(spec.enemy)
+	brain = DirectiveEvaluator.new(spec,ThreatTable.new(null,party,tank),tank)
+	record("start","",{"seed":combat_seed,"revision":spec.revision})
+	if standby:
+		peaceful = true
+		threat = brain.threat
+		hazard = MarkedFire.new(spec.enemy)
+	else:
+		begin_encounter(spec.enemy)
+
+func begin_encounter(profile: UnitProfile, arena := Rect2()) -> void:
+	peaceful = false
+	bounds = arena
+	engaged = false
+	_aggro = ""
+	_grace = ""
+	enemy = Fighter.new(profile,cfg,true)
+	hazard = MarkedFire.new(profile)
+	hazard.next += ms
 	units[enemy.id] = enemy
 	threat = ThreatTable.new(enemy,party,tank)
-	brain = DirectiveEvaluator.new(spec,threat,tank)
-	record("start","",{"seed":combat_seed,"revision":spec.revision})
+	brain.threat = threat
+	brain.enemy = enemy
+	for actor in party:
+		actor.next_check = ms
+		actor.last_decision = ""
 	update_target()
 	enable_auto(enemy,"hostile")
 	for actor in party:
 		evaluate(actor)
+
+func end_encounter() -> void:
+	units.erase(enemy.id)
+	enemy = null
+	threat = ThreatTable.new(null,party,tank)
+	brain.threat = threat
+	brain.enemy = null
+	orders.clear()
+	peaceful = true
+	outcome = ""
+	for actor in party:
+		actor.auto_enabled = false
+		actor.manual_swing = false
+		actor.holding = false
+		actor.next_check = ms
 
 func record(kind: String, source: String, fields := {}) -> void:
 	var event := {"ms":ms,"event":kind,"actor":source}
@@ -108,12 +144,12 @@ func down(actor: Fighter) -> void:
 	record("down",actor.id)
 
 func evaluate(actor: Fighter) -> void:
-	if actor.hp <= 0 or actor.id in orders or (not engaged and actor != tank):
+	if actor.hp <= 0 or actor.id in orders or (not peaceful and not engaged and actor != tank):
 		return
 	if actor.next_check > ms and ms != actor.gcd_until:
 		return
 	actor.next_check = ms + maxi(STEP,roundi(cfg.decision_interval*1000))
-	var choice := brain.decide(actor,ms)
+	var choice := brain.decide(actor,ms,peaceful)
 	var signature := str(choice)
 	if actor.last_decision != signature:
 		record("decision",actor.id,choice)
@@ -180,11 +216,12 @@ func deliver(actor: Fighter) -> void:
 	if crit:
 		amount *= cfg.crit_multiplier
 	var effective := minf(patient.max_hp()-patient.hp,amount)
+	var generated := 0.0 if peaceful else effective*cfg.heal_threat
 	patient.hp += effective
 	record("heal",actor.id,{"action":a.id,"target":patient.id,"amount":effective,
 		"overheal":amount-effective,"critical":crit,"rule":actor.cast_rule,
-		"mana_spent":a.mana,"threat":effective*cfg.heal_threat})
-	if effective > 0:
+		"mana_spent":a.mana,"threat":generated,"travel":peaceful})
+	if effective > 0 and not peaceful:
 		actor.progress.action(a.school,0,cfg.ability_xp*a.xp_factor)
 		threat.add(actor,effective*cfg.heal_threat,ms,true)
 		update_target()

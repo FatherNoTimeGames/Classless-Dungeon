@@ -1,7 +1,17 @@
 {
   "layout": "bellworks",
   "missions": [
-    {"id":"ledger", "name":"Missing Wages", "entry":6, "goal":2, "action":"recover payroll ledger", "exit":3, "closed":[[7,8],[7,12],[3,4]], "encounters":{"7":["Ironclad Brute"],"2":["Ember Caster"]}, "chests":[1]},
+    {"id":"ledger", "name":"Missing Wages", "entry":6, "goal":2, "action":"recover payroll ledger", "exit":3, "closed":[[7,8],[7,12],[3,4]], "encounters":{"7":["Ironclad Brute"],"2":["Ember Caster"]}, "chests":[1],
+     "brief":"Recover the payroll ledger in the Ledger Office. Leave by North Lift.",
+     "signs":[
+       {"room":7,"toward":2,"text":"Ledger Office","kind":"objective"},
+       {"room":2,"toward":3,"text":"North Lift","kind":"exit"},
+       {"room":2,"toward":1,"text":"Archive","kind":"branch"}
+     ],
+     "interaction":{"label":"Payroll ledger","seconds":1.2,"exitSeconds":1.0},
+     "box":{"label":"Payroll box","item":"Iron Sword","tier":0,"seconds":1.0},
+     "reward":{"item":"Keen Edge Sword","tier":1,"dex":2,"xp":40}
+    },
     {"id":"nest", "name":"Under the Bell", "entry":3, "goal":13, "action":"defeat Pack Alpha", "exit":19, "closed":[[3,4],[7,12],[8,9]], "encounters":{"7":["Skittering Swarm"],"8":["Ironclad Brute"],"13":["Pack Alpha","Skittering Swarm","Skittering Swarm"]}, "chests":[14]},
     {"id":"pump", "name":"Dry Passage", "entry":10, "goal":15, "action":"restart the pump", "exit":6, "closed":[[4,9],[8,9],[14,15]], "encounters":{"9":["Ember Caster"],"15":["Ironclad Brute"],"13":["Skittering Swarm","Skittering Swarm"],"12":["Ember Caster"]}, "chests":[11,16]},
     {"id":"bell", "name":"Cut the Alarm", "entry":19, "goal":5, "action":"disable the alarm bell", "exit":10, "closed":[[3,4],[13,14]], "encounters":{"14":["Ironclad Brute"],"9":["Skittering Swarm"],"5":["Ember Caster","Ironclad Brute"]}, "chests":[8]}

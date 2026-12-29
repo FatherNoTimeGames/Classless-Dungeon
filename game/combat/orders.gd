@@ -64,6 +64,9 @@ static func tick(b: Battle, actor: Fighter) -> bool:
 			var away := b.enemy.position.direction_to(actor.position)
 			order.point = actor.position + (Vector2.LEFT if away == Vector2.ZERO else away)*b.cfg.retreat_distance
 		if order.action in ["move","retreat"]:
+			if b.bounds.has_area() and not b.bounds.has_point(order.point):
+				finish(b,actor,"outside walkable floor")
+				continue
 			if actor.data.speed <= 0:
 				finish(b,actor,"unreachable")
 				continue

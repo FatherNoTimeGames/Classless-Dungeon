@@ -3,7 +3,7 @@ config_version=5
 
 [application]
 config/name="Classless Dungeon"
-run/main_scene="res://room/room.tscn"
+run/main_scene="res://expedition/mission.tscn"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 
 [display]

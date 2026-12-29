@@ -16,14 +16,18 @@ func plate(ui,d: RoomInk,u: Fighter) -> void:
 	var p := piece.position
 	var color := RED if u.enemy else (GOLD if u == ui.selected else ICE)
 	var rect := Rect2(p.x-77,p.y-piece.plate_height-42,154,42)
+	var forbidden: Array[Rect2] = placed.duplicate()
 	for other: RoomMiniature in ui.field.pieces.values():
-		if other != piece and rect.intersects(Rect2(other.position-Vector2(27,70),Vector2(54,80))):
-			rect.position.x = clampf(other.position.x+(40 if p.x >= other.position.x else -194),12,1090)
-	for i in 5:
-		if not placed.any(func(other): return rect.intersects(other)): break
-		rect.position.y -= 46
-	if rect.position.y < 86:
-		rect.position.y = p.y+30
+		if other.visible: forbidden.append(Rect2(other.position-Vector2(31,other.plate_height-5),Vector2(66,other.plate_height+18)))
+	if not ui.page and ui.book.options.meter: forbidden.append(Rect2(1040,66,230,160))
+	var edge := 778 if ui.page and ui.page not in ["point","aim"] else 1270
+	var anchor := rect.position
+	for shift in [Vector2.ZERO,Vector2(0,-48),Vector2(122,42),Vector2(-122,42),Vector2(122,92),Vector2(-122,92),Vector2(0,152)]:
+		var candidate := Rect2(anchor+shift,rect.size)
+		if candidate.position.y<146 or candidate.position.x<6 or candidate.end.x>edge or candidate.end.y>651: continue
+		if not forbidden.any(func(other): return candidate.grow(2).intersects(other)):
+			rect = candidate
+			break
 	if rect.position.y != p.y-piece.plate_height-42 or rect.position.x != p.x-77:
 		d.line(rect.get_center(),p+Vector2(0,-38),Color(color,0.45))
 	placed.append(rect)
@@ -60,7 +64,7 @@ func meter(ui,d: RoomInk) -> void:
 		var u := b.party[i]
 		var y := 133+31*i
 		d.text(1064,y,ui.label_for(u),MUTED,16,135)
-		d.text(1198,y,"%.1f" % (ui.totals[u.id][m]*1000/maxi(1,b.ms)),ICE,16,48,2)
+		d.text(1198,y,ui.rate(u,m),ICE,16,48,2)
 
 func strip(ui,d: RoomInk,sidebar: bool) -> void:
 	var b: Battle = ui.fight
@@ -121,6 +125,11 @@ func paint(ui,d: RoomInk) -> void:
 	zones.clear()
 	placed.clear()
 	var b: Battle = ui.fight
+	if ui.on_map():
+		strip(ui,d,ui.page!="")
+		if ui.page: panel(ui,d,false)
+		ui.travel_view.footer(ui,d)
+		return
 	var compact: bool = ui.page in ["point","aim"]
 	var sidebar: bool = ui.page != "" and not compact
 	d.box(0,0,1280,62,DARK)
@@ -128,6 +137,7 @@ func paint(ui,d: RoomInk) -> void:
 	d.text(24,38,"THE BELLWORKS",GOLD,19)
 	d.text(217,38,"/    "+("Ledger Office" if ui.ember else "Weigh House"),ICE,19)
 	var mode := "Rescue drill" if ui.drill else "Full health"
+	if ui.expedition: mode = ui.expedition.plan.mission.name
 	d.text(480,38,mode,MUTED,18,320,1)
 	var state := "READY" if ui.staged else ("PAUSED" if b.paused else "LIVE")
 	if b.outcome: state = b.outcome.to_upper()

@@ -6,7 +6,7 @@
 
 ## Run the encounter
 
-Import `game/project.godot` into Godot 4.8 and press F6 with `laboratory.tscn` open. F5 now starts the controller room. The scene runs one simulation, prints a summary in the editor Output panel and exits. A window may briefly appear. The command line provides a detailed trace.
+Import `game/project.godot` into Godot 4.8 and press F6 with `laboratory.tscn` open. F5 starts [Missing Wages](Phase-3-Traversal.md). The scene runs one simulation, prints a summary in the editor Output panel and exits. A window may briefly appear. The command line provides a detailed trace.
 
 From the repository root, with Godot 4.8 on PATH, run the following commands. Import first on fresh checkouts so Godot indexes the project classes.
 

@@ -12,10 +12,10 @@ var forced_until := 0
 var delayed := ""
 
 func _init(foe: Fighter, members: Array[Fighter], first: Fighter) -> void:
-	cfg = foe.cfg
+	cfg = first.cfg
 	party = members
 	owner = foe
-	target = first
+	target = first if foe else null
 	for unit in members:
 		values[unit.id] = 0.0
 

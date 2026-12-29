@@ -2,7 +2,7 @@
 
 [Status](STATUS.md) · [Confirmed loop](Prototypes.md#first-playable-management-loop) · [Implementation principles](Coding-Principles.md)
 
-**Design review of 03a3e88.** The question is whether a player can explain a party decision, change something in the Hub and see the consequence on a second expedition. The confirmed scope now includes the full Directive editor, the provisional opening encounter baseline and Hub autosaves. Technical choices below remain recommendations for implementation. Existing milestone commitments still live in Prototypes. See the [simulation report](Phase-1-Combat.md) and [controller room report](Phase-2-Combat.md) for implementation and test results.
+**Design review of 03a3e88.** The question is whether a player can explain a party decision, change something in the Hub and see the consequence on a second expedition. The confirmed scope now includes the full Directive editor, the provisional opening encounter baseline and Hub autosaves. Technical choices below remain recommendations for implementation. Existing milestone commitments still live in Prototypes. See the [simulation report](Phase-1-Combat.md), [controller room report](Phase-2-Combat.md) and [traversal report](Phase-3-Traversal.md) for implementation and test results.
 
 ## Recommended playtest
 
@@ -31,7 +31,7 @@
 
 ## Findings that affect the build
 
-- **The map has five reachable rooms for Missing Wages.** The direct route is 06 → 07 → 02 → 03. The Archive detour is 02 → 01 → 02. This fork tests optional exploration after reaching the objective room. Test unknown-objective navigation separately. The [mission record](bellworks/missions.json) contains goal IDs and free-text actions. The sign, interaction rules and completion reward appear in the brief. Author explicit clue, interaction and reward data before wiring the mission. A room number known to the game must never become a hidden bearing for the party.
+- **The map has five reachable rooms for Missing Wages.** The direct route is 06 → 07 → 02 → 03. The Archive detour is 02 → 01 → 02. This fork tests optional exploration after reaching the objective room. Test unknown-objective navigation separately. The [mission record](bellworks/missions.json) contains goal IDs and free-text actions. The first mission now has explicit signs, interaction times and test reward data. A room number known to the game must never become a hidden bearing for the party.
 - **A wipe can strand all three characters.** Include the existing [Pass Day](Calendar.md#return-and-treatment-timing) action if using normal downed recovery. A Day 5 wipe returns on Day 6, recovery ends Day 8, and passing days awards no XP. The recovery timer is sufficient here. Keep injuries deferred. The alternative of immediate recovery would require an explicit test exception.
 - **The reward needs a legal item.** The [seed affixes](Affixes-&-Modularity.md) have a weapon Minor but no armor or jewelry Minor. Propose a T1 Sword with Keen Edge (+2 DEX), matching the existing sword's base stats. This gives a predictable comparison without rigging normal drops. Use a separately tracked chest item to test withdrawal and loss. Validate the eligible pool before enabling procedural drops.
 - **The starting team reaches beyond the eight V1 tables.** Track Two-Handed, Medium Armor, Wand and Focus from their first qualifying use. A missing purchase table must not prevent practice. The Recruitment Lab offers growth checks but uses synthetic training histories. The expedition must generate those histories from real actions.

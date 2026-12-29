@@ -14,6 +14,7 @@ func setup(ui) -> void:
 		p.visible = false
 		p.queue_free()
 	pieces.clear()
+	if ui.on_map(): return
 	for u: Fighter in ui.fight.units.values():
 		var piece := RoomMiniature.new()
 		if u.id == "healer": piece.setup(u,ui.healer_sprite,ui.healer_offset,ui.healer_plate_height)
@@ -27,6 +28,7 @@ func project(p: Vector2) -> Vector2:
 	return origin+(p-camera)*scale
 
 func update_camera(ui,delta: float) -> void:
+	if ui.on_map(): return
 	var sidebar: bool = ui.page != "" and ui.page not in ["aim","point"]
 	var goal: Vector2 = ui.selected.position
 	camera = camera.lerp(goal,1-exp(-9*delta))

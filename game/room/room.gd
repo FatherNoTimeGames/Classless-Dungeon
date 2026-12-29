@@ -1,5 +1,10 @@
 extends Control
 
+@export var launch_mission := false
+@export var floor_plan: FloorPlan = FloorPlan.new()
+var expedition: Expedition
+var chart_memory := {}
+var travel_view := ExpeditionView.new()
 @export var base: EncounterSpec = preload("res://content/brute.tres")
 @export var caster: UnitProfile = preload("res://content/ember.tres")
 @export var combat_seed := 1
@@ -49,9 +54,40 @@ func _ready() -> void:
 	ink.font = get_theme_default_font()
 	top.font = ink.font
 	book.read(base)
-	restart(true,true)
+	if launch_mission: launch()
+	else: restart(true,true)
+
+func launch() -> void:
+	var spec := base.duplicate_deep(Resource.DEEP_DUPLICATE_ALL) as EncounterSpec
+	book.apply(spec)
+	var profiles := {"Ironclad Brute":spec.enemy,"Ember Caster":caster}
+	expedition = Expedition.new(floor_plan,spec,profiles,combat_seed,book.options,chart_memory)
+	fight = expedition.battle
+	drill = false
+	reset_view()
+	if expedition.finished:
+		push("results")
+
+func on_map() -> bool:
+	return expedition != null and fight.peaceful
+
+func combat_time() -> int:
+	return expedition.combat_ms if expedition else fight.ms
+
+func rate(member: Fighter,index: int) -> String:
+	if combat_time()==0: return "—"
+	return "%.1f" % (totals[member.id][index]*1000/combat_time())
+
+func refresh_field() -> void:
+	if highlighted.enemy: highlighted = selected
+	if inspected and inspected.enemy and page=="inspect": back()
+	recent.clear()
+	decisions.clear()
+	if fight.enemy: ember = fight.enemy.id==caster.id
+	field.setup(self)
 
 func restart(use_ember: bool, practice := false) -> void:
+	expedition = null
 	drill = practice
 	ember = use_ember
 	var spec := base.duplicate_deep(Resource.DEEP_DUPLICATE_ALL) as EncounterSpec
@@ -65,6 +101,9 @@ func restart(use_ember: bool, practice := false) -> void:
 	fight = Battle.new(spec,combat_seed)
 	if drill:
 		fight.units.tank.hp *= drill_health
+	reset_view()
+
+func reset_view() -> void:
 	fight.paused = true
 	staged = true
 	seen = 0
@@ -85,13 +124,17 @@ func restart(use_ember: bool, practice := false) -> void:
 
 func label_for(u: Fighter) -> String:
 	if u.enemy:
-		return "Ember Caster" if ember else "Ironclad Brute"
+		return "Ember Caster" if u.id == caster.id else "Ironclad Brute"
 	var n: String = {"tank":"Orin","damage":"Finn","healer":"Mira"}.get(u.id,u.id)
 	return [n,u.id.capitalize(),n+" · "+u.id.capitalize()][book.options.labels]
 
 func intent(u: Fighter) -> String:
 	if u.hp <= 0: return "Downed"
 	if u.cast: return "%s   %.1fs" % [u.cast.id.capitalize(),(u.cast_due-fight.ms)*0.001]
+	if on_map():
+		if fight.outcome: return "Level %d   ·   %d AP" % [u.progress.level,u.progress.points]
+		if staged: return "Ready"
+		return expedition.phase.capitalize()
 	if u.enemy and fight.hazard.active: return "Marked Fire"
 	if u.manual_swing: return "Attack target"
 	if u.id in fight.orders: return "Order · "+fight.orders[u.id][0].action.capitalize()
@@ -121,10 +164,13 @@ func consume() -> void:
 		seen += 1
 		var actor: Fighter = fight.units.get(e.actor)
 		var who := label_for(actor) if actor else ""
+		if not actor and e.actor: who = "Ember Caster" if ember else "Ironclad Brute"
 		var target: Fighter = fight.units.get(e.get("target",""))
 		var victim := label_for(target) if target else ""
+		if not target and e.get("target",""): victim = "Ember Caster" if ember else "Ironclad Brute"
 		var line := ""
 		match e.event:
+			"route": line = e.text
 			"decision":
 				if e.rule:
 					decisions[e.actor] = e
@@ -135,10 +181,10 @@ func consume() -> void:
 					if e.skipped[id] in ["resource","range","unlearned","disabled"]:
 						log.append("%05.2f   %s · %s skipped · %s" % [e.ms*0.001,who,id.capitalize(),e.skipped[id]])
 			"strike","fire","heal":
-				if not actor.enemy:
+				if actor and not actor.enemy and not e.get("travel",false):
 					totals[e.actor][int(e.event == "heal")] += e.amount
 					totals[e.actor][2] += e.threat
-				recent[target.id] = e
+				if target: recent[target.id] = e
 				line = "%s → %s   %s %.1f" % [who,victim,e.get("result","heal"),e.amount]
 			"aggro": line = who+" targets "+victim
 			"mark": line = "Marked Fire on "+victim+"  ·  Move clear"
@@ -158,6 +204,8 @@ func consume() -> void:
 		low[u.id] = below
 
 func alert(key: String, line: String) -> void:
+	if expedition and key=="mark": key = "mission_mark"
+	if expedition and (expedition.finished or (key=="down" and fight.peaceful)): return
 	if book.options[key] > 0: notice(line)
 	if book.options[key] == 2:
 		fight.paused = true
@@ -168,7 +216,11 @@ func _process(delta: float) -> void:
 	if not fight.paused and not fight.outcome:
 		elapsed += delta*1000.0
 		while elapsed >= Battle.STEP and not fight.paused and not fight.outcome:
-			fight.step()
+			if expedition:
+				var previous := fight.peaceful
+				expedition.step()
+				if previous != fight.peaceful: refresh_field()
+			else: fight.step()
 			elapsed -= Battle.STEP
 			consume()
 		if fight.outcome:
@@ -179,7 +231,8 @@ func _process(delta: float) -> void:
 
 func _draw() -> void:
 	rebuild()
-	field.paint(self,ink)
+	if on_map(): travel_view.paint(self,ink)
+	else: field.paint(self,ink)
 	overlay.queue_redraw()
 
 func draw_overlay() -> void:
@@ -204,6 +257,8 @@ func cycle(delta: int,key: String,count: int) -> void:
 	var v = book.options[key]
 	var i := posmod(int(v)+delta,count)
 	book.options[key] = bool(i) if v is bool else i
+	if expedition:
+		fight.record("setting","",{"key":key,"value":book.options[key]})
 	book.write()
 
 func push(next: String) -> void:

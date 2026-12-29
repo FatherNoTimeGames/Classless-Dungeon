@@ -6,7 +6,7 @@
 
 ## Play the drill
 
-Open [game/project.godot](../game/project.godot) in Godot 4.8 and press F5. Start begins the **Rescue drill**. With the original presets and seed 1, the party pauses three seconds in. Look for Mira's cast and the orange circle.
+Open [game/project.godot](../game/project.godot) in Godot 4.8, open [room.tscn](../game/room/room.tscn) and press F6. F5 starts [Missing Wages](Phase-3-Traversal.md). Start begins the **Rescue drill**. With the original presets and seed 1, the party pauses three seconds in. Look for Mira's cast and the orange circle.
 
 1. Choose **Mira · Healer → Add order → Move to**. Press left twice. The destination should say **Outside blast**.
 2. Confirm with A and press Start. Mira loses her current cast and starts moving. Look for the next Mending Light and check the interruption reason in the combat log.
@@ -22,7 +22,7 @@ Open [game/project.godot](../game/project.godot) in Godot 4.8 and press F5. Star
 | X / Y | X / Y | Inspect the highlighted unit or open the selected member's sheet |
 | LB / RB | Q / E | Follow another member, cycle valid targets or snap a marker to a unit |
 
-**Try one adjustment.** Open [room.tscn](../game/room/room.tscn), select CombatRoom and change Drill Health from 0.74 to 1.0. Replay with F5 and check whether Mira is still casting at the warning. Restore 0.74 for the regression run. The [Ember profile](../game/content/ember.tres) controls the tell duration and radius.
+**Try one adjustment.** Open [room.tscn](../game/room/room.tscn), select CombatRoom and change Drill Health from 0.74 to 1.0. Replay with F6 and check whether Mira is still casting at the warning. Restore 0.74 for the regression run. The [Ember profile](../game/content/ember.tres) controls the tell duration and radius.
 
 ## What the comparison showed
 
@@ -57,4 +57,4 @@ godot --headless --script tests/layout.gd
 
 The suite checks the original laboratory, launches the main scene and injects controller button events into the [room tests](../game/tests/room.gd). It compares the full rescue trace with a taller healer sprite and a different command panel color. It also exercises queued replacement and removal, cooldown and resource waits, target invalidation, rule editing, preset persistence, the eleventh rule, camera selection and Shield purchases.
 
-The optional [layout trace](../game/tests/layout.gd) writes four SVG previews to the OS temporary folder. These approximate the draw calls at 1280 × 800. Actual font rendering, gamepad hardware, crowded nameplates and handheld performance still need device testing. The next planned build check is [mission traversal](First-Playable-Review.md#build-sequence-and-checks).
+The optional [layout trace](../game/tests/layout.gd) writes four room and five mission SVG previews to the OS temporary folder. These approximate the draw calls at 1280 × 800. Actual font rendering, gamepad hardware, crowded nameplates and handheld performance still need device testing. The [mission traversal report](Phase-3-Traversal.md) covers the integrated test.

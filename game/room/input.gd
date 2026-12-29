@@ -18,7 +18,7 @@ static func handle(ui,event: InputEvent) -> void:
 		button = KEYS.get(event.keycode,-1)
 		if event.echo and button not in DIR: return
 	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
-		if not ui.page and ui.book.options.meter and Rect2(1050,76,210,142).has_point(event.position):
+		if not ui.on_map() and not ui.page and ui.book.options.meter and Rect2(1050,76,210,142).has_point(event.position):
 			ui.push("performance")
 			return
 		for i in ui.hud.zones:

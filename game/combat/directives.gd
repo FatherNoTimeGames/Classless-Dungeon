@@ -86,7 +86,7 @@ func blocked(actor: Fighter, a: CombatAbility, other: Fighter, ms: int) -> Strin
 	return ""
 
 ## Return intent only. During a cast only higher-priority Interrupts can replace it.
-func decide(actor: Fighter, ms: int) -> Dictionary:
+func decide(actor: Fighter, ms: int, healing_only := false) -> Dictionary:
 	var reasons := {}
 	var active := 0
 	for rule in actor.rules:
@@ -104,7 +104,9 @@ func decide(actor: Fighter, ms: int) -> Dictionary:
 			reasons[rule.id] = "disabled"
 			continue
 		var a: CombatAbility = abilities[rule.action]
+		if healing_only and a.behavior != "heal": continue
 		var other := select(actor,rule)
+		if healing_only and (not other or other.hp >= other.max_hp()): continue
 		var reason := blocked(actor,a,other,ms)
 		if not reason.is_empty():
 			reasons[rule.id] = reason

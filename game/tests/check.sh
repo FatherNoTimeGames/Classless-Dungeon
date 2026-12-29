@@ -21,3 +21,7 @@ run_godot --quit-after 4
 run_godot --script tests/room.gd
 cat "$log"
 grep -Eq '^[0-9]+ room checks, 0 failures$' "$log"
+run_godot --script tests/traversal.gd
+cat "$log"
+grep -Eq '^[0-9]+ traversal checks, 0 failures$' "$log"
+run_godot --script tests/layout.gd
