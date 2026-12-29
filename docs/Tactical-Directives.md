@@ -26,7 +26,13 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Confirmed.** Base route decisions exclusively on information available to the player. Use current observations, detected features, [charted geography](Cartography.md), mission clues and any [Hub Intel](Hub-Intel.md) actually disclosed. This preserves the value of exploration. An unknown objective supplies no automatic bearing. Follow clues or search until the party finds it. Apply [mission-specific changes](Dungeon-&-Mission-Design.md#fixed-geography-and-variable-missions) as they become known.
 
-**Working strategies.** Objective-focused favors known paths to mission goals. Balanced investigates nearby opportunities along the way. Thorough explores accessible branches and optional encounters. Every strategy uses the same knowledge and movement rules. How to choose among equally promising branches remains open.
+**Working strategies.** Objective-focused favors known paths to mission goals. Balanced investigates nearby opportunities along the way. Thorough explores accessible branches and optional encounters. Every strategy uses the same knowledge and movement rules.
+
+**Confirmed direction.** Compare known routes using exploration strategy, risk tolerance, current party condition, visible opportunities, mission information and exploration history. Break ties between equally desirable routes with seeded randomness so test runs can be reproduced. This applies to navigation only. [Combat target ties](#target-selection) retain their fixed order. Relative weights remain open.
+
+**Deferred.** Set aside advance route planning, waypoints, map-based movement and exploration commands, avoidance zones and rally points. Retain [tactical pause orders](Combat-Timing-&-Actions.md#pause-commands). The management prototype should let us test the party’s decisions without having to steer it through the dungeon.
+
+**Proposed navigation check.** Record the visible alternatives, deciding factors and any tie-break at a fork. Give the party a dead end, a remaining reachable branch and a known return path. Verify that it backtracks and explores the remaining branch without getting stuck or repeatedly choosing the dead end. Repeat with the same seed and observations. A run that cannot progress should expose the reason.
 
 **Proposed test.** Repeat a fork with identical visible clues, settings and random seed. Move an undiscovered objective between branches. The first choice should stay the same until the party learns something different. Then reveal a clue and check that objective-focused routing can respond. On a return visit, verify that the party remembers the corridor without assuming that the previous objective is still there.
 
