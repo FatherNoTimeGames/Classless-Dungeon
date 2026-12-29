@@ -41,7 +41,7 @@ The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum 
 
 ### First playable management loop
 
-See the [scope and architecture review](First-Playable-Review.md) for the confirmed staging, proposed opening ability subset and playtest checks. The first-playable review requirement above remains in force.
+See the [scope and architecture review](First-Playable-Review.md) for the confirmed staging, approved opening ability subset, and playtest checks. The [encounter sheet](First-Playable-Fixture.md) is approved as provisional starting tuning. Later batches require review before implementation.
 
 **Confirmed scope.** Complete a repeatable expedition with limited content before expanding individual systems. Can the player use what happened in one run to make a meaningful change for the next?
 

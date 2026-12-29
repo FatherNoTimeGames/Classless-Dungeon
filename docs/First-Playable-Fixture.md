@@ -2,7 +2,7 @@
 
 [First playable review](First-Playable-Review.md) · [Status](STATUS.md) · [Bellworks](bellworks/README.md)
 
-**Provisional proposal for review.** These are reproducible starting values for implementation and playtesting, not final-game balance. Use the approved combat behavior and existing formulas. Values that fill gaps below are draft choices, editable in Resources or TuningConfig. No Godot playtest has established viability yet.
+**Approved provisional starting baseline.** These are reproducible starting values for implementation and playtesting. They do not establish final-game balance. Use the approved combat behavior and existing formulas. Values that fill gaps below are provisional, editable in Resources or TuningConfig. No Godot playtest has established viability yet. Open implementation details and future systems remain subject to review.
 
 ## Starting party
 
@@ -26,7 +26,7 @@ Use existing [weapon damage profiles](Weapon-Data-Model.md), including 70 STR/30
 
 ## Combat reference
 
-Reuse [Derived Stats](Derived-Stats.md) and [Armor Data Model](Armor-Data-Model.md). For unresolved sources only, propose these test coefficients to permit real progression.
+Reuse [Derived Stats](Derived-Stats.md) and [Armor Data Model](Armor-Data-Model.md). For unresolved sources only, use these provisional test coefficients to permit real progression.
 
 | Field | Proposed value / rule |
 | --- | --- |
