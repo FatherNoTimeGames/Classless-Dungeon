@@ -6,13 +6,13 @@ This page tracks the scope, goals, and feature sets for each major prototype bui
 
 ## Playable format
 
-**Confirmed direction.** Grow a top-down 2D version of Classless Dungeon with a graphical world and player-facing UI. Preserve the intended real-time pacing, tactical pause, positioning, companion behavior and character decisions. Use play to discover how systems interact as they come online. The full game loop is the long-term reference. Each build keeps its own scope below.
+**Confirmed direction.** Build a management version of the full game to work out the mechanics together. Prepare the party in the Hub, then watch every member, including the player character, traverse the dungeon and fight using [Tactical Directives](Tactical-Directives.md#default-behavior-and-orders). The player can pause, issue orders and let routine behavior resume. The party should be able to attempt a run without constant input. Success depends on preparation and execution.
 
-**Open experiment.** Compare direct play with the same encounter run by [Tactical Directives](Tactical-Directives.md#default-behavior-and-orders) on every member, including the Hub-selected character. Keep builds, timing, threat, cooldowns and party identity fixed. Plan in the Hub, observe in real time, pause to give a specific order and watch routine behavior resume. Record whether the intervention is understandable and whether direct play still feels like managing one role. This is a candidate test alongside the existing first playable. Autonomous travel and pull selection need separate scope decisions.
+**Target loop.** Recruit, equip and plan in the Hub. Observe movement, pulls, targeting, threat, resource use and recovery across encounters. Resolve loot and progression, return to the Hub, revise the plan and run again. Expand toward this loop in stages. Use the same rules for autonomous actions and player orders. Keep position, range, timing and line of sight independent of how the world is drawn.
 
-**Proposed presentation.** Follow the [placeholder direction](Art-&-Audio-Direction.md#production-direction). Start with readable placeholder characters, terrain, party frames, target and cast indicators, hotbar, ground warnings and visible order destinations. Keep calculation details in an optional inspector so players can judge the encounter using ordinary cues first. A useful first diagnostic is whether an attack missed because a character moved clear or because of a defensive roll. Keep the [Recruitment Lab](../tools/recruitment-lab/README.md) for isolated comparisons.
+**Presentation.** Use [simple 2D placeholders](Art-&-Audio-Direction.md#production-direction) and a working UI. Show intent, targets, cast timing, warnings, resources and order destinations. Let the player inspect which rule fired, why a higher priority rule was skipped and what changed. Keep the [Recruitment Lab](../tools/recruitment-lab/README.md) for isolated comparisons.
 
-**Open.** Confirm the first encounter and presentation before implementation. The 2D prototype leaves the final release camera and art direction open.
+**Deferred.** Revisit perspective and direct-control feel once the interconnected mechanics are substantially worked out. Neither is a test objective for this version.
 
 Features listed under "Benched" are excluded from that build's Godot scope. Some have only a documented direction; their implementation details remain open.
 
@@ -35,9 +35,9 @@ The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum 
 **Before Godot implementation:** Review the V1 abilities directly with the user and settle the test roster, each ability's purpose and essential behavior/values, and any deliberate prototype simplifications. Use [Ability List](Ability-List.md) and the review queue in [Ability Tag Assignments](Ability-Tag-Assignments.md) to resolve missing data, tags, timing, XP boundaries, and provisional skill placements. Record prototype choices separately from final-game progression.
 
 **Goal:** Prove the core combat math, RTwP feel, resource flow, and basic loot loop.
-**Party control — confirmed.** Follow [Hub-only character selection](Classless-Characters.md) in every playable party test. The previous all-manual test plan is superseded. Use the [Tactical Directive system](Tactical-Directives.md) for any autonomous companion test, even with only one preconfigured preset. Player editing remains in V2.
+**Party control.** Apply the [management format](#playable-format) from the first encounter. Start with role presets. The full Directive editor remains scheduled for V2.
 
-**Proposed first playable — open for approval.** In one placeholder room, control a shield user alongside one autonomous healer against the Ember Caster. Test one routine pull, then repeat with a pause order to move the healer out of danger. Does the player stay engaged in their own combat while directing a companion? Expand if the healer handles routine healing, follows the order and resumes healing without a character switch or repeated prompting. Use fixed builds and a reset button. Decide when basic autonomy enters V1 and review the test abilities before implementation.
+**Proposed first playable — open for approval.** Can the player identify and improve a party decision from one observed run? Review assigned presets in a minimal Hub, then let a shield user and healer approach and engage the Ember Caster on a fixed route. Watch a baseline run, then replay with a paused movement order to move the healer clear of a telegraph. Show the triggering rule, the override and the return to healing. Return to the Hub with a short record of what happened. Keep builds and enemy timing fixed. Expand when the player can explain the outcome and change it without piloting either character. Review the test abilities before building.
 
 ### In Scope (Must Build)
 *   **RTwP Combat Core:** Global Cooldown (1.2s), independent Auto-Attack toggle (hotbar bindable), Hit Resolution (Accuracy/Dodge/Parry/Block/Armor/MR), Threat generation, and Pause Commands.
@@ -91,11 +91,7 @@ The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum 
 
 ### Idle Functionality Review Checkpoint
 
-Continue the main prototype sequence. Reconsider optional idle functionality during V2 once Tactical Directive-controlled combat, progression-based enemy generation, and the basic loot/equipment loop work together. This is a decision checkpoint, not a commitment to implement idle gameplay or build a separate game.
-
-Before that decision, use the ordinary prototypes and controlled tests to evaluate whether average party level predicts difficulty reliably across different skill histories, permanent growth, and equipment strengths. Answering that question does not depend on idle gameplay.
-
-At the checkpoint, assess whether idle functionality would provide enough testing, learning, and play value to justify its development cost, using the main game's existing modules and content data. Its scope and timing remain undecided until that review.
+Full-party automation starts in V1 under the [management format](#playable-format). Use V2 to evaluate how well average party level predicts difficulty across different skill histories, permanent growth and equipment strengths. Whether to retain autonomous runs as a separate release option remains open.
 
 ---
 

@@ -8,7 +8,7 @@
 
 **Prototype preference.** Use simple placeholders. Monochrome outlines are a candidate. Preserve readable facing, targets, cast timing and ground warnings at play size.
 
-**Open.** Consider keeping 2D for release if it supports the feel of playing one dungeon role and a sustainable solo art workload. Compare the same encounter from an adventurer’s perspective and with party automation before investing in finished assets.
+**Deferred.** Keep 2D as a release option given the solo art workload. Revisit perspective after the [management prototype](Prototypes.md#playable-format) has established the mechanics.
 
 ## Established Direction
 

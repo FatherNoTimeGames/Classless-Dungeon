@@ -75,6 +75,8 @@ Acquired equipment has no character-level, attribute, or proficiency equip gates
 
 ## Direct Control & The Party
 
+**Prototype scope.** The [management prototype](Prototypes.md#playable-format) runs the entire party through Directives. Direct-control rules apply to the later player-controlled experience.
+
 **Confirmed.** Create a starting character and recruit the rest of the party. In the Hub, choose one adventurer to play for the entire expedition. The other four members of a full party act autonomously using [Tactical Directives](Tactical-Directives.md). Selecting a companion to give an order never transfers direct control.
 
 - **Full Party Size:** Five characters.

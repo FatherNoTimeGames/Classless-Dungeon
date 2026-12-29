@@ -2,6 +2,8 @@
 
 # Design Principles
 
+**Prototype scope.** The [management prototype](Prototypes.md#playable-format) runs the entire party through Directives. Direct-control rules apply to the later player-controlled experience.
+
 **Confirmed experience.** Capture the feel of playing one role in a World of Warcraft dungeon group in a single-player game. The player recruits, builds and leads the group in place of matchmaking. [Party control](Classless-Characters.md) stays with one adventurer throughout the run. Use WoW as the first reference for combat decisions, including cooldowns, then discuss each choice against this game’s classless builds, controller input and companion commands. Dragon Age: Origins and Final Fantasy XII inform companion behavior.
 
 These principles govern design and content decisions. Departures require explicit justification and team agreement.

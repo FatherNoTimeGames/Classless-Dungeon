@@ -4,6 +4,8 @@
 
 Tactical Directives are preset or player-authored behavior rules for party members. This is the system previously referred to as AI Directives. Its purpose is to execute the player's strategy predictably and explainably.
 
+**Prototype scope.** The [management prototype](Prototypes.md#playable-format) runs the entire party through Directives. Direct-control rules apply to the later player-controlled experience.
+
 ## Default behavior and orders
 
 **Confirmed.** A role preset is a starting set of Tactical Directives. The same rules and ten-slot limit govern both default and customized behavior. This lets companions contribute immediately and lets players inspect and adjust the behavior they already know.
