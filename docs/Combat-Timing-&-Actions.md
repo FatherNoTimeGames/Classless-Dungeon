@@ -60,6 +60,14 @@ Example future behavior:
 
 > A skill may say, "Deal bonus damage when attacking from behind." That is a skill-specific positional rule, not a global combat rule.
 
+## Auto-pause
+
+**Confirmed.** In both the management version and the direct-control game, let players choose Ignore, Notify or Pause per event. Ignore leaves ordinary combat feedback intact. Notify signals the event without stopping play. Pause stops play and identifies the cause. In combat, apply the normal [pause command rules](#pause-commands). Settings are separate from character Directive slots.
+
+**Candidate triggers.** A character goes down, an unexpected enemy joins, a boss encounter begins, a pull fails, a resource becomes critical, an ability becomes available for purchase or the route requires a meaningful choice. Exact triggers, defaults and release scope per trigger remain open.
+
+**Proposed test.** Pause when the healer crosses a low-Mana threshold. On resume, suppress another alert for the same condition until Mana has recovered and drops again. If events coincide, show their causes together and pause once.
+
 ## Pause Commands
 
 Pause is a tactical tool for issuing immediate corrections. It is not a free-cast cheat and it does not bypass core combat legality.

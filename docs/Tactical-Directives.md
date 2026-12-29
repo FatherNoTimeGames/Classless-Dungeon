@@ -18,6 +18,12 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Open.** Consider separate assignments for leading movement, calling targets and primary healing. Decide how to handle unavailable assignees.
 
+### Management-only directives
+
+**Confirmed scope.** Automatic exploration and [loot collection](Loot-Overview.md#collecting-loot) belong to the management version. In direct play the player explores and collects loot personally. These automation settings are separate from [auto-pause](Combat-Timing-&-Actions.md#auto-pause), which applies to both versions.
+
+**Provisional choices.** Compare thorough exploration, a balanced route and objective-first routing. Preserve the same mission geography, discovered information and movement rules across settings. Revisit which other party directives make sense in direct play separately.
+
 ### Engagement strategy
 
 **Confirmed.** Engagement strategy is a [Party Directive](#party-directives-and-role-assignments). This determines where the party intends to fight. The Puller assignment determines who initiates. Either the tank or another character can initiate under either strategy.

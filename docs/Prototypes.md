@@ -8,6 +8,8 @@ This page tracks the scope, goals, and feature sets for each major prototype bui
 
 **Confirmed direction.** Build a management version of the full game to work out the mechanics together. Prepare the party in the Hub, then watch every member, including the player character, traverse the dungeon and fight using [Tactical Directives](Tactical-Directives.md#default-behavior-and-orders). The player can pause, issue orders and let routine behavior resume. The party should be able to attempt a run without constant input. Success depends on preparation and execution.
 
+**Version boundaries.** [Automatic exploration and collection](Tactical-Directives.md#management-only-directives) serve the management version. [Configurable auto-pause](Combat-Timing-&-Actions.md#auto-pause) serves both versions. Keep the existing Salvaging milestones below while deciding when to expose management controls.
+
 **Target loop.** Recruit, equip and plan in the Hub. Observe movement, pulls, targeting, threat, resource use and recovery across encounters. Resolve loot and progression, return to the Hub, revise the plan and run again. Expand toward this loop in stages. Use the same rules for autonomous actions and player orders. Keep position, range, timing and line of sight independent of how the world is drawn.
 
 **Presentation.** Use [simple 2D placeholders](Art-&-Audio-Direction.md#production-direction) and a working UI. Show intent, targets, cast timing, warnings, resources and order destinations. Let the player inspect which rule fired, why a higher priority rule was skipped and what changed. Keep the [Recruitment Lab](../tools/recruitment-lab/README.md) for isolated comparisons.

@@ -35,6 +35,8 @@ Define whether analysis occurs automatically during salvage or through a recover
 
 ## Recovery Options
 
+**Management version.** Use the same recovery options for [collected loot](Loot-Overview.md#collecting-loot) as they become available. Any future processing rules must respect passive unlocks and out-of-combat availability. An automatic pause during combat does not open a salvage window.
+
 | Option | Intended result | Status |
 | --- | --- | --- |
 | Basic salvage | Break unwanted equipment into generic Crafting Scraps. | Existing baseline; yields remain tunable. |
