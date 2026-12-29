@@ -2,7 +2,7 @@
 
 [Prototype plan](../Prototypes.md#first-playable-management-loop) · [Dungeon rules](../Dungeon-&-Mission-Design.md) · [Floor plan data](layout.json) · [Mission data](missions.json)
 
-**Prototype only.** One reusable dungeon is confirmed. The name, floor plan, missions, room dimensions, gates, encounter placements and rewards are proposed test fixtures. Replace this AI-designed layout and its mission content before release under the [production rules](../Art-&-Audio-Direction.md#production-direction).
+**Prototype only.** The Bellworks floor plan and four overlapping mission concepts are accepted for prototype use. Room dimensions, gates, encounters, rewards and exact mission rules remain tunable test fixtures. Replace this AI-designed layout and its mission content before release under the [production rules](../Art-&-Audio-Direction.md#production-direction).
 
 The foundry once hauled ore in from the west and shipped finished bells downriver. A freight lift serves the payroll office. A hoist serves the casting floor. Those four access points let the same room serve as a destination, an approach or a way home.
 
