@@ -6,6 +6,14 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Prototype scope.** The [management prototype](Prototypes.md#playable-format) runs the entire party through Directives. Direct-control rules apply to the later player-controlled experience.
 
+## Party instructions and assignments
+
+**Confirmed direction.** Let players set shared expedition behavior separately from each character’s ten Tactical Directives. This gives the party one plan for travel, regrouping and initiating encounters. Individual rules decide how members act on that plan. [Recruitment roles](Classless-Characters.md#recruitment-and-starting-roles) still describe initial build and preset fit.
+
+**Open proposal.** Assign duties in the Hub. Allow one member to hold several duties. Test a front member who leads movement, a puller who initiates fights, a main tank who tries to keep enemies occupied, a target caller who sets the group’s focus and a primary healer whose readiness matters before a pull. Treat the assignments as references for existing rules. Decide which responsibilities need their own settings and how to handle missing or unavailable assignees.
+
+**Proposed test.** Let the shield user lead, pull and tank. Assign the greatsword user to call targets and the wand user to heal. With two enemies engaged, check that the tank can turn to protect the healer while the group finishes its original target. A temporary target switch should be distinguishable from deliberately changing the focus. This test needs multiple enemies and can follow the [initial solo pulls](Prototypes.md#first-playable-management-loop).
+
 ## Default behavior and orders
 
 **Confirmed.** A role preset is a starting set of Tactical Directives. The same rules and ten-slot limit govern both default and customized behavior. This lets companions contribute immediately and lets players inspect and adjust the behavior they already know.
@@ -18,7 +26,7 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Validation.** Apply a preset with a rule requiring both an unknown ability and missing gear. Learn the ability and verify that the gear warning remains. Equip the gear and verify that the rule becomes eligible without reapplying the preset. Unequip it and check that the rule becomes unavailable again.
 
-**Open.** Complete the rules for the [starting roles](Classless-Characters.md). Test whether the party can handle an ordinary pull while the player concentrates on their own role.
+**Open.** Complete the rules for the [starting roles](Classless-Characters.md). Test an autonomous pull first. Revisit companion support for direct play later.
 
 ## Default healer
 
