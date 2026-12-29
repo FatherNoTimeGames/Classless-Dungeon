@@ -18,7 +18,7 @@ The Hub is the between-expedition base for party management, equipment, training
 
 ## Expedition planning
 
-Set the party’s [engagement strategy](Tactical-Directives.md#engagement-strategy) before dispatch.
+Review the current [Party Directives and role assignments](Tactical-Directives.md#party-directives-and-role-assignments) before dispatch. Returning to the Hub preserves changes made in the dungeon.
 
 ## Party Swapping
 

@@ -6,7 +6,11 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Prototype scope.** The [management prototype](Prototypes.md#playable-format) runs the entire party through Directives. Direct-control rules apply to the later player-controlled experience.
 
-## Party instructions and assignments
+## Party Directives and role assignments
+
+**Confirmed.** Players can change Party Directives and individual role assignments at any time, including during combat, while paused and in the Hub. Keep each setting across encounters, expedition returns and future departures until the player changes it. Changing a duty within the active party is separate from [roster changes](Hub-&-Persistence.md#party-swapping). A one-time order temporarily overrides routine behavior. When the order ends, resume using the latest settings.
+
+**Proposed test.** During a run, change Automatic to Pull and assign the wand user as Puller. Give the character a temporary movement order. Check that both changes survive the order, the next encounter and a return trip through the Hub. Verify the shield user still holds Main Tank. Test changing roles mid-pull separately. How to handle an action already underway and an absent assignee remains open.
 
 **Confirmed direction.** Let players set shared expedition behavior separately from each character’s ten Tactical Directives. This gives the party one plan for travel, regrouping and initiating encounters. Individual rules decide how members act on that plan. [Recruitment roles](Classless-Characters.md#recruitment-and-starting-roles) still describe initial build and preset fit.
 
@@ -16,7 +20,7 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 ### Engagement strategy
 
-**Confirmed.** In the Hub, choose a party-wide engagement preference. This determines where the party intends to fight. The Puller assignment determines who initiates. Either the tank or another character can initiate under either strategy.
+**Confirmed.** Engagement strategy is a [Party Directive](#party-directives-and-role-assignments). This determines where the party intends to fight. The Puller assignment determines who initiates. Either the tank or another character can initiate under either strategy.
 
 - **Advance** brings the party forward to fight near the enemy.
 - **Pull** holds the group back while the Puller draws the enemy toward it.
@@ -25,6 +29,10 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit limits](Threat-&-Targeting.md#leashing) still apply.
 
 **Proposed test.** Compare an isolated enemy with one near a visible patrol. Have Automatic favor Advance for the first and Pull for the second if withdrawal can isolate the target. Explain the choice using information available to the party. Exact criteria, fallback behavior and the default setting remain open.
+
+### Risk tolerance
+
+**Provisional.** Explore Cautious, Balanced and Aggressive as a separate Party Directive governing acceptable risk. Test a ranged enemy that stops outside the tank’s reach. Can the Puller use cover to draw it closer without exposing the group to a patrol? The default, specific fallback actions and any individual overrides remain open.
 
 ### Pulling and tank pickup
 
