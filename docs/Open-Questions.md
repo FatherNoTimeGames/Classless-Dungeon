@@ -376,4 +376,4 @@ Multiple routes, entrances, exits, and different mission experiences within fixe
 
 See [Tactical Directives](Tactical-Directives.md) for confirmed preset behavior and compatibility rules.
 
-[Rule evaluation](Tactical-Directives.md#rule-evaluation) defines priority order, compound conditions and the prototype capacity test. Scheduling, exact condition and action definitions, [pursuit limits](Tactical-Directives.md#repositioning), retries, conflicts, the editing UI and release capacity remain open.
+[Rule evaluation](Tactical-Directives.md#rule-evaluation) defines priority order, compound conditions and the prototype capacity test. [Scheduling](Tactical-Directives.md#evaluation-timing) awaits testing. Exact condition and action definitions, [pursuit limits](Tactical-Directives.md#repositioning), retries, conflicts, the editing UI and release capacity remain open.

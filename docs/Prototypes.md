@@ -91,7 +91,7 @@ Check equal [character XP](Core-Stats-&-Progression.md#character-xp) alongside i
 ## V2 Prototype: The AI & Hub Loop
 
 **Goal:** Prove autonomous party behavior, the deterministic crafting loop, and long-term Hub progression.
-**Party Control:** The player continues to play one character and can customize companion behavior through Tactical Directives and issue tactical overrides via Pause Commands.
+**Party control.** Continue the [management format](#playable-format). The player can customize Tactical Directives for every party member and issue temporary orders during pause.
 
 ### In Scope (Must Build)
 *   **Tactical Directives:** Expose preset selection, editing and custom rule creation. Expand coverage of conditions, actions, threat evaluation and autonomous ability use.

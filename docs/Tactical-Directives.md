@@ -90,6 +90,12 @@ Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit 
 
 **Proposed comparison.** Run the same encounter with the same build and priorities, first unrestricted and then with ten active rules. Preserve the full list between trials. Arrange for only the eleventh rule to be eligible and verify its behavior in both runs. Record whether the limit created a meaningful decision or required a repetitive manual order.
 
+### Evaluation timing
+
+**Provisional pending testing.** Use hybrid evaluation without artificial reaction delay. Evaluate Standard rules when the character becomes available to act. Recheck Interrupts immediately on relevant combat events such as damage or a status change. Check positioning periodically and use the same interval as a fallback for missed changes. Start at 0.1 seconds of simulation time, independent of rendering. Every check respects [priority and action legality](#directive-types), including during cooldowns. Rechecking alone never grants another action.
+
+**Validation plan.** Trigger a legal emergency heal just after a periodic check. Verify the Interrupt responds to the event before the next check. Suppress that notification in a second trial and verify the fallback catches the still-active condition at the next check. Test simultaneous notifications for duplicate actions. Compare response times and evaluation cost at different rendering rates and rule counts before fixing the interval.
+
 ### Directive types
 
 **Confirmed.** Keep one ordered list. Use two rule types with the same subject, conditions and action. List position sets priority. The type determines when the rule can take over.
