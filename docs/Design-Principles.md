@@ -4,7 +4,9 @@
 
 **Prototype scope.** The [management prototype](Prototypes.md#playable-format) runs the entire party through Directives. Direct-control rules apply to the later player-controlled experience.
 
-**Confirmed experience.** Capture the feel of playing one role in a World of Warcraft dungeon group in a single-player game. The player recruits, builds and leads the group in place of matchmaking. [Party control](Classless-Characters.md) stays with one adventurer throughout the run. Use WoW as the first reference for combat decisions, including cooldowns, then discuss each choice against this game’s classless builds, controller input and companion commands. Dragon Age: Origins and Final Fantasy XII inform companion behavior.
+**Working direction.** Design a party-based CRPG around building, leading and coordinating a classless dungeon group. The management prototype already gives every character an autonomous routine and supports paused orders. Treat all members equally in the [expedition HUD](Interface-Design.md#expedition-hud) so the player can follow and manage the whole group. Use World of Warcraft as a reference for individual mechanics such as threat and cooldowns where useful. Dragon Age: Origins and Final Fantasy XII inform companion behavior.
+
+**Open for review.** Revisit the [earlier one-adventurer control model](Classless-Characters.md#direct-control--the-party) before implementing direct control. The change in interface direction leaves the combat mechanics intact.
 
 **Confirmed full-game direction.** Even a well-equipped party with carefully written Directives should need player judgment during some endgame encounters. Let the player read the situation and coordinate a response while companions carry out routine actions. [Quick party orders](Combat-Timing-&-Actions.md#quick-party-orders) are one possible way to do this. The limit on fully autonomous completion in the management version remains open.
 

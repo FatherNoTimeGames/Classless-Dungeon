@@ -6,7 +6,7 @@
 
 The prototype exposes the systems that are actually playable at its current milestone. The full interface design is not authorization to implement deferred systems. Temporary simulation controls and diagnostic tools should remain separate from normal player workflows.
 
-**Provisional CRPG/ARPG direction.** Plan the interface around a shared overhead or angled view of the party and nearby combat. Keep the battlefield readable while checking party status, selecting targets and issuing paused orders. Use the same character and party management screens in the Hub and during expeditions. Preserve autonomous play in the [management prototype](Prototypes.md#playable-format). The final camera, 2D or 3D presentation and direct controls remain open.
+**Party-based CRPG working direction.** Plan the interface around a shared overhead or angled view of the party and nearby combat. Keep the battlefield readable while checking party status, selecting targets and issuing paused orders. Use the same character and party management screens in the Hub and during expeditions. Preserve autonomous play in the [management prototype](Prototypes.md#playable-format). The final camera, 2D or 3D presentation and direct controls remain open.
 
 ## Principal screens
 
@@ -18,6 +18,14 @@ The prototype exposes the systems that are actually playable at its current mile
 - **Expedition Results:** outcomes, XP, loot and other results defined by [Combat Feedback](Combat-Feedback.md#expedition-results).
 
 Use a separate diagnostic inspector where needed to investigate simulation decisions. Player-facing explanations of stats and combat events should remain useful in the full game.
+
+## Expedition HUD
+
+**Confirmed for the prototype.** Give every party member the same status display and selection behavior, including the starting character. All members follow Tactical Directives. Omit a dedicated player-only health and resource panel. Use this equal treatment as the [working direction](Design-Principles.md) for subsequent interface design.
+
+Show a floating name and resource display above or below every party member and every damaged enemy. Keep these indicators close to their characters and preserve the readability of [combat telegraphs](Combat-Feedback.md#telegraphs--readability). Check the layout during a crowded melee with wounded enemies around the tank.
+
+**Open.** Choose the placement and which resources to show alongside health. The final direct-control model requires a separate decision.
 
 ## Character Sheet
 
