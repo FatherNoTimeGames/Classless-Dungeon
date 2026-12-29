@@ -91,13 +91,13 @@ Characters retain their training when changing builds. See [Ability Point refund
 
 Benched characters can use the existing Training Grounds rules in [Hub & Persistence](Hub-&-Persistence.md). Treatment cancellation resets unfinished treatment progress under [Recovery & Injuries](Recovery-&-Injuries.md), so reserves can also provide flexibility while another character completes care.
 
-## The UI Loadout & The AI Bottleneck
+## Ability access and automation
 
 To maintain readability and support the Controller-First design pillar, the UI separates quick-access muscle memory from deep tactical options.
 
 - **The Hotbar (10 Slots):** Characters have a 10-slot hotbar for quick, real-time access to their most frequently used abilities. This is easily mapped using controller trigger and bumper modifiers.
 - **The Pause Menu (Full Arsenal):** When the game is paused, the Command Menu grants the player access to **every ability the character has learned**, regardless of whether it is on the hotbar.
-- **The Directive Bottleneck:** While the player has full access to their entire toolkit via the pause menu, the [Tactical Directives](Tactical-Directives.md) system is strictly limited to **10 active directives** per character. This means the AI cannot be programmed to handle every possible situation perfectly. The player must use the pause menu to execute highly specific, situational plays that the AI cannot be trusted to automate, creating a deep, engaging tactical loop.
+- **Automation.** [Tactical Directive capacity](Tactical-Directives.md#rule-evaluation) is independent of hotbar size. Characters still need the ability, equipment and resources required for each action.
 
 ## Shared Party Inventory
 

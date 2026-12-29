@@ -376,4 +376,4 @@ Multiple routes, entrances, exits, and different mission experiences within fixe
 
 See [Tactical Directives](Tactical-Directives.md) for confirmed preset behavior and compatibility rules.
 
-The established rules define the philosophy, slot limit, and pause override. Evaluation priority, scheduling, condition/action schemas, target selection, retry rules, conflict handling, and the editing UI are not yet specified. Do not infer those rules from the existence of ten slots.
+[Rule evaluation](Tactical-Directives.md#rule-evaluation) defines priority order, compound conditions and the prototype capacity test. Scheduling, exact condition and action definitions, target selection, retries, conflicts, the editing UI and release capacity remain open.

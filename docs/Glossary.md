@@ -50,7 +50,7 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 - **[DoT (Damage over Time)](Status-Stacking-&-Control.md):** Periodic damage with separate source-owned stack groups. Reapplication adds stacks and refreshes that group's duration without restarting ticks. Stack consumers normally use matching stacks from any source and scale from the user's stats and consumed count.
 
-- **[Directive](Tactical-Directives.md):** Single rule in character's Tactical Directives. 10 directive slots per character.
+- **[Directive](Tactical-Directives.md):** Single rule in character's Tactical Directives.
 
 - **[Dodge](Combat-Resolution.md):** Primary avoidance roll. Governed by AGI and Light Armor proficiency.
 
@@ -162,7 +162,7 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 ## T
 
-- **[Tactical Directives](Tactical-Directives.md):** Companion behavior rules supplied by a preset or authored by the player. 10 directive slots per character.
+- **[Tactical Directives](Tactical-Directives.md):** Companion behavior rules supplied by a preset or authored by the player.
 
 - **[Telegraph](Combat-Feedback.md):** Consistent authored visual/audio indicator of an incoming action. No skill or other mechanic modifies telegraphs. All reactable enemy behaviors remain telegraphed.
 

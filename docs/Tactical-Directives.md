@@ -12,7 +12,7 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Proposed test.** During a run, change Automatic to Pull and assign the wand user as Puller. Give the character a temporary movement order. Check that both changes survive the order, the next encounter and a return trip through the Hub. Verify the shield user still holds Main Tank. Test changing roles mid-pull separately. How to handle an action already underway and an absent assignee remains open.
 
-**Confirmed direction.** Let players set shared expedition behavior separately from each character’s ten Tactical Directives. This gives the party one plan for travel, regrouping and initiating encounters. Individual rules decide how members act on that plan. [Recruitment roles](Classless-Characters.md#recruitment-and-starting-roles) still describe initial build and preset fit.
+**Confirmed direction.** Let players set shared expedition behavior separately from each character’s Tactical Directives. This gives the party one plan for travel, regrouping and initiating encounters. Individual rules decide how members act on that plan. [Recruitment roles](Classless-Characters.md#recruitment-and-starting-roles) still describe initial build and preset fit.
 
 **Confirmed hybrid model.** Assignments provide basic responsibilities and coordination. Individual Directives govern how characters carry them out using their available equipment and abilities. Assignments can also provide references for other characters’ rules. The same member can pull and tank, or a ranged member can pull for a waiting tank.
 
@@ -58,7 +58,7 @@ Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit 
 
 ## Default behavior and orders
 
-**Confirmed.** A role preset is a starting set of Tactical Directives. The same rules and ten-slot limit govern both default and customized behavior. This lets companions contribute immediately and lets players inspect and adjust the behavior they already know.
+**Confirmed.** A role preset is a starting set of Tactical Directives. Presets and custom lists use the same [evaluation rules](#rule-evaluation). This lets companions contribute immediately and lets players inspect and adjust the behavior they already know.
 
 [Recruitment](Classless-Characters.md) supplies the starting preset. Once editing is available, players can modify that recruit’s set, build a new one from scratch or apply another preset. Changing presets does not teach abilities or bypass equipment requirements.
 
@@ -86,12 +86,12 @@ Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit 
 
 **Agreed direction.** Evaluate Directives from highest to lowest priority. Each rule identifies a subject, conditions and an action. Skip a rule if its conditions fail or its action is unavailable. Support simple and compound conditions from the start. For example, cast Mending Light on the Main Tank when their health is below a threshold and the healer has enough Mana to cast. Defer nested groups until playtesting shows a need.
 
-**Open review.** Keep the ten active slots below as the current baseline. Compare with unrestricted rule counts using the same abilities and encounters. Track what a player would put in an eleventh slot and whether it changes a tactical choice or just covers another routine case. Keep the hotbar independent.
+**Prototype decision.** Allow unlimited active Directives per character by default. This lets us observe how many rules different builds naturally use before deciding whether a limit creates worthwhile trade-offs. Retain a configurable test limit. The release policy remains open.
+
+**Proposed comparison.** Run the same encounter with the same build and priorities, first unrestricted and then with ten active rules. Preserve the full list between trials. Arrange for only the eleventh rule to be eligible and verify its behavior in both runs. Record whether the limit created a meaningful decision or required a repetitive manual order.
 
 ## Established Rules
 
-- Each character has **10 active directive slots**.
-- The slot limit creates choices about which situations to automate and which to handle through pause commands.
 - The 10-slot hotbar is a separate quick-access interface. Every known ability remains available through the pause Command Menu.
 - Pause commands temporarily override Directives, obey normal combat legality, and return the unit to normal Directive behavior after completion or expiry.
 - Characters' roles emerge from equipment, skills, abilities, and programmed behavior rather than class labels.
