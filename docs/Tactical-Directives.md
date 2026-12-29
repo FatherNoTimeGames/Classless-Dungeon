@@ -90,6 +90,22 @@ Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit 
 
 **Proposed comparison.** Run the same encounter with the same build and priorities, first unrestricted and then with ten active rules. Preserve the full list between trials. Arrange for only the eleventh rule to be eligible and verify its behavior in both runs. Record whether the limit created a meaningful decision or required a repetitive manual order.
 
+### Target selection
+
+**Confirmed.** Conditions and exclusions narrow the candidate group. Use a single targeting priority to choose among eligible candidates. A fixed target such as the Main Tank needs no ranking. Express additional priorities as separate ordered Directives so the player can inspect and rearrange each decision. If nobody qualifies, continue to the next rule.
+
+**Illustrative healer test.** Each row casts Mending Light. Assume all candidates are in range and the heal is legal. Thresholds are test values.
+
+| Order | Eligible targets | Selection |
+| --- | --- | --- |
+| 1 | Allies below 25% health | Lowest health percentage |
+| 2 | Main Tank below 60% health | Main Tank |
+| 3 | Allies below 70% health | Lowest health percentage |
+
+With the tank at 45% and the greatsword user at 20%, rule 1 selects the greatsword user. If the latter recovers to 35% and the tank remains at 45%, rule 2 selects the tank on the next evaluation. Show the matched rule and target in the log.
+
+**Open.** Decide how to resolve exact ties and whether a character may reposition for a target outside range or line of sight.
+
 ## Established Rules
 
 - The 10-slot hotbar is a separate quick-access interface. Every known ability remains available through the pause Command Menu.
