@@ -12,7 +12,7 @@ This page tracks the scope, goals, and feature sets for each major prototype bui
 
 **Target loop.** Recruit, equip and plan in the Hub. Observe movement, pulls, targeting, threat, resource use and recovery across encounters. Resolve loot and progression, return to the Hub, revise the plan and run again. Expand toward this loop in stages. Use the same rules for autonomous actions and player orders. Keep position, range, timing and line of sight independent of how the world is drawn.
 
-**Presentation.** Use [simple 2D placeholders](Art-&-Audio-Direction.md#production-direction) and a working UI. Show intent, targets, cast timing, warnings, resources and order destinations. Let the player inspect which rule fired, why a higher priority rule was skipped and what changed. Keep the [Recruitment Lab](../tools/recruitment-lab/README.md) for isolated comparisons.
+**Presentation.** Use [simple 2D placeholders](Art-&-Audio-Direction.md#production-direction) and a working UI based on the [full-game interface direction](Interface-Design.md). Show intent, targets, cast timing, warnings, resources and order destinations. Let the player inspect which rule fired, why a higher priority rule was skipped and what changed. Keep the [Recruitment Lab](../tools/recruitment-lab/README.md) for isolated comparisons.
 
 **Deferred.** Revisit perspective and direct-control feel once the interconnected mechanics are substantially worked out. Neither is a test objective for this version.
 

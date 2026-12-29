@@ -80,6 +80,7 @@ Superseded specifications are explicitly marked as historical, including [Retire
 
 ## Presentation and Reference
 
+- [Interface Design](Interface-Design.md)
 - [Encyclopedia](Encyclopedia.md)
 - [Art & Audio Direction](Art-&-Audio-Direction.md)
 - [Art Asset List](Art-Asset-List.md)

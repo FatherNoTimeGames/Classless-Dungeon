@@ -1,0 +1,22 @@
+# Interface Design
+
+## Design direction
+
+**Confirmed.** Design the character sheet and other player-facing interfaces around the intended full game from the management prototype onward. Establish the information hierarchy, screen organization, navigation, inspection and management workflows now. Use neutral functional controls and placeholders; visual theme, decorative artwork and final presentation are deferred. Preserve [controller-first readability](Art-&-Audio-Direction.md) and accommodate the eventual direct-control game without making its controls a prototype requirement.
+
+The prototype exposes the systems that are actually playable at its current milestone. The full interface design is not authorization to implement deferred systems. Temporary simulation controls and diagnostic tools should remain separate from normal player workflows.
+
+## Principal screens
+
+**Confirmed direction.** The first playable management loop uses these principal interfaces:
+
+- **Hub:** party preparation, shared inventory, equipment, trading and mission selection as their systems become available.
+- **Character Sheet:** a consistent view of an individual character, accessible from preparation and during expeditions. Includes equipment and build information, progression, ability purchases and inspection of combat statistics. Context determines which actions are available, according to the owning mechanics pages.
+- **Expedition:** dungeon view, party status, autonomous combat, pause and orders. Party and individual [Tactical Directives](Tactical-Directives.md) remain persistent and editable during play.
+- **Expedition Results:** outcomes, XP, loot and other results defined by [Combat Feedback](Combat-Feedback.md#expedition-results).
+
+Use a separate diagnostic inspector where needed to investigate simulation decisions. Player-facing explanations of stats and combat events should remain useful in the full game.
+
+## Character Sheet
+
+**Open.** Detailed page hierarchy, layout, navigation and management interactions remain to be designed. Respect [gear slots](Gear-Slots-&-Silhouette.md), [shared inventory and Hub rules](Hub-&-Persistence.md), [ability purchases and refunds](Abilities-&-Spells.md), [character progression](Core-Stats-&-Progression.md), [skill progression](Skill-XP.md), and [derived stats](Derived-Stats.md). Purchased abilities are known without being equipped; the hotbar and tactical directives are separate ways of accessing them.
