@@ -19,4 +19,11 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 
 ## Character Sheet
 
-**Open.** Detailed page hierarchy, layout, navigation and management interactions remain to be designed. Respect [gear slots](Gear-Slots-&-Silhouette.md), [shared inventory and Hub rules](Hub-&-Persistence.md), [ability purchases and refunds](Abilities-&-Spells.md), [character progression](Core-Stats-&-Progression.md), [skill progression](Skill-XP.md), and [derived stats](Derived-Stats.md). Purchased abilities are known without being equipped; the hotbar and tactical directives are separate ways of accessing them.
+**Partially confirmed.** Detailed page hierarchy, layout, navigation and management interactions remain to be designed. Respect [gear slots](Gear-Slots-&-Silhouette.md), [shared inventory and Hub rules](Hub-&-Persistence.md), [ability purchases and refunds](Abilities-&-Spells.md), [character progression](Core-Stats-&-Progression.md), [skill progression](Skill-XP.md), and [derived stats](Derived-Stats.md). Purchased abilities are known without being equipped; the hotbar and tactical directives are separate ways of accessing them.
+
+
+### Skills & Abilities
+
+**Confirmed.** Combine skills and ability purchases in one Character Sheet tab. A scrollable skill list selects a detail view showing level, XP, passive bonuses, mastery and associated ability options. Passive-only skills use the same detail view without a purchase list. This keeps progression and its resulting choices together even as the number of skills grows. Ability Points belong to the selected character's shared purchase pool, not the selected skill. See [ability purchase and refund rules](Abilities-&-Spells.md).
+
+**Open.** Decide how to arrange independent ability purchases, indicate availability and present future unlocks. The remaining Character Sheet tab arrangement is provisional.
