@@ -79,6 +79,7 @@ Entries may have multiple tags. Example: a Burn tick is `damage`, `status`, `per
 Default log-worthy events include:
 
 - Ability used / Ability failed
+- [Manual command expired or cancelled](Combat-Timing-&-Actions.md#command-expiration), including the reason
 - Auto-Attack enabled / disabled
 - Auto-attack dealt / auto-attack suppressed, when relevant to debugging or player clarity
 - Attack modifier readied, paused, consumed, or explicitly cancelled; reservation created, spent, or released. A cancelled unused modifier has no XP award or personal cooldown; its already-triggered GCD is not refunded.

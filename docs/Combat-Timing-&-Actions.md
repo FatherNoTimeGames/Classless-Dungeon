@@ -65,6 +65,8 @@ Example future behavior:
 
 **Confirmed.** In both the management version and the direct-control game, let players choose Ignore, Notify or Pause per event. Ignore leaves ordinary combat feedback intact. Notify signals the event without stopping play. Pause stops play and identifies the cause. In combat, apply the normal [pause command rules](#pause-commands). Settings are separate from character Directive slots.
 
+**Confirmed trigger.** [Command expiration](#command-expiration) has auto-pause disabled by default. The combat log records the reason regardless of alert settings.
+
 **Candidate triggers.** A character goes down, an unexpected enemy joins, a boss encounter begins, a pull fails, a resource becomes critical, an ability becomes available for purchase or the route requires a meaningful choice. Exact triggers, defaults and release scope per trigger remain open.
 
 **Proposed test.** Pause when the healer crosses a low-Mana threshold. On resume, suppress another alert for the same condition until Mana has recovered and drops again. If events coincide, show their causes together and pause once.
@@ -114,7 +116,7 @@ Pause is a tactical tool for issuing immediate corrections. It is not a free-cas
 - Respect [uncancellable actions](#cast-bars--casting-states). The manual order takes precedence over further autonomous choices.
 - **Confirmed.** Accept orders on cooldown and orders with insufficient resources after a [resource warning](Interface-Design.md#tactical-pause-queue). Reject orders missing required equipment. While the first order waits, allow an ongoing autonomous action to continue. Start no new autonomous action. If the current action finishes first, wait for the order to become executable.
 - **Confirmed.** Reposition to reach an out-of-range target. Movement into range counts as beginning the order. Cancel an order whose target becomes invalid, including a dead target unless the ability permits it. Evaluate the next queued order before returning to Directives.
-- **Open.** Decide when a stalled order expires, particularly if resources cannot recover or no path exists.
+- Resolve stalled orders using [command expiration](#command-expiration).
 - **Test.** Queue a stronger heal with two seconds of cooldown left. With one second remaining on the current heal, let it finish and wait one second. With three seconds remaining, interrupt it when the stronger heal becomes usable. Hold other requirements constant.
 - **Test.** Pause with 0.1 seconds left on an autonomous heal. Confirm a valid Move To and resume. Expect immediate movement and no heal. Repeat after removing the order before resuming. The heal should continue.
 - Commands still obey GCD, cast locks, resources, range, status locks, cooldowns, and ability availability.
@@ -124,6 +126,23 @@ Pause is a tactical tool for issuing immediate corrections. It is not a free-cas
 - Focus-like targeting during pause is handled by **Attack Target**.
 - Persistent focus logic belongs in Tactical Directives.
 - Mark-type effects, including source-specific bonus damage against a marked target, are specified in [Ability List](Ability-List.md) and [Status Catalog](Status-Catalog.md).
+
+### Command Expiration
+
+**Confirmed.** Use the reason an order is waiting to determine when it expires. This keeps a stalled order from indefinitely blocking the character’s next decision.
+
+| Waiting reason | Behavior |
+| --- | --- |
+| Cooldown | Wait until ready. |
+| Insufficient resources | Expire after a tunable wait, provisionally five seconds of simulation time. |
+| Out of range | Continue while making progress toward a valid position. |
+| Unreachable destination | Cancel when pathfinding fails. |
+| Invalid target | Cancel immediately. |
+| Temporary incapacitation | Wait for recovery. |
+
+Record the reason in the [combat log](Combat-Feedback.md#default-log-worthy-events). Handle the optional [auto-pause](#auto-pause) once per expiration. Advance to the next queued order or resume Tactical Directives when the queue is empty.
+
+**Test.** Queue a heal with insufficient Mana followed by a valid movement order. Verify pause time never consumes the wait. At expiration, check the logged reason and the movement order. Repeat with auto-pause enabled and verify that play pauses once.
 
 ## Enemy Abilities, Telegraphs, and Positioning
 
