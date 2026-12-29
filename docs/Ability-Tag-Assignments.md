@@ -17,7 +17,7 @@ Skill scope is the ability's authored identity for skill-scoped effects, not an 
 | Ability | Kind | Skill-scope identity | Function/effect metadata |
 | --- | --- | --- | --- |
 | Auto-Attack | Toggle with timed attacks | Unassigned; universal action, not every weapon skill simultaneously | `damage`; damage pockets, classification, types, and scaling come from the equipped weapon. No ordinary status application. |
-| Strong Strike | Activated next-attack modifier | Universal martial baseline; exact affix identity remains E24 | Single pending `damage` modifier on the next executed auto-attack; reserve 10 Stamina on readiness, spend/clear on execution, apply 1.2x damage and `guaranteed_hit`. Cannot stack or form a future-modifier FIFO. Not an immediate second damaging attack or a new status. |
+| Strong Strike | Activated next-attack modifier | Universal weapon baseline; exact affix identity remains E24 | Single pending `damage` modifier on the next executed auto-attack; reserve 10 Stamina on readiness, spend/clear on execution, apply 1.2x damage and `guaranteed_hit`. Includes magical weapon auto-attacks such as Wand shots. Cannot stack or form a future-modifier FIFO. Not an immediate second damaging attack or a new status. |
 
 ### Weapon and Support Abilities
 

@@ -6,7 +6,7 @@
 
 **Current phase.** [First playable scope and architecture review](First-Playable-Review.md). No Godot game implementation yet. The immediate target is a controller-playable two-run loop in Missing Wages with the same three adventurers.
 
-- **Next decision.** Review the opening ability subset and provisional values before moving to the encounter sheet. [Staged review](Prototypes.md#v1-prototype-the-math--mechanics-sandbox) is confirmed; later V1 abilities are reviewed before their own implementation.
+- **Next decision.** Continue the opening ability review and settle cast locks and resource spending on interrupted casts before moving to the encounter sheet. Strong Strike compatibility with magical weapon attacks is confirmed in [Ability List](Ability-List.md#strong-strike). [Staged review](Prototypes.md#v1-prototype-the-math--mechanics-sandbox) is confirmed; later V1 abilities are reviewed before their own implementation.
 - **Known risks.** Unspecified encounter data, action timing and growth values, missing mission interaction data, and recovery with a fixed roster. The full functional rule editor is now confirmed for the first playable. Limit its initial content vocabulary to the playable slice.
 - **Recent direction.** Prioritize controller operation, editable Party Tactics, live performance feedback and replaceable visuals. Keep the full game control model and final art open.
 

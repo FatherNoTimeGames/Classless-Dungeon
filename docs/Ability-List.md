@@ -23,10 +23,10 @@ This page catalogs the executable Abilities and Spells available to characters. 
 
 ### Strong Strike
 
-- **Type:** Universal martial baseline.
+- **Type:** Universal weapon baseline.
 - **Cost:** Reserve 10 Stamina when readied; spend it when the modified auto-attack executes. Explicit cancellation releases it; Stun pauses the pending modifier without releasing it.
 - **GCD / Cooldown:** Triggers the standard GCD when readied. Strong Strike has no personal cooldown beyond the GCD. Modifier abilities with an authored personal cooldown start it on consumption, not on readiness; no second GCD is triggered by the attack.
-- **Behavior:** Modifies the unit's next auto-attack to guarantee a hit and deal 1.2× damage. Uses `guaranteed_hit`: bypasses the hit/Dodge roll, Parry, and Block; normal damage mitigation still applies.
+- **Behavior:** Modifies the unit's next auto-attack to guarantee a hit and deal 1.2× damage. Uses `guaranteed_hit`: bypasses the hit/Dodge roll, Parry, and Block; normal damage mitigation still applies. **Confirmed:** Wands and other magical weapons are eligible. A Wand shot consumes the same Stamina reservation and retains its own damage profile and normal hand-share practice. Spell casts do not consume the modifier.
 - **Tooltip:** "Your next auto-attack deals 1.2× damage and is guaranteed to hit. It cannot miss, be dodged, parried, or blocked."
 - **Auto-Attack Interaction:** Strong Strike does not force an attack if Auto-Attack is disabled. It occupies the character's single pending-modifier slot until the next eligible auto-attack executes or it is explicitly cancelled. It cannot stack with another attack modifier or join a FIFO of future modifiers.
 - **Skill XP:** When consumed by an executed attack, grant the common GCD-only ability award through normal Hand Share XP, alongside that auto-attack's normal interval-normalized award. Each budget is credited once; readied, unused, or cancelled modifiers earn nothing. The former weapon-only exception is removed. See [Skill XP](Skill-XP.md).
