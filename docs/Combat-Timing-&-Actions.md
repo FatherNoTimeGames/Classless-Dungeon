@@ -42,6 +42,7 @@ Cast bars are part of the core combat simulation because they define timing, int
 
 - **Visible Cast Times:** Major spells, heals, channels, and other timed abilities display cast bars.
 - **Full Cast Interruptibility:** A cast is interruptible for its full duration unless the cast or caster has an explicit uninterruptible property.
+- [Interrupt Directives](Tactical-Directives.md#directive-types) follow the same full-duration interruptibility rule.
 - **Cast Locks:** While casting, a unit may be prevented from taking other actions unless an ability specifically allows it.
 - **Failure Feedback:** Failed casts must clearly state why they failed: interrupted, out of range, insufficient resource, on cooldown, disabled by status, etc.
 

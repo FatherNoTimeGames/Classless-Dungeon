@@ -92,12 +92,14 @@ Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit 
 
 ### Directive types
 
-**Provisional.** Keep one ordered list. Use two rule types with the same subject, conditions and action. List position sets priority. The type determines when the rule can take over.
+**Confirmed.** Keep one ordered list. Use two rule types with the same subject, conditions and action. List position sets priority. The type determines when the rule can take over.
 
 - **Standard** competes when the character is ready to choose a new action.
-- **Interrupt** also checks during an ongoing autonomous action. It can replace any lower-priority cancellable action, including one started by another Interrupt. It cannot interrupt itself or a higher-priority action.
+- **Interrupt** also checks during an ongoing autonomous action. The highest-priority eligible Interrupt immediately replaces a lower-priority cancellable action, including one started by another Interrupt. Remaining cast time never changes priority. This keeps the player’s rule order predictable. It cannot interrupt itself or a higher-priority action.
 
 This changes the character’s own behavior. It grants no ability to disrupt an enemy cast. [Player orders](#default-behavior-and-orders) retain precedence. Normal [timing and legality](Combat-Timing-&-Actions.md#cast-bars--casting-states) still apply.
+
+**Timing test.** During a three-second heal on a damage dealer, make a higher-priority emergency heal on the tank eligible at 2.7 seconds. Expect the first heal to be cancelled before delivery. Repeat at 0.3 seconds and 2.99 seconds with all other eligibility conditions held constant. A heal already delivered remains resolved.
 
 **Proposed safeguards.** Before cancelling, check whether the new action could start immediately after cancellation. Preserve an ongoing cast that already performs the requested action on the same target. Test a healer finishing a routine heal as the same patient drops below the emergency threshold, then repeat with a different patient in danger. Log the originating and replacement rules.
 
