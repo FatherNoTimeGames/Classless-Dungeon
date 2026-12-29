@@ -84,7 +84,7 @@ Example future behavior:
 
 Pause is a tactical tool for issuing immediate corrections. It is not a free-cast cheat and it does not bypass core combat legality.
 
-[Tactical pause](Interface-Design.md#expedition-hud) opens the Command Menu automatically. The same pause button cancels or backs out of the menu.
+[Tactical pause](Interface-Design.md#expedition-hud) opens the Command Menu automatically. **Confirmed.** Start pauses or resumes immediately from any Command Menu depth. B backs out one step while remaining paused. A confirms a selection and queues an order once all required choices are confirmed. Resuming discards only the unfinished order and preserves confirmed queues for every party member. This lets players respond quickly without retracing menu steps.
 
 ### Command Flow
 
@@ -93,8 +93,10 @@ Pause is a tactical tool for issuing immediate corrections. It is not a free-cas
 3. Select the recipient of the order from a scroll list. Choosing a recipient only determines who receives the order. See the [controller and camera rules](Interface-Design.md#expedition-hud).
 4. Select a command from a simple scroll list.
 5. Choose target, point, item, or ability if required.
-6. Queue the command.
-7. Continue issuing commands or unpause.
+6. Confirm the completed command to queue it.
+7. Continue issuing commands or press Start to resume.
+
+**Test.** Confirm a heal on the tank. Begin a Move To order and press Start while choosing a destination. Verify the heal stays queued for normal execution and the unfinished move is discarded. Repeat using B to revise the destination while paused.
 
 ### Available Commands
 
@@ -112,7 +114,7 @@ Pause is a tactical tool for issuing immediate corrections. It is not a free-cas
 - Commands still obey GCD, cast locks, resources, range, status locks, cooldowns, and ability availability.
 - Each unit can queue a maximum of **3 pause commands** for now.
 - A queue limit of **1 per unit** should be prototyped later to compare feel.
-- After queued commands complete or expire, companions resume their active Directive set. The player retains control of their chosen character.
+- After queued commands complete or expire, every member of the management prototype resumes their active Directive set. Full-game direct control remains deferred.
 - Focus-like targeting during pause is handled by **Attack Target**.
 - Persistent focus logic belongs in Tactical Directives.
 - Mark-type effects, including source-specific bonus damage against a marked target, are specified in [Ability List](Ability-List.md) and [Status Catalog](Status-Catalog.md).
