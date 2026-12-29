@@ -82,6 +82,12 @@ Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit 
 
 **Planned test.** Repeat a pull with each weapon. Check the healer’s position, try an offensive cast exactly at the reserve boundary and another that would cross it, then injure an ally. Verify that the healer can spend reserved Mana and record any delay from an earlier offensive cast.
 
+## Rule evaluation
+
+**Agreed direction.** Evaluate Directives from highest to lowest priority. Each rule identifies a subject, conditions and an action. Skip a rule if its conditions fail or its action is unavailable. Support simple and compound conditions from the start. For example, cast Mending Light on the Main Tank when their health is below a threshold and the healer has enough Mana to cast. Defer nested groups until playtesting shows a need.
+
+**Open review.** Keep the ten active slots below as the current baseline. Compare with unrestricted rule counts using the same abilities and encounters. Track what a player would put in an eleventh slot and whether it changes a tactical choice or just covers another routine case. Keep the hotbar independent.
+
 ## Established Rules
 
 - Each character has **10 active directive slots**.
