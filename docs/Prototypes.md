@@ -37,7 +37,19 @@ The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum 
 **Goal:** Prove the core combat math, RTwP feel, resource flow, and basic loot loop.
 **Party control.** Apply the [management format](#playable-format) from the first encounter. Start with role presets. The full Directive editor remains scheduled for V2.
 
-**Proposed first playable — open for approval.** Can the player identify and improve a party decision from one observed run? Review assigned presets in a minimal Hub, then let a shield user and healer approach and engage the Ember Caster on a fixed route. Watch a baseline run, then replay with a paused movement order to move the healer clear of a telegraph. Show the triggering rule, the override and the return to healing. Return to the Hub with a short record of what happened. Keep builds and enemy timing fixed. Expand when the player can explain the outcome and change it without piloting either character. Review the test abilities before building.
+### First playable management loop
+
+**Confirmed scope.** Complete a repeatable expedition with limited content before expanding individual systems. Can the player use what happened in one run to make a meaningful change for the next?
+
+1. Review the starting party, equipment, abilities and assigned [Directives](Tactical-Directives.md) in the [Hub](Hub-&-Persistence.md).
+2. Dispatch the party. Observe autonomous traversal, engagement and combat in a small dungeon.
+3. Allow tactical pause and explicit orders. On completion or expiry, resume the character’s routine. A run must be possible without intervention.
+4. Show earned loot, shared [character XP](Core-Stats-&-Progression.md#character-xp) and individual [practice](Skill-XP.md). Preserve rewards into the Hub.
+5. Review the outcome, adjust the party and dispatch again. Keep the same characters and earned progress.
+
+**Expansion check.** Complete two consecutive runs. Trace a decision to a Directive, verify an override and resumption, then confirm that a Hub change affects the next run. A lost fight must also provide a way back to planning. Review the results before adding breadth.
+
+**Proposed content, open for review.** Start with a shield user and healer on one short fixed route. A routine Ironclad Brute pull tests threat and healing. The Ember Caster then tests positioning and whether resources spent earlier matter. Use [existing enemy fixtures](Enemy-Catalog.md), simple markers and one equippable reward. Compare a hands-off run with ordering the healer clear of a telegraph. Keep starting builds reproducible but allow an equipment change between runs. Review the party roster first, then the ability subset, encounter values, recovery and reward rules. This is a subset of V1.
 
 ### In Scope (Must Build)
 *   **RTwP Combat Core:** Global Cooldown (1.2s), independent Auto-Attack toggle (hotbar bindable), Hit Resolution (Accuracy/Dodge/Parry/Block/Armor/MR), Threat generation, and Pause Commands.
