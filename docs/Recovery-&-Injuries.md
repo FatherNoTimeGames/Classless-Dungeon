@@ -21,9 +21,13 @@ Resurrection restores a character during a run; Hub recovery treats a character 
 
 ## Failed expeditions
 
+**Confirmed withdrawal and abandonment.** A party can voluntarily withdraw by reaching a valid mission exit before completing its objectives. Keep all collected loot and earned XP, but grant no unearned completion rewards. Abandoning the run without reaching an exit forfeits all loot and XP earned during that expedition. The player keeps pre-expedition progression.
+
+**Proposed accounting test.** Characters can [level and spend points mid-run](Abilities-&-Spells.md#mid-run-leveling). Track gains separately from pre-run progression so that abandonment removes character XP, skill XP and their resulting levels, growth and new Ability Points consistently. Verify purchased abilities remain legal after forfeiture. Preserve the player’s current Party Directives and role assignments. Handling purchases made with previously banked points, equipment and resource changes, and injury or time costs remains open.
+
 **Provisional.** On a total party wipe, retain earned character XP and individual skill XP, including levels already gained. Lose some or all loot collected during that expedition but not extracted. Unsuccessful objectives grant no completion XP or completion rewards. Preserve the existing roster and equipment brought into the dungeon.
 
-**Open.** Determine which expedition loot is lost, any other resource consequences, how an abort differs from a wipe, and how the existing recovery and calendar rules apply. For the first playable, test a whole-party downing and return to planning with retained progression. Do not implement further penalties until they have been reviewed.
+**Open.** Determine which expedition loot is lost, any other resource consequences, and how the existing recovery and calendar rules apply. The voluntary abandonment rule is separate from the provisional wipe rule. For the first playable, test a whole-party downing and return to planning with retained progression. Do not implement further penalties until they have been reviewed.
 
 ### Resource State
 
