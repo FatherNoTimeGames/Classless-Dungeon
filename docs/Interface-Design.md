@@ -42,3 +42,9 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 **Confirmed.** Provide two complementary workflows: select an equipment slot on the Character Sheet to browse compatible items, or select an item in the shared inventory to compare it against equipment worn by any party member. Both use the same equipment rules and show predicted changes to attributes, derived stats, armor coverage and mastery benefits, and set bonuses where applicable.
 
 **Confirmed.** In the Hub, compatible equipment currently worn by another party member is available for direct transfer. Identify the current wearer and allow a transfer without a separate manual unequip operation. Respect [equipment access and compatibility](Equipment-&-Build-Synergy.md#equipment-access), [gear slots](Gear-Slots-&-Silhouette.md), and [Hub restrictions](Hub-&-Persistence.md). The presentation of the source character's resulting loadout and the exact transfer interaction remain open.
+
+## Shared Inventory
+
+**Agreed direction, subject to usability testing.** Use a sortable list with item icons, names, tier, and wearer when equipped. Show the party's owned items including equipped gear by default, with a filter to hide equipped gear. Provide category and slot filters, tier and equipped-status filters, and sorting by name, tier, value and acquisition order. Select an item to inspect its properties or compare equipment through the Character Sheet workflows above.
+
+Support an item lock or favorite protection against accidental destructive actions; exact interaction remains open. Support multi-selection for batch selling and, when its player-facing functionality is in scope, [Salvaging](Salvaging.md). The shared view does not expand where gear changes or destructive operations are legal. Preserve the [loot collection rules](Loot-Overview.md#collecting-loot) and distinguish owned inventory from unextracted expedition rewards.
