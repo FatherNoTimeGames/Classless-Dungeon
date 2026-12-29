@@ -4,6 +4,14 @@
 
 This page tracks the scope, goals, and feature sets for each major prototype build of **Classless Dungeon**. Prototypes are designed to validate specific pillars of the game before moving on to content expansion.
 
+## Playable format
+
+**Confirmed direction.** Grow a top-down 2D version of Classless Dungeon with a graphical world and player-facing UI. Preserve the intended real-time pacing, tactical pause, positioning, companion behavior and character decisions. Use play to discover how systems interact as they come online. The full game loop is the long-term reference. Each build keeps its own scope below.
+
+**Proposed presentation.** Start with readable placeholder characters, terrain, party frames, target and cast indicators, hotbar, ground warnings and visible order destinations. Keep calculation details in an optional inspector so players can judge the encounter using ordinary cues first. A useful first diagnostic is whether an attack missed because a character moved clear or because of a defensive roll. Keep the [Recruitment Lab](../tools/recruitment-lab/README.md) for isolated comparisons.
+
+**Open.** Confirm the first encounter and presentation before implementation. The 2D prototype leaves the final release camera and art direction open.
+
 Features listed under "Benched" are excluded from that build's Godot scope. Some have only a documented direction; their implementation details remain open.
 
 Smart drop weighting is removed from all prototype scopes. Drop selection does not adapt to the party's current builds. See [Loot Generation](Loot-Generation.md).
