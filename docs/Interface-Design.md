@@ -51,8 +51,13 @@ Support an item lock or favorite protection against accidental destructive actio
 
 ## Tactical Directives editor
 
-**Confirmed.** Add a Settings button with an **Allow selection of unlearned abilities** toggle. When enabled, players can plan ahead by selecting abilities the character has yet to learn. When disabled, the action picker offers learned abilities only. The setting affects new selections. Existing rules and presets stay visible in their original positions.
+**Confirmed.** The Settings button opens these action picker options in order.
 
-Apply the [existing compatibility checks](Tactical-Directives.md#default-behavior-and-orders) to manually authored rules. Show unmet requirements, skip unavailable actions and restore eligibility when all requirements are met. Changing the toggle never grants an ability or changes combat permissions.
+1. **Hide unearned abilities** controls visibility.
+2. **Allow selection of unlearned abilities** lets players plan ahead by selecting visible actions the character has yet to learn. When disabled, only learned actions can be selected.
 
-**Open.** Choose the initial toggle state.
+**Provisional interpretation.** Treat an ability as unearned until the character meets its [skill level requirement](Abilities-&-Spells.md#threshold-choice-structure). With the filter on, unlocked but unpurchased abilities remain visible. The second toggle determines whether those can be selected. These options apply to new selections. The Character Sheet retains full visibility and existing rules and presets stay visible in their original positions.
+
+Apply the [existing compatibility checks](Tactical-Directives.md#default-behavior-and-orders) to manually authored rules. Show unmet requirements, skip unavailable actions and restore eligibility when all requirements are met. Changing either setting never grants an ability or changes combat permissions.
+
+**Open.** Choose both defaults and confirm the meaning of unearned.
