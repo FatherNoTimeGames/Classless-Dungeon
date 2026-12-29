@@ -52,7 +52,7 @@ Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit 
 
 **Open.** Test a shared hold position for the group and an interception point within the enemy’s pursuit area. Decide when emergency healing or defense can override the wait, how to handle unexpected enemies and how to end a failed pull if the target stays at range or resets. Consider exposing pull progress to individual Directives.
 
-### Target selection
+### Party focus target
 
 **Proposed test.** Let the shield user lead, pull and tank. Assign the greatsword user to call targets and the wand user to heal. With two enemies engaged, check that the tank can turn to protect the healer while the group finishes its original target. A temporary target switch should be distinguishable from deliberately changing the focus. This test needs multiple enemies and can follow the [initial solo pulls](Prototypes.md#first-playable-management-loop).
 
@@ -89,6 +89,19 @@ Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit 
 **Prototype decision.** Allow unlimited active Directives per character by default. This lets us observe how many rules different builds naturally use before deciding whether a limit creates worthwhile trade-offs. Retain a configurable test limit. The release policy remains open.
 
 **Proposed comparison.** Run the same encounter with the same build and priorities, first unrestricted and then with ten active rules. Preserve the full list between trials. Arrange for only the eleventh rule to be eligible and verify its behavior in both runs. Record whether the limit created a meaningful decision or required a repetitive manual order.
+
+### Directive types
+
+**Provisional.** Keep one ordered list. Use two rule types with the same subject, conditions and action. List position sets priority. The type determines when the rule can take over.
+
+- **Standard** competes when the character is ready to choose a new action.
+- **Interrupt** also checks during an ongoing autonomous action. It can replace any lower-priority cancellable action, including one started by another Interrupt. It cannot interrupt itself or a higher-priority action.
+
+This changes the character’s own behavior. It grants no ability to disrupt an enemy cast. [Player orders](#default-behavior-and-orders) retain precedence. Normal [timing and legality](Combat-Timing-&-Actions.md#cast-bars--casting-states) still apply.
+
+**Proposed safeguards.** Before cancelling, check whether the new action could start immediately after cancellation. Preserve an ongoing cast that already performs the requested action on the same target. Test a healer finishing a routine heal as the same patient drops below the emergency threshold, then repeat with a different patient in danger. Log the originating and replacement rules.
+
+**Open.** Decide whether a single emergency rule can switch targets mid-cast and how to handle actions requiring repositioning.
 
 ### Target selection
 
