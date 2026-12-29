@@ -17,7 +17,13 @@ Support repeated dungeon runs from a Hub, with consequential, recoverable setbac
 - A character still downed when the run ends is extracted into a Hub recovery state and cannot deploy until recovery is complete. The initial recovery duration is two days, as specified below.
 - Characters returning without being downed regain full Health and resources. This restoration does not remove persistent curses or untreated injuries.
 
-Resurrection restores a character during a run; Hub recovery treats a character extracted while downed. Party-wipe and failed-run outcome rules remain separate open decisions, not implied guarantees of loot retention or consequence-free failure.
+Resurrection restores a character during a run; Hub recovery treats a character extracted while downed. See the provisional [failed expedition rules](#failed-expeditions) for party wipes.
+
+## Failed expeditions
+
+**Provisional.** On a total party wipe, retain earned character XP and individual skill XP, including levels already gained. Lose some or all loot collected during that expedition but not extracted. Unsuccessful objectives grant no completion XP or completion rewards. Preserve the existing roster and equipment brought into the dungeon.
+
+**Open.** Determine which expedition loot is lost, any other resource consequences, how an abort differs from a wipe, and how the existing recovery and calendar rules apply. For the first playable, test a whole-party downing and return to planning with retained progression. Do not implement further penalties until they have been reviewed.
 
 ### Resource State
 
@@ -113,7 +119,7 @@ Upgrade costs/availability, authored curse durations, and treatment upgrades rem
 - Resurrection ability roster and authored costs, restrictions, Health/resource restoration, and interruption behavior.
 - Clarify persistent-curse exceptions to downed-target buff/debuff cleanup and the behavior of an aura provider going down. Source-owned DoT/HoT continuation and threat are settled above; minions and other source-owned effect types remain separate decisions.
 - Test the initial one-day minor-injury and two-day downed-recovery durations, unlimited patient capacity, and time-only routine treatment. Define upgrade costs/availability, curse-specific durations/eligibility, and treatment upgrades.
-- Major-injury escalation, limb loss/prosthetics, and party wipes: dedicated later discussions.
+- Major-injury escalation and limb loss/prosthetics remain deferred. Exact wipe consequences remain open under the provisional failure rule.
 - Engineering and the Tinkerer: explore a relationship analogous to [Cartography](Cartography.md) and [Hub Intel](Hub-Intel.md) in a separate discussion; no ownership or progression structure is selected.
 - Assign a version number to the party/downed milestone and its end-of-version-or-later injury test. Other calendar/recovery implementation milestones and any eventual permanent-death rules remain open.
 
