@@ -123,7 +123,13 @@ This changes the character’s own behavior. It grants no ability to disrupt an 
 
 With the tank at 45% and the greatsword user at 20%, rule 1 selects the greatsword user. If the latter recovers to 35% and the tank remains at 45%, rule 2 selects the tank on the next evaluation. Show the matched rule and target in the log.
 
-**Open.** Decide how to resolve exact ties.
+**Confirmed tie-breaking.** When selecting a new action, apply the following fixed order only to eligible candidates tied for first under the Directive’s targeting priority. This preserves predictable behavior without another player setting.
+
+1. Keep the current target if it is among the tied candidates.
+2. Otherwise choose the nearest of those candidates.
+3. Resolve equal distances by party roster order for allies or stable internal ID order for enemies.
+
+**Validation.** With two allies tied at 30% health, keep the current ally even if farther away. With neither targeted, choose the nearer ally, then check roster order at equal distance. Lower the other ally to 29% and verify lowest health takes precedence on the next evaluation. Repeat an equal-distance enemy tie with reversed candidate enumeration and verify the same enemy wins.
 
 ### Repositioning
 
