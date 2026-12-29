@@ -26,4 +26,8 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 
 **Confirmed.** Combine skills and ability purchases in one Character Sheet tab. A scrollable skill list selects a detail view showing level, XP, passive bonuses, mastery and associated ability options. Passive-only skills use the same detail view without a purchase list. This keeps progression and its resulting choices together even as the number of skills grows. Ability Points belong to the selected character's shared purchase pool, not the selected skill. See [ability purchase and refund rules](Abilities-&-Spells.md).
 
-**Open.** Decide how to arrange independent ability purchases, indicate availability and present future unlocks. The remaining Character Sheet tab arrangement is provisional.
+**Confirmed.** Show the full authored ability list, effects, required skill levels and Ability Point costs from level one, including choices the character cannot yet purchase. A skill-level unlock changes purchase eligibility rather than concealing a future option. Show the current purchase state distinctly.
+
+**Confirmed direction.** The default skill view groups trained skills by Weapon, Armor and Passive, followed by a separate Untrained section. Interpret untrained as a level-one skill with zero XP; once any XP is earned it appears in its normal category. Untrained skills remain inspectable, including their future ability choices. See the [skill catalog](Skill-List.md).
+
+**Open.** Confirm category placement for magic schools, weapon support skills and active utility skills. Decide how to arrange independent ability purchases and indicate availability. The remaining Character Sheet tab arrangement is provisional.
