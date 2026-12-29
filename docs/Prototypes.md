@@ -44,7 +44,7 @@ The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum 
 1. Review the starting party, equipment, abilities and assigned [Directives](Tactical-Directives.md) in the [Hub](Hub-&-Persistence.md).
 2. Dispatch the party. Observe autonomous traversal, engagement and combat in a small dungeon.
 3. Allow tactical pause and explicit orders. On completion or expiry, resume the character’s routine. A run must be possible without intervention.
-4. Show earned loot, shared [character XP](Core-Stats-&-Progression.md#character-xp) and individual [practice](Skill-XP.md). Preserve rewards into the Hub.
+4. Show earned loot, shared [character XP](Core-Stats-&-Progression.md#character-xp) and individual [practice](Skill-XP.md). Preserve rewards into the Hub. Show [expedition results](Combat-Feedback.md#expedition-results) and support [adjustable XP rates](Tuning-&-Validation.md#expedition-xp-rates).
 5. Review the outcome, adjust the party and dispatch again. Keep the same characters and earned progress.
 
 **Expansion check.** Complete two consecutive runs. Trace a decision to a Directive, verify an override and resumption, then confirm that a Hub change affects the next run. A lost fight must also provide a way back to planning. Review the results before adding breadth.

@@ -8,6 +8,12 @@ Core combat simulation rules live in [Combat Overview](Combat-Overview.md).
 
 The combat log exists to support tactical readability, AI debugging, build verification, damage/healing review, status interaction clarity, and player trust in simulation rules. Because the player programs party behavior through Tactical Directives, the log must make cause and effect explicit.
 
+## Expedition results
+
+**Confirmed for the first playable.** On returning to the Hub, summarize loot and individual combat performance alongside each member’s character XP, skill XP by skill, level gains and attribute growth. Keep shared character awards distinct from individual practice. Use the recorded run to explain differences between characters so the player can adjust the next expedition.
+
+**Proposed breakdown.** Start with damage dealt and taken, effective healing and threat changes. Display the [test XP rates](Tuning-&-Validation.md#expedition-xp-rates) alongside rewards to make accelerated runs recognizable.
+
 ## Entry Fields
 
 Each combat log entry should include enough data to support filtering, sorting, tooltips, and explanation.

@@ -27,6 +27,12 @@ This page owns reference builds, pacing targets, upgrade feel, headroom audits, 
 
 Use the [Recruitment Lab](../tools/recruitment-lab/README.md) to compare starting budgets, training histories and secondary role assignment. Test whether the relative advantage of high innate stats fades under equal training and whether experienced veterans remain competitive. Distinguish absolute from relative gaps. Compare several seeds and record role coverage and fit losses before recommending recruitment settings.
 
+### Expedition XP rates
+
+**Confirmed for prototype testing.** Provide independently adjustable character and skill XP multipliers so the short dungeon can exercise several level-ups. Keep a 1× reference for both. Default test values remain open. Apply each multiplier once to eligible XP. Preserve equal party credit for character XP and individual use-based practice. The settings affect awards, not thresholds or permanent stat formulas.
+
+**Validation.** Repeat a fixed action history with both rates at 1×, then raise one at a time. Check eligibility, award totals, level transitions and [expedition results](Combat-Feedback.md#expedition-results). Compare growth separately because changing skill timing can change the bonuses present at character level-up.
+
 ### Mastery pacing
 
 For the [armor growth review](Core-Stats-&-Progression.md#inherent-vs-effective-stats), compare matched Heavy and Light training histories for sword-and-shield and greatsword users. Compare inherent stats after removing gear, then damage and defense with identical gear within each pair. Isolate armor growth changes before testing STR scaling or block mitigation changes.
