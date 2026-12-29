@@ -50,7 +50,7 @@ Use this repository’s docs as the source of truth. Record each agreed decision
 
 Migration source and last wiki revision reviewed: `afd3b990ce81d574d636a856da8e15b470f42d09`. All 63 source pages were carried over with relative links. The prior wiki audit history is retained in [Open Questions](Open-Questions.md).
 
-Last audited repository commit: `a17ce59ad9d4166d15a0f2e706b6ed09bac850af`. Run `git rev-list --count a17ce59..HEAD` for the current interval.
+Last audited repository commit: `e72a2d6d8053ab9734c4de50c3af01f60c6be7f3`. Run `git rev-list --count e72a2d6..HEAD` for the current interval.
 
 The 20-commit audit from `b7ccb57` through `dd9f643` checked all 64 docs pages, 1,060 local links across the docs and READMEs, and the 20 changed pages against their related rules. Nine legacy navigation stubs and the wiki sidebar remain for compatibility. E21 now reflects the Recruitment Lab. Reference, population and mock rendering tests passed. Shield Taunt placement and equipment requirements were open at that checkpoint.
 
@@ -65,3 +65,5 @@ The audit from `6388623` through `0b11917` covered 21 commits. Checked links acr
 Preproduction review through `03a3e88` covered 18 commits since `0b11917`. Checked 1,353 local links across 67 docs Markdown files and two repository READMEs, reviewed milestone dependencies, controller and progression rules, and validated room references and route connectivity for the four Bellworks missions. Recruitment Lab reference, population and mock UI tests passed and the armor study ran. Corrected the half-Accuracy example and clarified control, unlock visibility, art and editor scope. No playable encounter or handheld behavior has been validated.
 
 The scope review through `a17ce59` covered eight commits since `03a3e88`. At handoff, checked 1,417 local links across 69 docs pages and two READMEs, all four Bellworks routes, opening attribute totals, starting Health and Mana, and related scope, progression, combat and save rules. Aligned older ability review and persistence notes. Recruitment Lab reference and mock UI checks and the armor study passed. These checks cover documentation and existing tools. Godot combat, disk persistence and controller behavior remain untested.
+
+Phase 1 audit through `e72a2d6` covered two commits since `a17ce59`. Verified 1,440 local links across 70 docs pages and two READMEs, resource references, all four Bellworks routes and the Recruitment Lab checks. Reviewed current implementation scope against the combat, progression, Directive and persistence plans. A clean Godot 4.8 import passed 74 checks. Two seed 1 traces matched byte for byte. Two sets of 100 encounters exercised the healer threshold. The test report records the activated XP gap and frequent changes in the Brute’s target. Controller, mission traversal and Hub saves remain outside the tested build.
