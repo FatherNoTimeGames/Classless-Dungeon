@@ -48,3 +48,11 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 **Agreed direction, subject to usability testing.** Use a sortable list with item icons, names, tier, and wearer when equipped. Show the party's owned items including equipped gear by default, with a filter to hide equipped gear. Provide category and slot filters, tier and equipped-status filters, and sorting by name, tier, value and acquisition order. Select an item to inspect its properties or compare equipment through the Character Sheet workflows above.
 
 Support an item lock or favorite protection against accidental destructive actions; exact interaction remains open. Support multi-selection for batch selling and, when its player-facing functionality is in scope, [Salvaging](Salvaging.md). The shared view does not expand where gear changes or destructive operations are legal. Preserve the [loot collection rules](Loot-Overview.md#collecting-loot) and distinguish owned inventory from unextracted expedition rewards.
+
+## Tactical Directives editor
+
+**Confirmed.** Add a Settings button with an **Allow selection of unlearned abilities** toggle. When enabled, players can plan ahead by selecting abilities the character has yet to learn. When disabled, the action picker offers learned abilities only. The setting affects new selections. Existing rules and presets stay visible in their original positions.
+
+Apply the [existing compatibility checks](Tactical-Directives.md#default-behavior-and-orders) to manually authored rules. Show unmet requirements, skip unavailable actions and restore eligibility when all requirements are met. Changing the toggle never grants an ability or changes combat permissions.
+
+**Open.** Choose the initial toggle state.
