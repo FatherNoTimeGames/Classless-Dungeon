@@ -8,7 +8,7 @@ The prototype exposes the systems that are actually playable at its current mile
 
 **Party-based CRPG working direction.** Plan the interface around a shared overhead or angled view of the party and nearby combat. Keep the battlefield readable while checking party status, selecting targets and issuing paused orders. Use the same character and party management screens in the Hub and during expeditions. Preserve autonomous play in the [management prototype](Prototypes.md#playable-format). The final camera, 2D or 3D presentation and direct controls remain open.
 
-**Confirmed window model.** Use console-style navigation with one primary window open at a time. Opening another primary window closes the previous one, including service interfaces. Keep contextual tooltips, item details and confirmations within the current window. Navigation and contextual inspection must work on controller. The effect of opening each window on tactical pause remains open.
+**Confirmed window model.** Use console-style navigation with one primary window open at a time. Opening another primary window closes the previous one, including service interfaces. Keep contextual tooltips, item details and confirmations within the current window. Navigation and contextual inspection must work on controller. **Confirmed for the prototype.** Opening or switching management windows preserves the current pause state. Players can pause or resume explicitly. Automatic pause on opening selected windows remains a possible later setting.
 
 ## Principal screens
 
@@ -119,6 +119,8 @@ Support an item lock or favorite protection against accidental destructive actio
 ## Party Performance
 
 **Confirmed.** Provide a live Party Performance window accessible through the regular UI throughout the Hub and expeditions. Reuse the same window within Expedition Results with its scope set to that run. Support party-wide aggregate views, individual views and comparisons of two or three selected characters. Support totals, averages, per-second rates, lifetime and individual expedition views. Data and aggregation rules belong to [Combat Feedback](Combat-Feedback.md#party-performance-records). Do not require separate windows for individual comparisons.
+
+**Confirmed for the prototype.** Offer a toggleable compact performance meter on the expedition HUD, independent of the current primary window. Default to damage per second. Provide controller-accessible filters or tabs for healing per second, threat generation per second and other supported metrics. Use the same data and aggregation as the full Party Performance window. Use the functionality of common WoW combat meters (Details!, Recount, Skada) as references for live rankings and configurable metric and time scope. Keep the interface original. Exact compact placement and other metric choices remain open.
 
 ## Tactical Directives editor
 
