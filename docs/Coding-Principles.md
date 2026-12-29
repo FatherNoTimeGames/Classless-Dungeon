@@ -22,6 +22,14 @@ Complete and validate each higher-priority platform before adapting to the next.
 - **Single responsibility:** Each script/node handles one concern. Keep scripts near or below 300 lines as a guideline; split unrelated concerns. Prefer clarity over rigid DRY adherence.
 - **Safe iteration:** Validate missing/malformed data, log actionable errors, and use safe defaults. Do not crash the editor or corrupt saves.
 
+## Replaceable presentation
+
+**Confirmed direction.** Build the prototype so the artist can replace placeholder visuals as the project develops. Keep combat, targeting and controller behavior independent of the current art. Use ordinary Godot scenes and shared resources where practical.
+
+- Give each actor a stable ground position and a separate visual child. Configure sprite offsets and overhead indicator anchors with the visual. Sprite dimensions and animation frames must never determine range, collision or combat timing.
+- Keep UI commands and focus navigation independent of icons, fonts and panel textures. Use a shared Theme for styling and allow layout adjustments when assets change.
+- **Prototype check.** Replace a placeholder with a taller sprite and change a command panel's styling. Verify the actor's feet stay planted, indicators clear the head, combat range and timing stay unchanged, and the same D-pad sequence still queues the command. The [pixelated UI test](Interface-Design.md#design-direction) remains deferred.
+
 ## Modding and Extension
 
 - Export all tuning: GCD, threat multipliers, injury thresholds, attack speeds, armor, block mitigation, and affix budgets.
