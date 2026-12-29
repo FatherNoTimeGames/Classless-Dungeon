@@ -21,6 +21,7 @@ Superseded specifications are explicitly marked as historical, including [Retire
 - [Design Principles](Design-Principles.md)
 - [Coding Principles](Coding-Principles.md)
 - [Prototypes](Prototypes.md)
+- [First playable review and proposed architecture](First-Playable-Review.md)
 - [Tuning & Validation](Tuning-&-Validation.md)
 - [Open Questions](Open-Questions.md)
 

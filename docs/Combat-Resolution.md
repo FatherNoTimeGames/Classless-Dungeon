@@ -74,7 +74,8 @@ Example:
 ```text
 Attacker Accuracy (Sword Skill Level 15 + 0 modifiers): 15
 Target Dodge (AGI + Light Armor): 25%
-Final Hit Chance: 100% + 15 - 25 = 90%
+Provisional Accuracy adjustment: 15 × 0.5 = 7.5 percentage points
+Chance to pass the initial hit roll: 100% + 7.5% - 25% = 82.5%
 ```
 
 ## Defensive Rolls

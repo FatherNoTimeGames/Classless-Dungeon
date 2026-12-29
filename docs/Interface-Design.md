@@ -18,7 +18,7 @@ The prototype exposes the systems that are actually playable at its current mile
 
 - **Hub:** party preparation, shared inventory, equipment, trading and mission selection as their systems become available.
 - **Character Sheet:** a consistent view of an individual character, accessible from preparation and during expeditions. Includes equipment and build information, progression, ability purchases and inspection of combat statistics. Context determines which actions are available, according to the owning mechanics pages.
-- **Expedition:** dungeon view, party status, autonomous combat, pause and orders. Party and individual [Tactical Directives](Tactical-Directives.md) remain persistent and editable during play.
+- **Expedition:** dungeon view, party status, autonomous combat, pause and orders. [Party Tactics and role assignments](Tactical-Directives.md#party-tactics-and-role-assignments) persist and can be changed during play. Individual presets run from the first encounter. The full rule editor is scheduled for V2.
 - **Expedition Results:** outcomes, XP, loot and other results defined by [Combat Feedback](Combat-Feedback.md#expedition-results).
 
 Use a separate diagnostic inspector where needed to investigate simulation decisions. Player-facing explanations of stats and combat events should remain useful in the full game.
@@ -43,7 +43,7 @@ Keep Launch Expedition available across every expedition preparation tab. Use th
 
 ## Expedition HUD
 
-**Confirmed.** Provide a controller-accessible Party interface during expeditions with each member's Character Sheet and Tactical Directives shortcuts. Provide access to the same Party Tactics controls and role assignments used in preparation. Edit individual rules, shared settings and roles on the fly, including during tactical pause. Changes persist into later encounters and the Hub according to [Party Tactics](Tactical-Directives.md#party-tactics-and-role-assignments). Respect normal ability, equipment, and roster restrictions. Exact shortcut bindings remain open.
+**Confirmed.** Provide a controller-accessible Party interface during expeditions with each member's Character Sheet and Tactical Directives shortcuts. Provide access to the same Party Tactics controls and role assignments used in preparation. Edit shared settings and roles on the fly, including during tactical pause. Individual rules can be edited there once the [V2 editor](Prototypes.md) is available. Changes persist into later encounters and the Hub according to [Party Tactics](Tactical-Directives.md#party-tactics-and-role-assignments). Respect normal ability, equipment, and roster restrictions. Exact shortcut bindings remain open.
 
 
 **Confirmed for the prototype.** Give every party member the same status display and selection behavior, including the starting character. All members follow Tactical Directives. Omit a dedicated player-only health and resource panel. Use this equal treatment as the [working direction](Design-Principles.md) for subsequent interface design.

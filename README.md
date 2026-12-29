@@ -1,6 +1,6 @@
 # Classless Dungeon
 
-A single-player, classless party dungeon crawler. Create a character, recruit a team and choose who to play in the Hub. Lead the expedition from that adventurer’s perspective while companions act autonomously and respond to orders.
+A single-player, classless party dungeon crawler. Prepare a team in the Hub, watch the party act on Tactical Directives and pause to issue orders. The planned management prototype tests this loop. The full-game direct-control model remains open.
 
 [Current status](docs/STATUS.md) · [Design index](docs/Home.md) · [Prototype plan](docs/Prototypes.md)
 

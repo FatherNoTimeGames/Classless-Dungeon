@@ -41,6 +41,8 @@ The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum 
 
 ### First playable management loop
 
+See the [scope and architecture review](First-Playable-Review.md) for proposed staging, the opening ability subset and playtest checks. The before-Godot review requirement above remains in force.
+
 **Confirmed scope.** Complete a repeatable expedition with limited content before expanding individual systems. Can the player use what happened in one run to make a meaningful change for the next?
 
 1. Review the starting party, equipment, abilities and assigned [Directives](Tactical-Directives.md) in the [Hub](Hub-&-Persistence.md).
@@ -128,7 +130,7 @@ Full-party automation starts in V1 under the [management format](#playable-forma
 *   **Full Skill & Ability Expansion:** Rolling out the remaining weapon types (Axe, Dagger, Whip, etc.), magic schools (Frost, Lightning, Shadow, Blood, Dark, Nature), and utility skills.
 *   **Advanced Crafting:** Reforge mechanics, hub-side composition tweaking.
 *   **Full Enemy Roster:** Boss mechanics, CC thresholds, enemy Tactical Directives, and vulnerability/resistance matrices.
-*   **Art & Audio Pass:** PS1-style aesthetic implementation, telegraph readability, combat log audio cues, and atmospheric sound design.
+*   **Art & Audio Pass:** [Selected visual direction](Art-&-Audio-Direction.md#production-direction) after art testing, telegraph readability, combat log audio cues, and atmospheric sound design.
 *   **Item Levels & Scaling:** Finalizing the mathematical curves that tie base shell stats to the enemy threat curve.
 
 ## Prototype Scope Notes
