@@ -49,7 +49,17 @@ The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum 
 
 **Expansion check.** Complete two consecutive runs. Trace a decision to a Directive, verify an override and resumption, then confirm that a Hub change affects the next run. A lost fight must also provide a way back to planning. Review the results before adding breadth.
 
-**Proposed content, open for review.** Start with a shield user and healer on one short fixed route. A routine Ironclad Brute pull tests threat and healing. The Ember Caster then tests positioning and whether resources spent earlier matter. Use [existing enemy fixtures](Enemy-Catalog.md), simple markers and one equippable reward. Compare a hands-off run with ordering the healer clear of a telegraph. Keep starting builds reproducible but allow an equipment change between runs. Review the party roster first, then the ability subset, encounter values, recovery and reward rules. This is a subset of V1.
+**Confirmed starting party.** Use three predetermined level-one characters. This covers healing and threat competition while comparing two Sword users with different equipment. These are starting roles in a classless system.
+
+| Role | Equipment | Practice to inspect |
+| --- | --- | --- |
+| Tank | Sword, Shield, Heavy Armor | Sword and Shield |
+| Healer | Wand, Focus, Light Armor | Light Magic, Wand and Focus |
+| Damage | Greatsword, Medium Armor | Sword and Two-Handed |
+
+Check equal [character XP](Core-Stats-&-Progression.md#character-xp) alongside individual skill gains. Review support and armor practice for these loadouts separately from the eight authored ability tables below. The roster does not require full purchase trees for every equipped skill.
+
+**Proposed content, open for review.** Use one short fixed route. A routine Ironclad Brute pull tests threat and healing. The Ember Caster then tests positioning and whether resources spent earlier matter. Use [existing enemy fixtures](Enemy-Catalog.md), simple markers and one equippable reward. Compare a hands-off run with ordering the healer clear of a telegraph. Keep starting builds reproducible but allow an equipment change between runs. Review the ability subset, encounter values, recovery and reward rules. This is a subset of V1.
 
 ### In Scope (Must Build)
 *   **RTwP Combat Core:** Global Cooldown (1.2s), independent Auto-Attack toggle (hotbar bindable), Hit Resolution (Accuracy/Dodge/Parry/Block/Armor/MR), Threat generation, and Pause Commands.
