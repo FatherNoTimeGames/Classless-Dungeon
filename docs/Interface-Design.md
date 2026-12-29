@@ -10,6 +10,8 @@ The prototype exposes the systems that are actually playable at its current mile
 
 **Confirmed window model.** Use console-style navigation with one primary window open at a time. Opening another primary window closes the previous one, including service interfaces. Keep contextual tooltips, item details and confirmations within the current window. Navigation and contextual inspection must work on controller. **Confirmed for the prototype.** Opening or switching management windows preserves the current pause state. Players can pause or resume explicitly. Automatic pause on opening selected windows remains a possible later setting.
 
+**Confirmed character-label options.** Wherever a party character is identified, support displaying their name, assigned role, or both where space and clarity permit. Apply the same options across floating indicators, party lists, and compact and full performance views. Role labels reflect current assignments and do not imply a class. Retain a way to distinguish characters with identical or missing roles. The default, whether individual views can override the shared preference, and compact handling of multiple roles remain open.
+
 ## Principal screens
 
 **Confirmed direction.** The first playable management loop uses these principal interfaces:
