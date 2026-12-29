@@ -2,6 +2,8 @@
 
 # Dungeon & Mission Design
 
+Follow the [release content rules](Art-&-Audio-Direction.md#production-direction) for dungeon layouts and art.
+
 Dungeons should support multiple routes, possibilities, entrances, and exits. Different missions within the same dungeon should have different feels and uses of its spaces.
 
 **Reference:** Blackrock Depths (BRD) in World of Warcraft, as a model for a dungeon supporting varied routes and purposes. This is a structural reference, not a requirement to copy its content or scale.

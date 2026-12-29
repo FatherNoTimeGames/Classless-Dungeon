@@ -4,7 +4,7 @@
 
 ## V1 — preproduction
 
-The [Recruitment Lab](../tools/recruitment-lab/README.md) is available for comparing growth, training and role assignment. Its sample values remain provisional. The [top-down 2D format](Prototypes.md#playable-format) is confirmed. Next agree on the first encounter and UI, then review the required abilities. No Godot implementation yet.
+The [Recruitment Lab](../tools/recruitment-lab/README.md) is available for comparing growth, training and role assignment. Its sample values remain provisional. The [top-down 2D format](Prototypes.md#playable-format) is confirmed. Use [simple placeholders](Art-&-Audio-Direction.md#production-direction). Next decide whether to compare direct play and full-party Directives in the first encounter, then review UI and abilities. No Godot implementation yet.
 
 - **Confirmed.** [Combat direction](Design-Principles.md) follows the experience of playing one role in a dungeon party. [Direct control](Classless-Characters.md) stays with the character chosen in the Hub. [Companions](Tactical-Directives.md) run Directive presets from [recruitment](Classless-Characters.md), with matching basic gear. The same rules become editable in V2.
 - **Confirmed.** [Focus and Staff](Skill-XP.md#combined-casting-and-weapon-practice) can advance faster through distinct casts and attacks. Check permanent growth before tuning.

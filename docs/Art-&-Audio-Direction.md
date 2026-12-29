@@ -2,11 +2,17 @@
 
 # Art & Audio Direction
 
-**Status: DRAFT OUTLINE.** The source wiki referenced this page but did not contain it. Only existing presentation requirements are summarized here; no new art pipeline or asset specification is inferred.
+## Production direction
+
+**Confirmed.** Ship no generative AI artwork or generative AI dungeon designs. This covers layouts as well as visuals. Keep prototype placeholders separate from release content.
+
+**Prototype preference.** Use simple placeholders. Monochrome outlines are a candidate. Preserve readable facing, targets, cast timing and ground warnings at play size.
+
+**Open.** Consider keeping 2D for release if it supports the feel of playing one dungeon role and a sustainable solo art workload. Compare the same encounter from an adventurer’s perspective and with party automation before investing in finished assets.
 
 ## Established Direction
 
-- PS1-inspired low-poly visuals and textured surfaces.
+- PS1-inspired low-poly visuals and textured surfaces remain an option if the project returns to 3D.
 - High-contrast, readable silhouettes, telegraphs, and UI.
 - Actionable visual and audio feedback takes priority over scenery and particle density.
 - Minimal dialogue and blank-slate recruits; tone comes from environmental storytelling, ambient sound, and mechanical feedback.
