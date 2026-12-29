@@ -43,6 +43,12 @@ Let players independently toggle target lines, movement paths, current ability i
 
 **Test.** Pause while a healer casts on the tank and a damage dealer moves out of a hazard. Queue another move. Check that the current target, current path, queued destination and hazard remain distinguishable. Switch to the selected-member view, then resume and verify that the orders remain intact.
 
+### Enemy intent
+
+**Confirmed.** During tactical pause, use the same indicator behavior and visual conventions as the party for an enemy’s current target, cast and cast target. Preserve all live telegraphs. Keep future actions, planned movement destinations and enemy decision logic hidden from the player. Developer diagnostics remain separate.
+
+**Provisional.** Try darker variants of each matching party color. Check contrast against dark floors and use a shape or outline cue so allegiance remains clear when colors are hard to distinguish. Test a hostile heal alongside a party heal in the same melee.
+
 ### Tactical pause queue
 
 **Confirmed.** Warn when a selected ability costs more resources than the character currently has. Allow confirmation despite this warning. Prevent confirmation if required equipment is missing.
