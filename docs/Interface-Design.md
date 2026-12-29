@@ -30,4 +30,8 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 
 **Confirmed direction.** The default skill view groups trained skills in the order Weapon, Magic, Armor, Passive and other relevant categories, followed by a separate Untrained section. Interpret untrained as a level-one skill with zero XP; once any XP is earned it appears in its normal category. Untrained skills remain inspectable, including their future ability choices. See the [skill catalog](Skill-List.md).
 
-**Open.** Group weapon support skills with Weapon and use a separate Utility group for skills with active utility functions as a provisional layout; refine classification as the catalog grows. Decide how to arrange independent ability purchases and indicate availability. The remaining Character Sheet tab arrangement is provisional.
+**Confirmed.** Categories can collapse. Weapon support skills appear with Weapon; skills with active utility functions can use a provisional Utility category. Refine classification as the catalog grows.
+
+**Confirmed.** Individual ability purchases and refunds in the Hub take effect immediately without an additional confirmation dialog. Purchases during expeditions require confirmation because they cannot be reversed there. Reset All Ability Points always requires confirmation. Display the selected character and cost or returned points when applicable. The [ability rules](Abilities-&-Spells.md#ability-point-refunds) govern when purchases and refunds are allowed.
+
+**Open.** Decide how to arrange independent ability purchases and indicate availability. The remaining Character Sheet tab arrangement is provisional.
