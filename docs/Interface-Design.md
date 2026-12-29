@@ -6,6 +6,8 @@
 
 The prototype exposes the systems that are actually playable at its current milestone. The full interface design is not authorization to implement deferred systems. Temporary simulation controls and diagnostic tools should remain separate from normal player workflows.
 
+**Provisional CRPG/ARPG direction.** Plan the interface around a shared overhead or angled view of the party and nearby combat. Keep the battlefield readable while checking party status, selecting targets and issuing paused orders. Use the same character and party management screens in the Hub and during expeditions. Preserve autonomous play in the [management prototype](Prototypes.md#playable-format). The final camera, 2D or 3D presentation and direct controls remain open.
+
 ## Principal screens
 
 **Confirmed direction.** The first playable management loop uses these principal interfaces:
@@ -53,11 +55,11 @@ Support an item lock or favorite protection against accidental destructive actio
 
 **Confirmed.** The Settings button opens these action picker options in order.
 
-1. **Hide unearned abilities** controls visibility.
-2. **Allow selection of unlearned abilities** lets players plan ahead by selecting visible actions the character has yet to learn. When disabled, only learned actions can be selected.
+1. **Hide unlearned abilities** removes all actions the character has yet to learn from the picker, including both level-locked and unlocked but unpurchased actions.
+2. **Allow selection of unlearned abilities** lets players plan ahead by selecting visible unlearned actions. When disabled, visible unlearned actions can be inspected but cannot be selected.
 
-**Provisional interpretation.** Treat an ability as unearned until the character meets its [skill level requirement](Abilities-&-Spells.md#threshold-choice-structure). With the filter on, unlocked but unpurchased abilities remain visible. The second toggle determines whether those can be selected. These options apply to new selections. The Character Sheet retains full visibility and existing rules and presets stay visible in their original positions.
+Both settings use the same definition of unlearned. Hiding takes precedence in the picker. These settings affect new selections only. The Character Sheet retains full visibility and existing rules and presets stay visible in their original positions.
 
 Apply the [existing compatibility checks](Tactical-Directives.md#default-behavior-and-orders) to manually authored rules. Show unmet requirements, skip unavailable actions and restore eligibility when all requirements are met. Changing either setting never grants an ability or changes combat permissions.
 
-**Open.** Choose both defaults and confirm the meaning of unearned.
+**Open.** Choose both defaults.
