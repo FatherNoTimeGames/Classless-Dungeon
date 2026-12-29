@@ -6,7 +6,7 @@
 
 **Confirmed.** Ship no generative AI artwork or generative AI dungeon designs. This covers layouts as well as visuals. Keep prototype placeholders separate from release content.
 
-**Provisional art test.** Explore original pixel art with a three-quarter view and slightly less detail than Diablo II. Keep simple placeholders available for mechanics testing. Check facing, equipment silhouettes, [intent indicators](Interface-Design.md#enemy-intent), cast timing and ground warnings at play size. The test leaves the final presentation open.
+**Provisional art test.** Explore original pixel art with a three-quarter view and slightly less detail than Diablo II. Keep simple placeholders available for mechanics testing. Check facing, equipment silhouettes, [intent indicators](Interface-Design.md#enemy-intent), cast timing and ground warnings at play size. This test covers the game world. Follow the [interface testing plan](Interface-Design.md#design-direction) for UI presentation.
 
 **Deferred.** Keep 2D as a release option given the solo art workload. Revisit perspective after the [management prototype](Prototypes.md#playable-format) has established the mechanics.
 

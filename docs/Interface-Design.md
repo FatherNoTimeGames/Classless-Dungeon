@@ -2,7 +2,7 @@
 
 ## Design direction
 
-**Confirmed.** Design the character sheet and other player-facing interfaces around the intended full game from the management prototype onward. Establish the information hierarchy, screen organization, navigation, inspection and management workflows now. Use neutral functional controls and placeholders; visual theme, decorative artwork and final presentation are deferred. Preserve [controller-first readability](Art-&-Audio-Direction.md) and accommodate the eventual direct-control game without making its controls a prototype requirement.
+**Confirmed.** Design the character sheet and other player-facing interfaces around the intended full game from the management prototype onward. Establish the information hierarchy, screen organization, navigation, inspection and management workflows now. Use neutral controls and placeholders to test whether players can read the interface, follow controller focus and complete tasks. Defer pixelated UI testing, visual theme and decorative artwork. The final UI style remains open. Preserve [controller-first readability](Art-&-Audio-Direction.md) and accommodate the eventual direct-control game without making its controls a prototype requirement.
 
 The prototype exposes the systems that are actually playable at its current milestone. The full interface design is not authorization to implement deferred systems. Temporary simulation controls and diagnostic tools should remain separate from normal player workflows.
 
