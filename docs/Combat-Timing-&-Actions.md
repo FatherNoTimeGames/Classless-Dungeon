@@ -68,6 +68,17 @@ Example future behavior:
 
 **Proposed test.** Pause when the healer crosses a low-Mana threshold. On resume, suppress another alert for the same condition until Mana has recovered and drops again. If events coincide, show their causes together and pause once.
 
+## Quick party orders
+
+**Proposed for direct play.** Give the player quick access to formation orders during live play and tactical pause. One input coordinates several companions while the player retains control of their character. See the [full-game design goal](Design-Principles.md).
+
+- **Spread Out** asks companions to increase separation while respecting reachable space.
+- **Assume Formation** asks companions to return to their assigned positions in the current formation.
+
+**Proposed test.** Give each party member a delayed blast that also damages nearby allies. The player chooses when to separate and regroup. Companions choose paths and destinations under normal movement constraints. Check whether the player can keep performing their role while coordinating the party.
+
+**Open.** Decide how long spacing orders last, how they interact with individual orders, and which hazards companions handle independently. These candidates leave the existing pause queue and persistent Party Directives unchanged pending review.
+
 ## Pause Commands
 
 Pause is a tactical tool for issuing immediate corrections. It is not a free-cast cheat and it does not bypass core combat legality.

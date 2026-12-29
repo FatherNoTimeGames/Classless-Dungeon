@@ -6,6 +6,8 @@
 
 **Confirmed experience.** Capture the feel of playing one role in a World of Warcraft dungeon group in a single-player game. The player recruits, builds and leads the group in place of matchmaking. [Party control](Classless-Characters.md) stays with one adventurer throughout the run. Use WoW as the first reference for combat decisions, including cooldowns, then discuss each choice against this game’s classless builds, controller input and companion commands. Dragon Age: Origins and Final Fantasy XII inform companion behavior.
 
+**Confirmed full-game direction.** Even a well-equipped party with carefully written Directives should need player judgment during some endgame encounters. Let the player read the situation and coordinate a response while companions carry out routine actions. [Quick party orders](Combat-Timing-&-Actions.md#quick-party-orders) are one possible way to do this. The limit on fully autonomous completion in the management version remains open.
+
 These principles govern design and content decisions. Departures require explicit justification and team agreement.
 
 - **Systems Mastery Over Narrative:** Prioritize understanding, optimizing, and executing interacting systems. Lore provides context rather than the main motivation.
