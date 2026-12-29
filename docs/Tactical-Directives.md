@@ -10,7 +10,19 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Confirmed direction.** Let players set shared expedition behavior separately from each character’s ten Tactical Directives. This gives the party one plan for travel, regrouping and initiating encounters. Individual rules decide how members act on that plan. [Recruitment roles](Classless-Characters.md#recruitment-and-starting-roles) still describe initial build and preset fit.
 
-**Open proposal.** Assign duties in the Hub. Allow one member to hold several duties. Test a front member who leads movement, a puller who initiates fights, a main tank who tries to keep enemies occupied, a target caller who sets the group’s focus and a primary healer whose readiness matters before a pull. Treat the assignments as references for existing rules. Decide which responsibilities need their own settings and how to handle missing or unavailable assignees.
+**Confirmed hybrid model.** Assignments provide basic responsibilities and coordination. Individual Directives govern how characters carry them out using their available equipment and abilities. Assignments can also provide references for other characters’ rules. The same member can pull and tank, or a ranged member can pull for a waiting tank.
+
+**Open.** Consider separate assignments for leading movement, calling targets and primary healing. Decide how to handle unavailable assignees.
+
+### Pulling and tank pickup
+
+**Confirmed direction.** The Puller initiates contact. When another member pulls from range, the Main Tank waits until it can intercept the intended enemy without attracting a larger group. The tank then gains aggro through ordinary actions. The other members, including the Puller after the opener, hold routine attacks until the tank has aggro. A tank pulling directly can meet both responsibilities in the same action. Use [actual targeting and threat](Threat-&-Targeting.md#threat--aggro-enemy-side) to check the result. A tank attack by itself does not guarantee a target switch.
+
+**Proposed test.** Use the starting healer’s Wand for one shot, then stop firing and draw a melee enemy back to the waiting shield user. Verify that the greatsword user holds even after a tank miss. Repeat with the shield user initiating. Check that ordinary combat can begin without Taunt. Log who is waiting, why, and which enemy the tank has secured.
+
+**Open.** Test a shared hold position for the group and an interception point within the enemy’s pursuit area. Decide when emergency healing or defense can override the wait, how to handle unexpected enemies and how to end a failed pull if the target stays at range or resets. Consider exposing pull progress to individual Directives.
+
+### Target selection
 
 **Proposed test.** Let the shield user lead, pull and tank. Assign the greatsword user to call targets and the wand user to heal. With two enemies engaged, check that the tank can turn to protect the healer while the group finishes its original target. A temporary target switch should be distinguishable from deliberately changing the focus. This test needs multiple enemies and can follow the [initial solo pulls](Prototypes.md#first-playable-management-loop).
 
