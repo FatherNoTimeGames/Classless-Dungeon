@@ -20,7 +20,7 @@ See [Hub interface](Interface-Design.md#hub-interface) for the illustrated settl
 
 ## Expedition planning
 
-Review the current [Party Directives and role assignments](Tactical-Directives.md#party-directives-and-role-assignments) before dispatch. Returning to the Hub preserves changes made in the dungeon.
+The [expedition preparation interface](Interface-Design.md#expedition-preparation) supports launch from every preparation tab. Players may review the current [Party Directives and role assignments](Tactical-Directives.md#party-directives-and-role-assignments) before dispatch. Returning to the Hub preserves changes made in the dungeon.
 
 ## Party Swapping
 
