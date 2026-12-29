@@ -7,7 +7,7 @@ Cartography is a **player-owned skill** focused on passively clearing dungeon-ma
 ## Ownership and Main Function
 
 - Progression belongs to the player independently of recruits and Hub NPCs. It does not interact with character training, character stat growth, or the party-level enemy-scaling reference.
-- Cartography passively records exploration and clears fog of war on the dungeon map. Discovered geography persists across missions in the same fixed dungeon. Exact reveal range and discovery triggers remain open.
+- The [autonomous party](Tactical-Directives.md#autonomous-exploration) uses the same map knowledge available to the player. Cartography passively records exploration and clears fog of war on the dungeon map. Discovered geography persists across missions in the same fixed dungeon. Exact reveal range and discovery triggers remain open.
 - Its abilities are meta progression passives that unlock information and map capabilities. They do not create character combat casts.
 - The Encyclopedia remains accessible at any time. Cartography's passive map/recording behavior is separate from Salvaging's Hub/between-fights access restriction.
 - Combat-capability unlocks here concern **knowledge about enemy capabilities**, not granting enemies new attacks or granting characters combat abilities.

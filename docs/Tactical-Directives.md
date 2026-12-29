@@ -22,7 +22,13 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Confirmed scope.** Automatic exploration and [loot collection](Loot-Overview.md#collecting-loot) belong to the management version. In direct play the player explores and collects loot personally. These automation settings are separate from [auto-pause](Combat-Timing-&-Actions.md#auto-pause), which applies to both versions.
 
-**Provisional choices.** Compare thorough exploration, a balanced route and objective-first routing. Preserve the same mission geography, discovered information and movement rules across settings. Revisit which other party directives make sense in direct play separately.
+### Autonomous exploration
+
+**Confirmed.** Base route decisions exclusively on information available to the player. Use current observations, detected features, [charted geography](Cartography.md), mission clues and any [Hub Intel](Hub-Intel.md) actually disclosed. This preserves the value of exploration. An unknown objective supplies no automatic bearing. Follow clues or search until the party finds it. Apply [mission-specific changes](Dungeon-&-Mission-Design.md#fixed-geography-and-variable-missions) as they become known.
+
+**Working strategies.** Objective-focused favors known paths to mission goals. Balanced investigates nearby opportunities along the way. Thorough explores accessible branches and optional encounters. Every strategy uses the same knowledge and movement rules. How to choose among equally promising branches remains open.
+
+**Proposed test.** Repeat a fork with identical visible clues, settings and random seed. Move an undiscovered objective between branches. The first choice should stay the same until the party learns something different. Then reveal a clue and check that objective-focused routing can respond. On a return visit, verify that the party remembers the corridor without assuming that the previous objective is still there.
 
 ### Encounter-specific automation
 
