@@ -38,7 +38,14 @@
 
 ## Ability review before Godot work
 
-The [existing review requirement](Prototypes.md#first-playable-management-loop) calls for direct review of the V1 roster, behavior, essential values and simplifications. **Proposed staging change requiring approval** — review the following subset before starting Godot, and review each remaining V1 batch before its implementation. Keep the [ability review queue](Ability-Tag-Assignments.md#review-queue) intact.
+**Confirmed staging.** Follow the [staged review requirement](Prototypes.md#v1-prototype-the-math--mechanics-sandbox). Review the opening subset before starting Godot. Review each remaining V1 batch before its implementation, incorporating playtest evidence as it becomes available. Keep the [ability review queue](Ability-Tag-Assignments.md#review-queue) intact. The batches organize review, without approving individual ability values or changing the existing V1 content target.
+
+1. Basic attacks, healing and threat management (opening subset below, including the Shield 2 passive).
+2. Additional defensive abilities, mitigation and survivability.
+3. Status effects, crowd control and additional combat abilities.
+4. Utility, perception and exploration.
+
+Review dependencies earlier when an opening encounter requires them.
 
 | Action | Existing behavior to preserve | Proposed test decision |
 | --- | --- | --- |
@@ -96,6 +103,6 @@ Use separate totals for effective healing, overhealing, generated threat and for
 
 ## Decision order
 
-1. Approve or revise the first-playable cut and staged ability review. Keep the existing pre-Godot requirement until approval.
+1. Staged ability review is approved. Confirm the opening ability subset and remaining first-playable scope decisions before starting Godot.
 2. Review the proposed action values and the remaining test sheet together. Treat all agreed tuning as replaceable fixtures.
 3. Begin Godot only on request. Use the build checks to determine when to expand. Review cost and playtest evidence before revising any release target.

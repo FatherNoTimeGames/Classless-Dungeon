@@ -34,14 +34,14 @@ The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum 
 
 ## V1 Prototype: The Math & Mechanics Sandbox
 
-**Before Godot implementation:** Review the V1 abilities directly with the user and settle the test roster, each ability's purpose and essential behavior/values, and any deliberate prototype simplifications. Use [Ability List](Ability-List.md) and the review queue in [Ability Tag Assignments](Ability-Tag-Assignments.md) to resolve missing data, tags, timing, XP boundaries, and provisional skill placements. Record prototype choices separately from final-game progression.
+**Confirmed staged ability review.** Before starting Godot, review the first-playable ability subset directly with the user and settle its roster, each ability's purpose and essential behavior/values, and deliberate prototype simplifications. Review each remaining V1 batch before implementing that batch. Use [Ability List](Ability-List.md) and the review queue in [Ability Tag Assignments](Ability-Tag-Assignments.md) to resolve missing data, tags, timing, XP boundaries, and provisional skill placements. Record prototype choices separately from final-game progression.
 
 **Goal:** Prove the core combat math, RTwP feel, resource flow, and basic loot loop.
 **Party control.** Apply the [management format](#playable-format) from the first encounter. Start with role presets and the complete functional [Tactical Directives editor](Tactical-Directives.md#prototype-scope), including nested conditions and in-expedition editing. Keep the vocabulary limited to supported first-playable content.
 
 ### First playable management loop
 
-See the [scope and architecture review](First-Playable-Review.md) for proposed staging, the opening ability subset and playtest checks. The before-Godot review requirement above remains in force.
+See the [scope and architecture review](First-Playable-Review.md) for the confirmed staging, proposed opening ability subset and playtest checks. The first-playable review requirement above remains in force.
 
 **Confirmed scope.** Complete a repeatable expedition with limited content before expanding individual systems. Can the player use what happened in one run to make a meaningful change for the next?
 
