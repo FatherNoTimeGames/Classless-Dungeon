@@ -24,4 +24,7 @@ grep -Eq '^[0-9]+ room checks, 0 failures$' "$log"
 run_godot --script tests/traversal.gd
 cat "$log"
 grep -Eq '^[0-9]+ traversal checks, 0 failures$' "$log"
+run_godot --script tests/touch.gd
+cat "$log"
+grep -Eq '^[0-9]+ touch checks, 0 failures$' "$log"
 run_godot --script tests/layout.gd

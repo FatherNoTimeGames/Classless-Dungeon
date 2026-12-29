@@ -23,6 +23,7 @@ Superseded specifications are explicitly marked as historical, including [Retire
 - [Prototypes](Prototypes.md)
 - [First playable review and proposed architecture](First-Playable-Review.md)
 - [First playable encounter sheet (provisional baseline)](First-Playable-Fixture.md)
+- [Touch and mouse controls](Touch-Controls.md)
 - [Phase 3 mission traversal, controls and test results](Phase-3-Traversal.md)
 - [Phase 2 controller room, rescue drill and controls](Phase-2-Combat.md)
 - [Phase 1 combat laboratory, test results and run instructions](Phase-1-Combat.md)

@@ -10,26 +10,40 @@ const DIR = {JOY_BUTTON_DPAD_LEFT:Vector2.LEFT,JOY_BUTTON_DPAD_RIGHT:Vector2.RIG
 	JOY_BUTTON_DPAD_UP:Vector2.UP,JOY_BUTTON_DPAD_DOWN:Vector2.DOWN}
 
 static func handle(ui,event: InputEvent) -> void:
-	if not event.is_pressed(): return
-	var button := -1
-	if event is InputEventJoypadButton:
-		button = event.button_index
-	elif event is InputEventKey:
-		button = KEYS.get(event.keycode,-1)
-		if event.echo and button not in DIR: return
-	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
-		if not ui.on_map() and not ui.page and ui.book.options.meter and Rect2(1050,76,210,142).has_point(event.position):
-			ui.push("performance")
-			return
-		for i in ui.hud.zones:
-			if ui.hud.zones[i].has_point(event.position):
-				ui.cursor = i
-				button = JOY_BUTTON_A
-				break
-	if button < 0: return
+	var pointer: RoomPointer = ui.pointer
+	if event is InputEventScreenTouch:
+		if event.pressed: pointer.down(ui,event.index,event.position)
+		else: pointer.up(ui,event.index,event.position,event.canceled)
+	elif event is InputEventScreenDrag:
+		pointer.drag(ui,event.index,event.position)
+	elif event is InputEventMouseButton:
+		if event.device == InputEvent.DEVICE_ID_EMULATION: return
+		if event.button_index==MOUSE_BUTTON_LEFT:
+			if event.pressed: pointer.down(ui,-1,event.position)
+			else: pointer.up(ui,-1,event.position)
+		elif event.pressed and event.button_index in [MOUSE_BUTTON_WHEEL_UP,MOUSE_BUTTON_WHEEL_DOWN]:
+			pointer.active = true
+			var sign_value := -1 if event.button_index==MOUSE_BUTTON_WHEEL_UP else 1
+			if pointer.over_panel(ui,event.position): pointer.scroll(ui,sign_value*2)
+			elif not ui.on_map(): ui.field.zoom_at(event.position,event.position,1.15 if sign_value<0 else 1.0/1.15)
+	elif event is InputEventMouseMotion:
+		if event.device == InputEvent.DEVICE_ID_EMULATION: return
+		pointer.drag(ui,-1,event.position)
+	else:
+		if not event.is_pressed(): return
+		var button := -1
+		if event is InputEventJoypadButton: button = event.button_index
+		elif event is InputEventKey:
+			button = KEYS.get(event.keycode,-1)
+			if event.echo and button not in DIR: return
+		if button<0: return
+		pointer.clear()
+		pointer.active = false
+		ui.hud.scroll_top = -1
+		ui.field.recenter()
+		ui.rebuild()
+		press(ui,button)
 	ui.get_viewport().set_input_as_handled()
-	ui.rebuild()
-	press(ui,button)
 	ui.queue_redraw()
 
 static func press(ui,k: int) -> void:

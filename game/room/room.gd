@@ -42,6 +42,7 @@ var editor := RuleEditor.new(self)
 var menus := RoomMenus.new(self)
 var field := RoomField.new()
 var hud := RoomHUD.new()
+var pointer := RoomPointer.new()
 var ink := RoomInk.new(self)
 var overlay := Control.new()
 var top := RoomInk.new(overlay)
@@ -54,6 +55,7 @@ func _ready() -> void:
 	ink.font = get_theme_default_font()
 	top.font = ink.font
 	book.read(base)
+	pointer.active = DisplayServer.is_touchscreen_available() or OS.has_feature("mobile")
 	if launch_mission: launch()
 	else: restart(true,true)
 
@@ -79,6 +81,7 @@ func rate(member: Fighter,index: int) -> String:
 	return "%.1f" % (totals[member.id][index]*1000/combat_time())
 
 func refresh_field() -> void:
+	pointer.clear()
 	if highlighted.enemy: highlighted = selected
 	if inspected and inspected.enemy and page=="inspect": back()
 	recent.clear()
@@ -104,6 +107,7 @@ func restart(use_ember: bool, practice := false) -> void:
 	reset_view()
 
 func reset_view() -> void:
+	pointer.clear()
 	fight.paused = true
 	staged = true
 	seen = 0
@@ -212,6 +216,7 @@ func alert(key: String, line: String) -> void:
 		if not page: push("pause")
 
 func _process(delta: float) -> void:
+	pointer.tick(self,delta)
 	message_left -= delta
 	if not fight.paused and not fight.outcome:
 		elapsed += delta*1000.0
@@ -262,18 +267,21 @@ func cycle(delta: int,key: String,count: int) -> void:
 	book.write()
 
 func push(next: String) -> void:
+	hud.scroll_top = -1
 	stack.append([page,cursor])
 	page = next
 	cursor = 0
 
 func back() -> void:
 	if stack.is_empty(): return
+	hud.scroll_top = -1
 	if page == "condition" and editor.path.size(): editor.path.pop_back()
 	var old: Array = stack.pop_back()
 	page = old[0]
 	cursor = old[1]
 
 func close_pages() -> void:
+	hud.scroll_top = -1
 	stack.clear()
 	page = ""
 	cursor = 0

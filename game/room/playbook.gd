@@ -8,7 +8,7 @@ var options := {
 	"hide":false,"allow":true,"scope":true,"paths":true,"lines":true,"icons":true,
 	"numbers":true,"explain":true,"mark":2,"expired":0,"down":1,"mana":1,
 	"strategy":0,"caution":1,"collect":true,"mission_mark":1,
-	"labels":2,"meter":true,"metric":0,"tank":"tank"
+	"ui_scale":1,"labels":2,"meter":true,"metric":0,"tank":"tank"
 }
 var file := "user://room_tactics_v1.json"
 var warning := ""

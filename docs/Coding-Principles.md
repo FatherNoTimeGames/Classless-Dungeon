@@ -15,6 +15,8 @@ Complete and validate each higher-priority platform before adapting to the next.
 | 3 | Mobile touch | Adapt after PC parity. Support low-spec hardware. No mobile-exclusive mechanics. |
 | 4 | Console | Defer until the core Steam Deck loop is proven. |
 
+**Prototype exception.** The [touch pass](Touch-Controls.md) is implemented before the Hub phase to support tablet playtesting. Production remains controller-first.
+
 ## System Boundaries
 
 - **Isolated interfaces:** Equipment changes must not require changes to combat-core code.

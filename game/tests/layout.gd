@@ -32,6 +32,23 @@ func preview() -> void:
 	snapshot(ui,"fork")
 	ui._process(45)
 	snapshot(ui,"extraction")
+	ui.pointer.active = true
+	ui.book.options.ui_scale = 2
+	ui.restart(true,true)
+	snapshot(ui,"touch_ready")
+	ui.start()
+	ui._process(3)
+	snapshot(ui,"touch_pause")
+	ui.menus.queue_for(ui.fight.units.healer)
+	ui.menus.begin(-1)
+	ui.menus.ground()
+	ui.menus.point.x -= 2
+	snapshot(ui,"touch_move")
+	ui.close_pages()
+	ui.edit(ui.fight.units.healer)
+	snapshot(ui,"touch_rules")
+	ui.launch()
+	snapshot(ui,"touch_departure")
 	quit()
 
 func snapshot(ui,tag: String) -> void:

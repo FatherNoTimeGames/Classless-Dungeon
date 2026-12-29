@@ -4,6 +4,7 @@
 - [Design Principles](Design-Principles.md)
 - [Coding Principles](Coding-Principles.md)
 - [Prototypes](Prototypes.md)
+- [Touch and mouse controls](Touch-Controls.md)
 - [Tuning & Validation](Tuning-&-Validation.md)
 - [Open Questions](Open-Questions.md)
 

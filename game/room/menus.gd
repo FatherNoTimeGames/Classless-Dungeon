@@ -116,7 +116,7 @@ func build(page: String) -> void:
 		"pause":
 			if ui.on_map():
 				ui.heading = "Travel paused"
-				ui.row("Resume","Start",ui.start)
+				ui.row("Resume","" if ui.pointer.active else "Start",ui.start)
 				ui.row("Party Tactics","",ui.push.bind("tactics"))
 				ui.row("Party","",ui.push.bind("party"))
 				ui.row("Route journal","",ui.push.bind("journal"))
@@ -129,7 +129,7 @@ func build(page: String) -> void:
 			if ui.expedition: ui.row("Party Tactics","",ui.push.bind("tactics"))
 			ui.row("Party","",ui.push.bind("party"))
 			ui.row("Combat log","",ui.push.bind("log"))
-			ui.row("Resume","Start",ui.start)
+			ui.row("Resume","" if ui.pointer.active else "Start",ui.start)
 		"queue":
 			ui.heading = ui.label_for(actor) + "  /  Orders"
 			var q: Array = b.orders.get(actor.id,[])
@@ -142,7 +142,7 @@ func build(page: String) -> void:
 			ui.heading = "Issue order" if slot < 0 else "Replace order"
 			if slot >= 0:
 				ui.row("Remove order","",remove)
-			ui.row("Move to","Point",ground,"D-pad moves the marker. Bumpers snap to a unit.")
+			ui.row("Move to","Point",ground,"Tap or drag the marker, then confirm." if ui.pointer.active else "D-pad moves the marker. Bumpers snap to a unit.")
 			for a: CombatAbility in b.brain.abilities.values():
 				if a.behavior == "bulwark" or (a.point_cost and not actor.learned.has(a.id)):
 					continue
@@ -154,12 +154,12 @@ func build(page: String) -> void:
 			var unit := targets[target_index]
 			var warning := actor.free_mana() < action.mana or actor.free_stamina() < action.stamina
 			ui.row(ui.label_for(unit),"Confirm",submit.bind({"action":action.id,"target":unit.id}),
-				"Low resources. Confirm to wait up to %.1f s." % b.cfg.resource_wait if warning else "D-pad or bumpers to cycle   ·   X to inspect")
+				"Low resources. Confirm to wait up to %.1f s." % b.cfg.resource_wait if warning else ("Tap a target, then confirm" if ui.pointer.active else "D-pad or bumpers to cycle   ·   X to inspect"))
 		"point":
 			ui.heading = "Move "+ui.label_for(actor)
 			var outside := b.bounds.has_area() and not b.bounds.has_point(point)
 			ui.row("Confirm destination","%.1f m   ·   %.1f s" % [point.distance_to(actor.position),point.distance_to(actor.position)/maxf(0.01,actor.data.speed)],submit.bind({"action":"move","point":point}),
-				"Outside this room. Choose a point on the floor." if outside else "D-pad to move   ·   LB / RB to snap   ·   A to queue",outside)
+				"Outside this room. Choose a point on the floor." if outside else ("Tap or drag destination, then confirm" if ui.pointer.active else "D-pad to move   ·   LB / RB to snap   ·   A to queue"),outside)
 		"menu","results":
 			ui.heading = "Combat room" if page == "menu" else b.outcome.capitalize()
 			if ui.expedition:
@@ -238,6 +238,7 @@ func build(page: String) -> void:
 				ui.cycle_row({"mark":"Marked fire","expired":"Expired order","down":"Downed","mana":"Low Mana"}[key],key,["Ignore","Notify","Pause"])
 			for key in ["scope","paths","lines","icons","numbers","explain"]:
 				ui.toggle_row({"scope":"All intents during pause","paths":"Movement paths","lines":"Target lines","icons":"Action icons","numbers":"Order numbers","explain":"Directive explanations"}[key],key)
+			ui.cycle_row("UI scale","ui_scale",["Compact","Standard","Large"])
 		"inspect":
 			var unit: Fighter = ui.inspected
 			ui.heading = ui.label_for(unit)

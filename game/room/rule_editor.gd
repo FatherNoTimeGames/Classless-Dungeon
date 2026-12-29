@@ -63,6 +63,20 @@ func modify(operation: String) -> void:
 			list.insert(dest,draft)
 	apply(list,dest)
 
+## Direct manipulation uses the same validated commit as controller reordering.
+func move_id(id: String,destination: int) -> void:
+	var list: Array[TacticalRule] = member.rules.duplicate()
+	for i in list.size():
+		if list[i].id==id:
+			var rule := list[i]
+			list.remove_at(i)
+			list.insert(clampi(destination,0,list.size()),rule)
+			if ui.book.commit(member,list,ui.base):
+				ui.cursor = clampi(destination,0,list.size()-1)
+				ui.notice("Directives updated")
+			else: ui.notice("Could not reorder Directives")
+			return
+
 static func describe(tree: Dictionary) -> String:
 	if tree.is_empty():
 		return "Always"

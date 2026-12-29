@@ -4,9 +4,9 @@
 
 ## V1 — first playable in development
 
-**Current phase.** [Phase 3 mission traversal](Phase-3-Traversal.md) implemented. F5 launches Missing Wages. Controller simulations pass for the direct path, Archive detour and a tactical intervention. Live Steam Deck controls, pacing and rendering remain unverified.
+**Current phase.** [Phase 3 mission traversal](Phase-3-Traversal.md) implemented. F5 launches Missing Wages. Controller simulations pass for the direct path, Archive detour and a tactical intervention. The [touch pass](Touch-Controls.md) adds direct touch and mouse interaction before Phase 4. Clean Godot tests cover 253 checks including 42 dedicated touch checks. Live Steam Deck and Android controls, pacing and rendering remain unverified.
 
-- **Next task.** Compare the routes on device. [Phase 4](First-Playable-Review.md#build-sequence-and-checks) connects the Hub, equipment, calendar, recovery and autosaves to a second run with the same roster. Hold Under the Bell for the two-run review.
+- **Next task.** Compare the routes and touch controls on device. [Phase 4](First-Playable-Review.md#build-sequence-and-checks) connects the Hub, equipment, calendar, recovery and autosaves to a second run with the same roster. Hold Under the Bell for the two-run review.
 - **Recent decisions.** Travel uses visible signs, sensed passages and charted geography. The [traversal report](Phase-3-Traversal.md#implementation-boundaries) records provisional route weights and mission items. Replay resets the roster. The chart survives in memory for this session. Applied tactics persist on disk.
 - **Confirmed scope.** Two runs of Missing Wages, [full Directive editing](Tactical-Directives.md#prototype-scope), [Hub autosaves](Hub-&-Persistence.md#hub-autosaves) and [staged ability review](Prototypes.md#v1-prototype-the-math--mechanics-sandbox). Mid-expedition saves are deferred.
 - **Provisional.** The [opening encounter sheet](First-Playable-Fixture.md) is approved for testing. The [opening sample](Phase-3-Traversal.md#findings) covers fresh parties only. Multi-run growth is untested. See the [architecture proposal and build checks](First-Playable-Review.md#proposed-godot-architecture).

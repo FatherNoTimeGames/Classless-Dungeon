@@ -6,7 +6,7 @@
 
 ## Play the mission
 
-Open [game/project.godot](../game/project.godot) in Godot 4.8. Press F5, then **Start** or **Space**. The launch scene is [mission.tscn](../game/expedition/mission.tscn). The first departure uses Objective exploration and a notification for Marked Fire. The isolated [rescue drill](Phase-2-Combat.md) retains its own alert choice.
+Open [game/project.godot](../game/project.godot) in Godot 4.8. Press F5, then **Start**, **Space** or tap **Begin**. See [touch and mouse controls](Touch-Controls.md) for the equivalent direct interactions. The launch scene is [mission.tscn](../game/expedition/mission.tscn). The first departure uses Objective exploration and a notification for Marked Fire. The isolated [rescue drill](Phase-2-Combat.md) retains its own alert choice.
 
 1. Watch the party enter through Cart Gate, engage the Brute, read the north sign and face the Caster. The ledger requires a safe interaction. The exit is a separate destination.
 2. Open **Select / Tab → Party Tactics**. Set Exploration to Thorough using left or right. Change it before the ledger interaction finishes to affect this run's fork. Confirmed travel legs finish before the next decision. Start pauses travel or combat. Management menus keep the existing clock state.

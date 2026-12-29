@@ -34,7 +34,7 @@ func paint(ui,d: RoomInk) -> void:
 		card(ui,d,run)
 	d.box(15,577,752,64,DARK)
 	d.text(32,604,run.headline,GOLD,18,716)
-	var detail := "Start / Space to depart   ·   Select / Tab for Party Tactics"
+	var detail := "Begin to depart   ·   Menu for Party Tactics" if ui.pointer.active else "Start / Space to depart   ·   Select / Tab for Party Tactics"
 	if not ui.staged:
 		detail = "Combat %.2f s     ·     %d rooms visited     ·     %d items" % [run.combat_ms*0.001,run.nav.visited.size() if run.nav else 0,run.items.size()]
 	if ui.message_left>0: detail = ui.message

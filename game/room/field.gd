@@ -5,11 +5,14 @@ var pieces := {}
 var camera := Vector2.ZERO
 var origin := Vector2.ZERO
 var scale := Vector2(74,57)
+var manual_camera := false
+var aim_locked := false
 const GOLD := Color("f6cd81")
 const GREEN := Color("87e3c8")
 const RED := Color("ff815c")
 
 func setup(ui) -> void:
+	recenter()
 	for p in pieces.values():
 		p.visible = false
 		p.queue_free()
@@ -27,8 +30,26 @@ func setup(ui) -> void:
 func project(p: Vector2) -> Vector2:
 	return origin+(p-camera)*scale
 
-func update_camera(ui,delta: float) -> void:
-	if ui.on_map(): return
+func unproject(p: Vector2) -> Vector2:
+	return camera+(p-origin)/scale
+
+func recenter() -> void:
+	manual_camera = false
+	aim_locked = false
+
+func pan(delta: Vector2) -> void:
+	manual_camera = true
+	camera = (camera-delta/scale).clamp(Vector2(-20,-15),Vector2(20,15))
+
+func zoom_at(position: Vector2,previous: Vector2,factor: float) -> void:
+	if not is_finite(factor) or factor<=0: return
+	manual_camera = true
+	var anchor := unproject(previous)
+	var multiplier := clampf(factor,maxf(36.0/scale.x,27.0/scale.y),minf(145.0/scale.x,110.0/scale.y))
+	scale *= multiplier
+	camera = (anchor-(position-origin)/scale).clamp(Vector2(-20,-15),Vector2(20,15))
+
+func fit_camera(ui,delta: float) -> void:
 	var sidebar: bool = ui.page != "" and ui.page not in ["aim","point"]
 	var goal: Vector2 = ui.selected.position
 	camera = camera.lerp(goal,1-exp(-9*delta))
@@ -58,9 +79,14 @@ func update_camera(ui,delta: float) -> void:
 	scale.y = minf(64,(bottom-245)/maxf(1,b-t))
 	origin = Vector2(clampf(428 if sidebar else 655,103-l*scale.x,right-r*scale.x),
 		clampf(422,245-t*scale.y,bottom-b*scale.y))
+func update_camera(ui,delta: float) -> void:
+	if ui.on_map(): return
+	if ui.page != "point": aim_locked = false
+	if not manual_camera and not aim_locked: fit_camera(ui,delta)
 	for unit: Fighter in ui.fight.units.values():
 		var piece: RoomMiniature = pieces[unit.id]
 		piece.position = project(unit.position)
+		piece.scale = Vector2.ONE * (clampf(scale.x/83.0,0.6,1.7) if manual_camera else 1.0)
 		piece.visible = unit.hp > 0
 		piece.z_index = clampi(int(piece.position.y),1,900)
 
