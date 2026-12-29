@@ -80,7 +80,7 @@ Example future behavior:
 
 **Proposed test.** Give each party member a delayed blast that also damages nearby allies. The player chooses when to separate and regroup. Companions choose paths and destinations under normal movement constraints. Check whether the player can keep performing their role while coordinating the party.
 
-**Open.** Decide how long spacing orders last, how they interact with individual orders, and which hazards companions handle independently. These candidates leave the existing pause queue and persistent Party Directives unchanged pending review.
+**Open.** Decide how long spacing orders last, how they interact with individual orders, and which hazards companions handle independently. These candidates leave the existing pause queue and persistent Party Tactics unchanged pending review.
 
 ## Pause Commands
 

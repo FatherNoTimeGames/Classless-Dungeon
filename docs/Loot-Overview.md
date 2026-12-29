@@ -10,7 +10,7 @@ Drops are selected from authored pools without adapting to the party's current b
 
 ## Collecting loot
 
-**Confirmed.** The player actively loots in the full direct-control game. In the management version, a persistent [Party Directive](Tactical-Directives.md#management-only-directives) can automate collection. Collection preferences apply after loot generation. They never change what drops.
+**Confirmed.** The player actively loots in the full direct-control game. In the management version, a persistent [Party Tactics setting](Tactical-Directives.md#management-only-directives) can automate collection. Collection preferences apply after loot generation. They never change what drops.
 
 **Provisional.** Offer All, Filtered and Ignore. Keep pickup and [salvage decisions](Salvaging.md#recovery-options) separate. Ignoring an item leaves it uncollected. Picking it up does not authorize destruction. The filtering criteria, any automatic scrapping and its safeguards remain open.
 
