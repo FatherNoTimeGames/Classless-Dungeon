@@ -23,9 +23,13 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 
 **Confirmed for the prototype.** Give every party member the same status display and selection behavior, including the starting character. All members follow Tactical Directives. Omit a dedicated player-only health and resource panel. Use this equal treatment as the [working direction](Design-Principles.md) for subsequent interface design.
 
-Show a floating name and resource display above or below every party member and every damaged enemy. Keep these indicators close to their characters and preserve the readability of [combat telegraphs](Combat-Feedback.md#telegraphs--readability). Check the layout during a crowded melee with wounded enemies around the tank.
+**Controller-first controls.** Use Dragon Age, Final Fantasy XII and Kingdom Hearts as control references. The camera follows the selected party member. Selection keeps Tactical Directives running. Support party selection, inspection, [paused commands](Combat-Timing-&-Actions.md#pause-commands) and targeting entirely by controller. Direct player control is deferred.
 
-**Open.** Choose the placement and which resources to show alongside health. The final direct-control model requires a separate decision.
+**Prototype.** Always display the floating name, health and relevant resources of each visible ally and enemy, including undamaged enemies. Show cast bars while casting and buffs and debuffs on selection. Test a crowded melee with a full-health enemy casting behind the tank. Keep [combat telegraphs](Combat-Feedback.md#telegraphs--readability) readable.
+
+**Full game.** Allow separate ally and enemy settings for names, health and resources. Each offers Always, When damaged and Never. Default to Always for allies and When damaged for enemies. Show cast bars while casting and buffs and debuffs on selection. Hovering or selecting temporarily reveals the full display regardless of visibility preferences. Controller users must have equivalent inspection access.
+
+**Open.** Choose indicator placement, exact button mappings and behavior while browsing targets.
 
 ## Character Sheet
 

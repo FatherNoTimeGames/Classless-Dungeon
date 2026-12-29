@@ -90,7 +90,7 @@ When the game is paused, a Command Menu opens automatically. The same pause butt
 
 1. Pause the game.
 2. Command Menu appears.
-3. Select the recipient of the order from a scroll list. [Direct control](Classless-Characters.md) stays with the adventurer chosen in the Hub.
+3. Select the recipient of the order from a scroll list. Choosing a recipient only determines who receives the order. See the [controller and camera rules](Interface-Design.md#expedition-hud).
 4. Select a command from a simple scroll list.
 5. Choose target, point, item, or ability if required.
 6. Queue the command.
