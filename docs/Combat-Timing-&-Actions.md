@@ -110,14 +110,17 @@ Pause is a tactical tool for issuing immediate corrections. It is not a free-cas
 
 ### Command Rules
 
-- **Confirmed.** A manual command at the front of the queue immediately interrupts a cancellable autonomous action when play resumes. This lets the player move a healer out of danger even near the end of a cast. Discard the unfinished cast without delivering its pending effect. Previously delivered effects stand. Editing the queue while paused does not advance combat or interrupt anything.
+- **Confirmed.** A manual command at the front of the queue interrupts a cancellable autonomous action as soon as the order can begin, including immediately on resume. This lets the player move a healer out of danger even near the end of a cast. Discard the unfinished cast without delivering its pending effect. Previously delivered effects stand. Editing the queue while paused does not advance combat or interrupt anything.
 - Respect [uncancellable actions](#cast-bars--casting-states). The manual order takes precedence over further autonomous choices.
-- **Open.** Decide whether a currently blocked command should interrupt an otherwise cancellable action and how long the order should wait.
+- **Confirmed.** Accept orders on cooldown and orders with insufficient resources after a [resource warning](Interface-Design.md#tactical-pause-queue). Reject orders missing required equipment. While the first order waits, allow an ongoing autonomous action to continue. Start no new autonomous action. If the current action finishes first, wait for the order to become executable.
+- **Confirmed.** Reposition to reach an out-of-range target. Movement into range counts as beginning the order. Cancel an order whose target becomes invalid, including a dead target unless the ability permits it. Evaluate the next queued order before returning to Directives.
+- **Open.** Decide when a stalled order expires, particularly if resources cannot recover or no path exists.
+- **Test.** Queue a stronger heal with two seconds of cooldown left. With one second remaining on the current heal, let it finish and wait one second. With three seconds remaining, interrupt it when the stronger heal becomes usable. Hold other requirements constant.
 - **Test.** Pause with 0.1 seconds left on an autonomous heal. Confirm a valid Move To and resume. Expect immediate movement and no heal. Repeat after removing the order before resuming. The heal should continue.
 - Commands still obey GCD, cast locks, resources, range, status locks, cooldowns, and ability availability.
 - Each unit can queue a maximum of **3 pause commands** for now.
 - A queue limit of **1 per unit** should be prototyped later to compare feel.
-- After queued commands complete or expire, every member of the management prototype resumes their active Directive set. Full-game direct control remains deferred.
+- When the queue empties through completion, cancellation or expiry, the character resumes their active Directive set. Full-game direct control remains deferred.
 - Focus-like targeting during pause is handled by **Attack Target**.
 - Persistent focus logic belongs in Tactical Directives.
 - Mark-type effects, including source-specific bonus damage against a marked target, are specified in [Ability List](Ability-List.md) and [Status Catalog](Status-Catalog.md).

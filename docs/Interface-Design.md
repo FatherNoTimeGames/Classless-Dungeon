@@ -37,7 +37,9 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 
 ### Tactical pause queue
 
-**Proposed layout.** Show each party member's current autonomous action and remaining cast time separately from their queued orders. Use the D-pad to navigate party rows and order slots. Add an order in an empty slot or replace or remove an existing order. Follow the [command rules](Combat-Timing-&-Actions.md#command-rules) for capacity and interruption.
+**Confirmed.** Warn when a selected ability costs more resources than the character currently has. Allow confirmation despite this warning. Prevent confirmation if required equipment is missing.
+
+**Proposed layout.** Show each party member's current autonomous action and remaining cast time separately from their queued orders. Use the D-pad to navigate party rows and order slots. Add an order in an empty slot or replace or remove an existing order. Follow the [command rules](Combat-Timing-&-Actions.md#command-rules) for capacity, waiting and interruption.
 
 ## Character Sheet
 
