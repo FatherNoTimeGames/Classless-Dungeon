@@ -124,7 +124,7 @@ func panel(ui,d: RoomInk,compact: bool) -> void:
 		return
 	if not compact: d.text(x+width-96,y+42,"%d / %d" % [ui.cursor+1,n],MUTED,16,72,2)
 	var capacity := 1 if compact else visible_rows(ui)
-	var first := clampi(ui.cursor-capacity/2,0,maxi(0,n-capacity))
+	var first := clampi(ui.cursor-floori(capacity/2.0),0,maxi(0,n-capacity))
 	if not compact and ui.pointer.active and scroll_top>=0:
 		first = clampi(scroll_top,0,maxi(0,n-capacity))
 		if ui.cursor<first: first = ui.cursor
@@ -146,7 +146,7 @@ func panel(ui,d: RoomInk,compact: bool) -> void:
 		var right := 0.0
 		var baseline := top+(stride-4)/2+font_size*0.35
 		if r.value:
-			right = minf((width-reserve)*0.54,d.font.get_string_size(r.value,0,-1,font_size-1).x+14)
+			right = minf((width-reserve)*0.54,d.font.get_string_size(r.value,HORIZONTAL_ALIGNMENT_LEFT,-1,font_size-1).x+14)
 			d.text(rect.end.x-12-reserve-right,baseline,r.value,c if active or drop else MUTED,font_size-1,right,2)
 		d.text(x+25,baseline,r.caption,c,font_size,width-52-right-reserve)
 		if grip:
@@ -174,7 +174,7 @@ func panel(ui,d: RoomInk,compact: bool) -> void:
 	var line := ""
 	for word in words:
 		var next := word if line.is_empty() else line+" "+word
-		if d.font.get_string_size(next,0,-1,16).x > width-44 and line:
+		if d.font.get_string_size(next,HORIZONTAL_ALIGNMENT_LEFT,-1,16).x > width-44 and line:
 			lines.append(line)
 			line = word
 		else: line = next
@@ -237,7 +237,7 @@ func paint(ui,d: RoomInk) -> void:
 		if subtitle: d.text(center-224,129,subtitle,ICE,16,448,1)
 	if not ui.page and ui.book.options.meter: meter(ui,d)
 	if not compact:
-		if ui.log.size(): d.text(24,642,ui.log.back(),ICE,16,725)
+		if ui.combat_log.size(): d.text(24,642,ui.combat_log.back(),ICE,16,725)
 		strip(ui,d,sidebar)
 	if ui.page: panel(ui,d,compact)
 	d.box(0,753,1280,47,DARK)

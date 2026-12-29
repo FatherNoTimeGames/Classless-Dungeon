@@ -140,7 +140,7 @@ func paint(ui,d: RoomInk) -> void:
 		d.oval(p,Vector2(36,13),Color("04080a88"))
 		if u.hp <= 0: continue
 		var c := RED if u.enemy else (GOLD if u == ui.selected else GREEN)
-		d.oval(p,Vector2(33,12),c,3 if u == ui.selected else 1.5)
+		d.oval(p,Vector2(33,12),c,3.0 if u == ui.selected else 1.5)
 		var focus: Fighter = ui.menus.targets[ui.menus.target_index] if ui.page == "aim" else ui.highlighted
 		if u == focus and ui.page in ["","aim"]:
 			d.poly([p+Vector2(-7,26),p+Vector2(7,26),p+Vector2(0,17)],GOLD)

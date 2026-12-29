@@ -44,14 +44,18 @@ func paint(ui,d: RoomInk) -> void:
 func draw_map(ui,d: RoomInk,run: Expedition) -> void:
 	var nav := run.nav
 	var b := run.battle
-	var current: Vector2 = nav.chart[run.here].center
+	# A cleared chamber becomes the current room before regrouping finishes.
+	# Its location and name are known from contact, but it is not surveyed yet.
+	var surveyed: bool = nav.chart.has(run.here)
+	var current: Vector2 = nav.chart[run.here].center if surveyed else run.origin
+	var title: String = nav.chart[run.here].title if surveyed else run.plan.rooms[run.here].title
 	var bounds := Rect2(current,Vector2.ZERO)
 	for node in nav.chart.values(): bounds = bounds.expand(node.center)
 	for u in b.party:
 		if u.hp>0: bounds = bounds.expand(u.position)
 	center = bounds.get_center()
 	zoom = Vector2(minf(10,545/maxf(1,bounds.size.x)),minf(8,245/maxf(1,bounds.size.y)))
-	d.text(28,97,nav.chart[run.here].title,WHITE,23,360)
+	d.text(28,97,title,WHITE,23,360)
 	d.text(414,96,RouteKnowledge.MODES[run.settings.strategy]+"   /   "+run.phase.capitalize(),MINT,17,340,2)
 	d.text(704,135,"N ↑",MUTED,16)
 	# Remember explored corridors, without retaining mission clues or contents.
@@ -77,17 +81,15 @@ func draw_map(ui,d: RoomInk,run: Expedition) -> void:
 			if not nav.chart.has(edge.to):
 				d.oval(end,Vector2(5,5),GOLD if edge.name else MUTED)
 				if edge.name:
-					var anchor := end + Vector2(0,-19 if dir.y<=0 else 26)
-					d.text(anchor.x-68,anchor.y,edge.name,GOLD,15,136,1)
+					var sign_position := end + Vector2(0,-19 if dir.y<=0 else 26)
+					d.text(sign_position.x-68,sign_position.y,edge.name,GOLD,15,136,1)
 	for id in nav.chart:
-		var p := project(nav.chart[id].center)
 		var active: bool = id==run.here
 		var color := GOLD if active else (MINT if id in nav.visited else MUTED)
-		d.box(p.x-31,p.y-24,62,48,color)
-		d.box(p.x-28,p.y-21,56,42,Color("20343e"))
-		d.box(p.x-69,p.y+27,138,24,DARK)
-		d.text(p.x-68,p.y+45,nav.chart[id].title,color,16,136,1)
-		if not active: d.text(p.x-28,p.y+6,"%02d"%id,color,17,56,1)
+		room_marker(d,project(nav.chart[id].center),nav.chart[id].title,color,id,active)
+	if not surveyed:
+		# Show the current chamber without publishing its passages or signs early.
+		room_marker(d,project(current),title,GOLD,run.here,true)
 	var anchor := project(run.origin+run.heading*run.distance) if run.phase=="travel" else project(current)
 	if run.phase=="travel":
 		var progress := run.distance/maxf(1,run.journey)
@@ -99,6 +101,13 @@ func draw_map(ui,d: RoomInk,run: Expedition) -> void:
 		if run.phase in ["regroup","form"]: pos = project(actor.position)
 		d.oval(pos,Vector2(8,8),DARK)
 		d.oval(pos,Vector2(6,6),GOLD if actor==ui.selected else MINT)
+
+func room_marker(d: RoomInk,p: Vector2,title: String,color: Color,id: int,active: bool) -> void:
+	d.box(p.x-31,p.y-24,62,48,color)
+	d.box(p.x-28,p.y-21,56,42,Color("20343e"))
+	d.box(p.x-69,p.y+27,138,24,DARK)
+	d.text(p.x-68,p.y+45,title,color,16,136,1)
+	if not active: d.text(p.x-28,p.y+6,"%02d"%id,color,17,56,1)
 
 func card(ui,d: RoomInk,run: Expedition) -> void:
 	d.box(789,77,474,564,ui.panel_color)

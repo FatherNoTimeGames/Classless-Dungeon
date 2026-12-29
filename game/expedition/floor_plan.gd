@@ -84,13 +84,13 @@ func load_map(data: Dictionary) -> String:
 	for key: String in mission.encounters:
 		if not key.is_valid_int() or not mission.encounters[key] is Array: return "Invalid encounter"
 		encounters[int(key)] = mission.encounters[key]
-	for sign in mission.get("signs",[]):
-		if not sign is Dictionary or not sign.has_all(["room","toward","kind","text"]): return "Malformed sign"
-		var a := int(sign.room)
-		var b := int(sign.toward)
-		if not open(a,b) or sign.kind not in ["objective","exit","branch"]: return "Invalid sign"
+	for marker in mission.get("signs",[]):
+		if not marker is Dictionary or not marker.has_all(["room","toward","kind","text"]): return "Malformed sign"
+		var a := int(marker.room)
+		var b := int(marker.toward)
+		if not open(a,b) or marker.kind not in ["objective","exit","branch"]: return "Invalid sign"
 		if not signs.has(a): signs[a] = {}
-		signs[a][b] = sign
+		signs[a][b] = marker
 	var seen := {entry:true}
 	var queue := [entry]
 	while queue:
@@ -114,9 +114,9 @@ func observe(room: int) -> Array:
 	for id in passages[room]:
 		var vec := direction(room,id)
 		var label: String = {Vector2.LEFT:"West",Vector2.RIGHT:"East",Vector2.UP:"North",Vector2.DOWN:"South"}[vec]
-		var sign: Dictionary = signs.get(room,{}).get(id,{})
+		var marker: Dictionary = signs.get(room,{}).get(id,{})
 		result.append({"to":id,"open":open(room,id),"direction":vec,"bearing":label,
-			"hint":sign.get("kind",""),"name":sign.get("text","")})
+			"hint":marker.get("kind",""),"name":marker.get("text","")})
 	return result
 
 func playable_issue() -> String:

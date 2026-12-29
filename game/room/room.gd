@@ -23,7 +23,7 @@ var drill := true
 var staged := true
 var elapsed := 0.0
 var seen := 0
-var log: Array[String] = []
+var combat_log: Array[String] = []
 var totals := {}
 var decisions := {}
 var recent := {}
@@ -116,7 +116,7 @@ func reset_view() -> void:
 	decisions.clear()
 	recent.clear()
 	low.clear()
-	log.clear()
+	combat_log.clear()
 	for actor in fight.party:
 		totals[actor.id] = [0.0,0.0,0.0]
 	selected = fight.party[0]
@@ -183,7 +183,7 @@ func consume() -> void:
 							line = "%s · %s → %s · %s" % [who,e.rule.capitalize(),e.action.capitalize(),RuleEditor.describe(rule.condition)]
 				for id in e.skipped:
 					if e.skipped[id] in ["resource","range","unlearned","disabled"]:
-						log.append("%05.2f   %s · %s skipped · %s" % [e.ms*0.001,who,id.capitalize(),e.skipped[id]])
+						combat_log.append("%05.2f   %s · %s skipped · %s" % [e.ms*0.001,who,id.capitalize(),e.skipped[id]])
 			"strike","fire","heal":
 				if actor and not actor.enemy and not e.get("travel",false):
 					totals[e.actor][int(e.event == "heal")] += e.amount
@@ -200,7 +200,7 @@ func consume() -> void:
 				if e.level > e.previous: line = "%s · %s level %d" % [who,e.skill.capitalize(),e.level]
 			"victory","wipe": line = "%s · %.0f XP each" % [e.event.capitalize(),e.party_xp_each]
 		if line:
-			log.append("%05.2f   %s" % [e.ms*0.001,line])
+			combat_log.append("%05.2f   %s" % [e.ms*0.001,line])
 			if e.event in ["mark","expired","down"]: alert(e.event,line)
 	for u in fight.party:
 		var below := u.free_mana() < 0.2*u.max_mana()
@@ -261,7 +261,8 @@ func toggle_row(title: String,key: String) -> void:
 func cycle(delta: int,key: String,count: int) -> void:
 	var v = book.options[key]
 	var i := posmod(int(v)+delta,count)
-	book.options[key] = bool(i) if v is bool else i
+	if v is bool: book.options[key] = bool(i)
+	else: book.options[key] = i
 	if expedition:
 		fight.record("setting","",{"key":key,"value":book.options[key]})
 	book.write()

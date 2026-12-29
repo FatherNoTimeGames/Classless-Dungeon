@@ -42,16 +42,16 @@ func oval(p: Vector2,r: Vector2,c: Color,stroke := 0.0) -> void:
 			surface.draw_polyline(pts,c,stroke,true)
 	else: poly(pts,c)
 
-func text(x: float,y: float,s: String,c: Color,size := 18,w := 500.0,align := HORIZONTAL_ALIGNMENT_LEFT) -> void:
+func text(x: float,y: float,s: String,c: Color,size := 18,w := 500.0,align: int = HORIZONTAL_ALIGNMENT_LEFT) -> void:
 	if not font: font = ThemeDB.fallback_font
-	if font.get_string_size(s,0,-1,size).x > w:
-		while s and font.get_string_size(s+"…",0,-1,size).x > w: s = s.left(-1)
+	if font.get_string_size(s,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x > w:
+		while s and font.get_string_size(s+"…",HORIZONTAL_ALIGNMENT_LEFT,-1,size).x > w: s = s.left(-1)
 		s += "…"
 	if trace:
 		var dx := [0.0,w/2.0,w][align] as float
 		svg += '<text x="%f" y="%f" text-anchor="%s" font-size="%d" fill="#%s">%s</text>' % [x+dx,y,["start","middle","end"][align],size,c.to_html(false),s.xml_escape()]
 	else:
-		surface.draw_string(font,Vector2(x,y),s,align,w,size,c)
+		surface.draw_string(font,Vector2(x,y),s,align as HorizontalAlignment,w,size,c)
 
 func meter(x: float,y: float,w: float,h: float,value: float,c: Color) -> void:
 	box(x,y,w,h,Color("070e14"))

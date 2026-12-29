@@ -40,13 +40,13 @@ func matches(tree: Dictionary, actor: Fighter, candidate: Fighter) -> bool:
 	return false
 
 func select(actor: Fighter, rule: TacticalRule) -> Fighter:
-	var candidates: Array
+	var candidates: Array = []
 	match rule.target:
 		"enemy": candidates = [enemy]
 		"tank": candidates = [tank]
 		"self": candidates = [actor]
 		"lowest": candidates = party
-	var best: Fighter
+	var best: Fighter = null
 	for candidate: Fighter in candidates:
 		if candidate.hp <= 0 or not matches(rule.condition,actor,candidate):
 			continue

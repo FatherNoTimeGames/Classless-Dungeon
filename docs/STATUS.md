@@ -4,7 +4,7 @@
 
 ## V1 — first playable in development
 
-**Current phase.** [Phase 3 mission traversal](Phase-3-Traversal.md) implemented. F5 launches Missing Wages. Controller simulations pass for the direct path, Archive detour and a tactical intervention. The [touch pass](Touch-Controls.md) adds direct touch and mouse interaction before Phase 4. Clean Godot tests cover 253 checks including 42 dedicated touch checks. Live Steam Deck and Android controls, pacing and rendering remain unverified.
+**Current phase.** [Phase 3 mission traversal](Phase-3-Traversal.md) implemented. F5 launches Missing Wages. Controller simulations pass for the direct path, Archive detour and a tactical intervention. The [touch pass](Touch-Controls.md) adds direct touch and mouse interaction before Phase 4. Clean Godot tests cover 260 checks including 42 dedicated touch checks. Fixed a map rendering error at the moment a newly cleared room becomes current before the survey completes; both encounter transitions now have regression coverage. Live Steam Deck and Android controls, pacing and rendering remain unverified.
 
 - **Next task.** Compare the routes and touch controls on device. [Phase 4](First-Playable-Review.md#build-sequence-and-checks) connects the Hub, equipment, calendar, recovery and autosaves to a second run with the same roster. Hold Under the Bell for the two-run review.
 - **Recent decisions.** Travel uses visible signs, sensed passages and charted geography. The [traversal report](Phase-3-Traversal.md#implementation-boundaries) records provisional route weights and mission items. Replay resets the roster. The chart survives in memory for this session. Applied tactics persist on disk.

@@ -138,7 +138,7 @@ func outcomes() -> void:
 func press(ui,k: int) -> void:
 	var event := InputEventJoypadButton.new()
 	event.pressed = true
-	event.button_index = k
+	event.button_index = k as JoyButton
 	ui._input(event)
 
 func play(fps: int) -> Array:
@@ -191,8 +191,45 @@ func mission_pause() -> void:
 	check(ui.expedition.finished and ui.fight.outcome=="success","complete after manual intervention")
 	ui.free()
 
+func render_transitions() -> void:
+	# Previously only simulation and isolated layout samples were tested. Render
+	# every stage change, including the frame immediately after a hostile dies.
+	var ui = SCENE.instantiate()
+	ui.book.file = ""
+	root.add_child(ui)
+	ui.set_process(false)
+	ui.pointer.active = true
+	ui.start()
+	var previous := ""
+	var regrouped := 0
+	for i in 1800:
+		ui._process(0.05)
+		var stage: String = ui.expedition.phase
+		if stage != previous:
+			previous = stage
+			var d := RoomInk.new(ui)
+			d.trace = true
+			d.font = ui.get_theme_default_font()
+			ui.rebuild()
+			var run: Expedition = ui.expedition
+			var chart := run.nav.chart.duplicate(true)
+			var doors := run.nav.doors.duplicate(true)
+			if ui.on_map(): ui.travel_view.paint(ui,d)
+			else: ui.field.paint(ui,d)
+			ui.hud.paint(ui,d)
+			if stage=="regroup":
+				regrouped += 1
+				check(not chart.has(run.here),"unexplored room immediately after encounter "+str(run.here))
+				check(d.svg.contains(run.plan.rooms[run.here].title),"cleared room visible before survey "+str(run.here))
+				check(run.nav.chart==chart and run.nav.doors==doors,"renderer leaves discoveries unchanged")
+		if ui.fight.paused: ui.start()
+		if ui.expedition.finished: break
+	check(regrouped==2 and ui.fight.outcome=="success","draw through both encounter transitions and extraction")
+	ui.free()
+
 func test() -> void:
 	mission_pause()
+	render_transitions()
 	fixtures()
 	fog()
 	runs()

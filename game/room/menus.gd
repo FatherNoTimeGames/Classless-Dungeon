@@ -224,8 +224,8 @@ func build(page: String) -> void:
 					"Damage %.0f    Healing %.0f    Threat %.0f" % [v[0],v[1],v[2]])
 		"log":
 			ui.heading = "Combat log"
-			for i in range(ui.log.size()-1,-1,-1):
-				ui.row(ui.log[i],"",Callable(),ui.log[i])
+			for i in range(ui.combat_log.size()-1,-1,-1):
+				ui.row(ui.combat_log[i],"",Callable(),ui.combat_log[i])
 		"options":
 			ui.heading = "Display and alerts"
 			ui.cycle_row("Nameplates","labels",["Name","Role","Both"])
