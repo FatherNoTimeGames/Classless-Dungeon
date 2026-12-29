@@ -28,6 +28,6 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 
 **Confirmed.** Show the full authored ability list, effects, required skill levels and Ability Point costs from level one, including choices the character cannot yet purchase. A skill-level unlock changes purchase eligibility rather than concealing a future option. Show the current purchase state distinctly.
 
-**Confirmed direction.** The default skill view groups trained skills by Weapon, Armor and Passive, followed by a separate Untrained section. Interpret untrained as a level-one skill with zero XP; once any XP is earned it appears in its normal category. Untrained skills remain inspectable, including their future ability choices. See the [skill catalog](Skill-List.md).
+**Confirmed direction.** The default skill view groups trained skills in the order Weapon, Magic, Armor, Passive and other relevant categories, followed by a separate Untrained section. Interpret untrained as a level-one skill with zero XP; once any XP is earned it appears in its normal category. Untrained skills remain inspectable, including their future ability choices. See the [skill catalog](Skill-List.md).
 
-**Open.** Confirm category placement for magic schools, weapon support skills and active utility skills. Decide how to arrange independent ability purchases and indicate availability. The remaining Character Sheet tab arrangement is provisional.
+**Open.** Group weapon support skills with Weapon and use a separate Utility group for skills with active utility functions as a provisional layout; refine classification as the catalog grows. Decide how to arrange independent ability purchases and indicate availability. The remaining Character Sheet tab arrangement is provisional.
