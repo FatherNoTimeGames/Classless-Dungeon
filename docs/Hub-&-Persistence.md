@@ -42,8 +42,8 @@ Assign recruits outside the active expedition party to a chosen weapon or armor 
 
 ## Prototype Scope
 
-- **V1:** Basic equipment management, shared inventory, selling and buying from a static five-item vendor, and the salvage backend hook. See [Prototypes](Prototypes.md) for companion test scope.
-- **V2:** Tactical Directives, the progression-based enemy generator, crafting bench, crafter NPCs, recipes, factions/contracts, vendor refresh, and salvage UI.
+- **V1:** Basic equipment management, shared inventory, selling and buying from a static five-item vendor, the salvage backend hook, and the [full functional Tactical Directives editor](Tactical-Directives.md#prototype-scope). See [Prototypes](Prototypes.md) for companion test scope.
+- **V2:** Expanded Directive vocabulary, the progression-based enemy generator, crafting bench, crafter NPCs, recipes, factions/contracts, vendor refresh, and salvage UI.
 - **V3:** Advanced reforge and the later signature layer.
 
 See [Prototypes](Prototypes.md) for the authoritative build scope. Listing a planned Hub function here does not automatically add it to V1.

@@ -37,7 +37,7 @@ The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum 
 **Before Godot implementation:** Review the V1 abilities directly with the user and settle the test roster, each ability's purpose and essential behavior/values, and any deliberate prototype simplifications. Use [Ability List](Ability-List.md) and the review queue in [Ability Tag Assignments](Ability-Tag-Assignments.md) to resolve missing data, tags, timing, XP boundaries, and provisional skill placements. Record prototype choices separately from final-game progression.
 
 **Goal:** Prove the core combat math, RTwP feel, resource flow, and basic loot loop.
-**Party control.** Apply the [management format](#playable-format) from the first encounter. Start with role presets. The full Directive editor remains scheduled for V2.
+**Party control.** Apply the [management format](#playable-format) from the first encounter. Start with role presets and the complete functional [Tactical Directives editor](Tactical-Directives.md#prototype-scope), including nested conditions and in-expedition editing. Keep the vocabulary limited to supported first-playable content.
 
 ### First playable management loop
 
@@ -80,7 +80,6 @@ Check equal [character XP](Core-Stats-&-Progression.md#character-xp) alongside i
     *   **Salvage (Backend Hook Only):** A debug operation destroys an item and increments a global "Scraps" integer to test the data hook for V2. No player-facing salvage interface or per-item breakdown. The test output amount does not establish the final tier-based yields.
 
 ### Benched (Wait for V2/V3)
-*   Player-programmable Tactical Directives and their editor.
 *   Hub Crafting Bench & Salvage UI.
 *   Factions, Contracts, and Reputation.
 *   Tiered Pity Timers (V1 uses basic drop rates).
@@ -92,11 +91,11 @@ Check equal [character XP](Core-Stats-&-Progression.md#character-xp) alongside i
 
 ## V2 Prototype: The AI & Hub Loop
 
-**Goal:** Prove autonomous party behavior, the deterministic crafting loop, and long-term Hub progression.
+**Goal:** Extend autonomous party behavior, prove the deterministic crafting loop, and test long-term Hub progression.
 **Party control.** Continue the [management format](#playable-format). The player can customize Tactical Directives for every party member and issue temporary orders during pause.
 
 ### In Scope (Must Build)
-*   **Tactical Directives:** Expose preset selection, editing and custom rule creation. Expand coverage of conditions, actions, threat evaluation and autonomous ability use.
+*   **Tactical Directives:** Build on the V1 editor. Expand coverage of conditions, actions, threat evaluation and autonomous ability use.
 *   **Progression-Based Enemy Generator:** Shared actor attributes and combat formulas with authored enemy presets. Average active-party character level at mission launch supplies the initial progression reference; Easy/Normal/Hard adjust challenge and rewards around Normal. Freeze the selected baseline for the whole mission, including later spawns. Historical snapshots, roster resets, and gear/passive damping are retired. Curves, traits, difficulty values, and rewards remain tuning work in [Enemy Generation](Enemy-Generation.md).
 *   **Hub Crafting Bench:**
     *   Forge T0 Base Shells using Scraps + basic Materials.

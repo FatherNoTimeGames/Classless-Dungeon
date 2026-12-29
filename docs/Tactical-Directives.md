@@ -72,11 +72,11 @@ Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit 
 
 **Confirmed.** A role preset is a starting set of Tactical Directives. Presets and custom lists use the same [evaluation rules](#rule-evaluation). This lets companions contribute immediately and lets players inspect and adjust the behavior they already know.
 
-[Recruitment](Classless-Characters.md) supplies the starting preset. Once editing is available, players can modify that recruit’s set, build a new one from scratch or apply another preset. Changing presets does not teach abilities or bypass equipment requirements.
+[Recruitment](Classless-Characters.md) supplies the starting preset. From the first playable, players can modify that recruit’s set, build a new one from scratch or apply another preset. Changing presets does not teach abilities or bypass equipment requirements.
 
 **Orders.** An explicit order temporarily overrides routine behavior under the [manual interruption rules](Combat-Timing-&-Actions.md#command-rules). While an order waits, no new autonomous action begins. Resume autonomous behavior when the order queue empties. See [party control](Classless-Characters.md) and [pause commands](Combat-Timing-&-Actions.md).
 
-**Preset compatibility — confirmed.** Players can apply a preset even when a character lacks a required ability or item. Keep each affected Directive visible in its original position, show all unmet requirements and skip it during evaluation. Other eligible rules continue to work. When the character meets all requirements, automatically re-enable the affected rule in place. Recheck compatibility after ability and equipment changes. This preserves the player’s plan and shows what the recruit still needs.
+**Preset compatibility — confirmed.** Players can apply a preset even when a character lacks a required ability or item. Keep each affected Directive visible in its original position, show all unmet requirements and skip it during evaluation. Other eligible rules continue to work. When the character meets all requirements, restore eligibility in place. Preserve any explicit player-disabled state. Recheck compatibility after ability and equipment changes. This preserves the player’s plan and shows what the recruit still needs.
 
 **Validation.** Apply a preset with a rule requiring both an unknown ability and missing gear. Learn the ability and verify that the gear warning remains. Equip the gear and verify that the rule becomes eligible without reapplying the preset. Unequip it and check that the rule becomes unavailable again.
 
@@ -96,7 +96,7 @@ Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit 
 
 ## Rule evaluation
 
-**Agreed direction.** Evaluate Directives from highest to lowest priority. Each rule identifies a subject, conditions and an action. Skip a rule if its conditions fail or its action is unavailable. Support simple and compound conditions from the start. For example, cast Mending Light on the Main Tank when their health is below a threshold and the healer has enough Mana to cast. Defer nested groups until playtesting shows a need.
+**Agreed direction.** Evaluate Directives from highest to lowest priority. Each rule identifies a subject, conditions and an action. Skip a rule if its conditions fail or its action is unavailable. Support simple and compound conditions from the start. For example, cast Mending Light on the Main Tank when their health is below a threshold and the healer has enough Mana to cast. Support nested condition groups from the first playable, using the same reusable condition definitions.
 
 **Prototype decision.** Allow unlimited active Directives per character by default. This lets us observe how many rules different builds naturally use before deciding whether a limit creates worthwhile trade-offs. Retain a configurable test limit. The release policy remains open.
 
@@ -172,7 +172,19 @@ Directive presets and conditions/actions are data-driven content authored throug
 
 ## Prototype Scope
 
-See [Prototypes](Prototypes.md) for the distinction between running presets and editing rules.
+**Confirmed — first playable.** Include the complete functional player editor with a deliberately small initial vocabulary of targets, conditions and actions. Each rule exposes four components: target (subject and optional single targeting priority), condition (including nested groups), action and type (Standard or Interrupt). Priority follows list position. Use the existing rule evaluation and compatibility rules.
+
+- Create, delete, duplicate, reorder, and individually enable or disable rules. Use unlimited slots by default.
+- Select actions from the current ability catalog, with the existing unlearned-ability settings. New abilities using supported behavior should appear through their definitions without custom editor code.
+- Allow configurable condition parameters and nested groups. Adding a condition or target with new behavior requires one reusable definition and evaluator, available to both presets and the player editor.
+- Apply, save and load presets, retaining independent editable rule lists per character. Persist edits between expeditions. Do not change shared authored definitions or implicitly learn abilities.
+- Use the same controller-friendly editor in the Hub and during expeditions. Preserve pause state and normal rules for interrupting existing actions. Validate drafts and explain incompatible combinations. Only committed edits affect evaluation at a subsequent valid evaluation point.
+
+**Reason.** Directives are central to what the management prototype tests. Building the complete framework now permits testing player-authored behavior as well as combat balance. Limit authored content to the current playable slice, then extend the vocabulary without rebuilding the editor.
+
+**Validation.** Create a nested-condition emergency heal with controller input, duplicate and reorder it, toggle it, save and apply a preset, and change a threshold during a paused expedition. Verify the next eligible evaluation reflects the change, an already delivered effect stays resolved, other characters' rules are unchanged, and the edited list survives the expedition return. Check missing abilities/equipment and explicit disable states separately.
+
+See [Prototypes](Prototypes.md) for the build boundary and [Interface Design](Interface-Design.md#tactical-directives-editor) for the picker settings. Exact presentation and parameters remain subject to playtesting.
 
 ## Related Pages
 
