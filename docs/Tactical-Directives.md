@@ -24,6 +24,10 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Provisional choices.** Compare thorough exploration, a balanced route and objective-first routing. Preserve the same mission geography, discovered information and movement rules across settings. Revisit which other party directives make sense in direct play separately.
 
+### Encounter-specific automation
+
+**Deferred.** Revisit whether players can automate responses to a particular boss ability after learning the encounter. The role of repeated dungeon runs in progression is undecided. Keep this idea outside the current prototype scope. The [two-run test](Prototypes.md#first-playable-management-loop) checks whether a player can learn from a run and adjust the party. It makes no commitment to grinding as a core activity.
+
 ### Engagement strategy
 
 **Confirmed.** Engagement strategy is a [Party Directive](#party-directives-and-role-assignments). This determines where the party intends to fight. The Puller assignment determines who initiates. Either the tank or another character can initiate under either strategy.

@@ -28,6 +28,8 @@ The [Recruitment Lab](../tools/recruitment-lab/README.md) is available for compa
 - **Recruitment decisions.** Define [recruit quality](Open-Questions.md#equipment-access-and-recruitment--direction-established) and the starting stat budget. Review role fit and loadouts. Use repeatable starting builds while recruitment tuning remains open.
 - **Provisional.** The [global cooldown](Combat-Timing-&-Actions.md) remains 1.2 seconds pending discussion. Check timing during autonomous combat and paused orders.
 - **Known gaps.** [Enemy fixtures](Enemy-Catalog.md) lack full numbers. [Threat](Threat-&-Targeting.md) grace refresh and interrupt delivery are open. The [seed affixes](Affixes-&-Modularity.md) provide no eligible Minor for T1 armor or jewelry under the [loot budget](Loot-Generation.md).
+- **Deferred.** [Encounter-specific automation](Tactical-Directives.md#encounter-specific-automation) and the role of grinding remain undecided.
+
 - **Deferred goal.** Revisit a web theorycrafting tool inspired by GrimTools once classless build rules stabilize. A possible first test is comparing one build’s derived stats in the game and browser using the same versioned data. Scope, hosting and implementation remain open.
 
 ## Documentation and verification
