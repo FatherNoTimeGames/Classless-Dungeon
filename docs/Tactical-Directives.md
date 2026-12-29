@@ -14,6 +14,18 @@ Tactical Directives are preset or player-authored behavior rules for party membe
 
 **Open.** Consider separate assignments for leading movement, calling targets and primary healing. Decide how to handle unavailable assignees.
 
+### Engagement strategy
+
+**Confirmed.** In the Hub, choose a party-wide engagement preference. This determines where the party intends to fight. The Puller assignment determines who initiates. Either the tank or another character can initiate under either strategy.
+
+- **Advance** brings the party forward to fight near the enemy.
+- **Pull** holds the group back while the Puller draws the enemy toward it.
+- **Automatic** lets the party choose between Advance and Pull for each encounter based on nearby enemies.
+
+Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit limits](Threat-&-Targeting.md#leashing) still apply.
+
+**Proposed test.** Compare an isolated enemy with one near a visible patrol. Have Automatic favor Advance for the first and Pull for the second if withdrawal can isolate the target. Explain the choice using information available to the party. Exact criteria, fallback behavior and the default setting remain open.
+
 ### Pulling and tank pickup
 
 **Confirmed direction.** The Puller initiates contact. When another member pulls from range, the Main Tank waits until it can intercept the intended enemy without attracting a larger group. The tank then gains aggro through ordinary actions. The other members, including the Puller after the opener, hold routine attacks until the tank has aggro. A tank pulling directly can meet both responsibilities in the same action. Use [actual targeting and threat](Threat-&-Targeting.md#threat--aggro-enemy-side) to check the result. A tank attack by itself does not guarantee a target switch.

@@ -16,6 +16,10 @@ The Hub is the between-expedition base for party management, equipment, training
 - **Triage:** Treat extracted downed characters, injuries, and eligible persistent curses over short, predictable periods. Routine treatment initially costs time only; improvements are purchased separately, without patient-treatment XP. See [Recovery & Injuries](Recovery-&-Injuries.md).
 - **Player-Owned Progression:** [Salvaging](Salvaging.md) and [Cartography](Cartography.md) belong to the player independently of recruits or Hub crafter NPCs, with meta progression passives and no character-training interaction. Salvaging is available in the Hub/between fights; Cartography passively develops map and Encyclopedia knowledge during expeditions. Their detailed progression rules have separate owners.
 
+## Expedition planning
+
+Set the party’s [engagement strategy](Tactical-Directives.md#engagement-strategy) before dispatch.
+
 ## Party Swapping
 
 Choose the directly controlled character and change the active party in the Hub between expeditions. Do not swap the directly controlled character mid-fight if they die, are downed, or become mind-controlled. Use pause commands and, once implemented, [Tactical Directives](Tactical-Directives.md) to manage the remaining party.
