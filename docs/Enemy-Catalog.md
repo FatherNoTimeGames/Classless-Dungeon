@@ -14,7 +14,7 @@ For V1, the four test dummies below are **hand-authored with fixed flat values**
 
 ### 2. Ember Caster
 - Low HP, low Armor, 30% MR, ranged Fire, telegraphed avoidable AoE.
-- Tests: player Magic Resistance, interrupts, gap-closing, Dodge vs. telegraphs.
+- Tests: player Magic Resistance, interrupts, gap-closing, moving clear of a telegraphed area before impact. Targets still inside follow the [area hit rules](Combat-Resolution.md#hit-resolution) and get no Dodge roll.
 
 ### 3. Skittering Swarm
 - Very low HP, 0% Armor, 30% Dodge, fast Pierce attacks, applies Bleed.
