@@ -50,7 +50,7 @@ When creating a new `StatusEffect` Resource in the Godot Inspector, fields shoul
   - *Normal*: Standard targeting rules apply.
   - *Stealthed*: Unit is hidden from enemy AI and player reticles unless detected. Stealthed statuses use the global Stealth rules in [Combat Overview](Combat-Overview.md); they do not need a per-status "break on attack dealt" field.
   - *Untargetable*: Unit cannot be targeted by single-target attacks or spells.
-  - *Forced Target*: Enemies are forced to target this unit, overriding standard threat logic.
+  - *Forced Target*: An explicit targeting override. For [Taunt](Threat-&-Targeting.md#early-threat-access), scope the timed debuff to the affected enemy and store the taunter reference. Do not apply a global override to unrelated enemies. A 0-second duration leaves no ongoing status; immediate threat effects resolve separately.
 
 - `dispellable` (Bool): Whether the status can be removed by dispel effects. Dispel abilities and items can target this status in two ways:
   1. Broadly, by matching its `tags` (e.g., "dispel 1 `magic` `debuff`").

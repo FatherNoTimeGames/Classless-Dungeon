@@ -77,7 +77,7 @@ The first pair offers active threat recovery or passive defense. [Taunt discover
 | Unlock / choice and ability | Cost and behavior |
 | --- | --- |
 | V1 test access - Bulwark Slam (Active) | (20 Stamina) Blunt damage. Interrupts enemy casts and generates high Threat. |
-| Level 2 Choice A - Taunt (Active) | Recover an enemy’s attention. Range, cost, timing and delivery rules remain open. |
+| Level 2 Choice A - Taunt (Active) | (10 Stamina, 8 s cooldown; provisional) Instant, single-target, normal GCD. Recover attention immediately and set threat to highest +1. Configurable forced-target debuff duration defaults to 0 s. See [basic Taunt](Threat-&-Targeting.md#early-threat-access) for the complete behavior and test range. |
 | Level 2 Choice B - Reinforced Bulwark (Passive) | Increases Block Mitigation by +10%. This counts toward the 60% permanent soft cap and 75% absolute hard cap. |
 
 **Later Shield unlock — Shield Charge.** (30 Stamina) Dashes forward, dealing Blunt damage and applying `debuff_stun` (CC Threshold check) to the first enemy hit. Exact tier and paired option remain open. Retain as a candidate for V1 Stun testing.

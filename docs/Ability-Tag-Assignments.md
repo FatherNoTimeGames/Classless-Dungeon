@@ -31,7 +31,7 @@ Skill scope is the ability's authored identity for skill-scoped effects, not an 
 | Riposte | Active stance with triggered attack | Unassigned | Defensive `buff`; incoming-hit condition fully mitigates damage and triggers a `damage` counter-attack. Trigger count, child profile/resolution/timing/XP, and interaction with guaranteed hits require explicit authoring. |
 | Fluid Motion | Passive | Unassigned | `buff` reducing Stamina cost of one-handed martial abilities by 15%; target ability-scope filter must remain distinct from what weapon is equipped. |
 | Bulwark Slam | Active | `shield` | `damage`, `physical`, `blunt`; `interrupt`; increased `threat`. Shield/equipment requirements, interrupt hit gate, and XP routing remain to be authored. |
-| Taunt | Active | `shield` | `threat` recovery. Discovery only requires Shield training. See [execution rules](Threat-&-Targeting.md#early-threat-access). XP routing and delivery remain open. |
+| Taunt | Active | `shield` | `threat` recovery. Discovery only requires Shield training. Instant single-target threat adjustment and optional timed forced-target debuff (default duration 0 s). See [execution rules](Threat-&-Targeting.md#early-threat-access). XP routing and remaining targeting legality details remain open. |
 | Shield Charge | Active | `shield` | `mobility` dash; `damage`, `physical`, `blunt`; `cc` through `debuff_stun` on the first enemy hit. Stun remains subject to enemy CC thresholds/immunities. |
 | Reinforced Bulwark | Passive | `shield` | `buff` to Block Mitigation, +10%; existing 60% permanent soft cap and 75% absolute cap still apply. |
 
