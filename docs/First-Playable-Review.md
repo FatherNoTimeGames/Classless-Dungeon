@@ -2,7 +2,7 @@
 
 [Status](STATUS.md) · [Confirmed loop](Prototypes.md#first-playable-management-loop) · [Implementation principles](Coding-Principles.md)
 
-**Design review of 03a3e88.** The question is whether a player can explain a party decision, change something in the Hub and see the consequence on a second expedition. The confirmed scope now includes the full Directive editor, the provisional opening encounter baseline and Hub autosaves. Technical choices below remain recommendations for implementation. Existing milestone commitments still live in Prototypes. Godot development has not started.
+**Design review of 03a3e88.** The question is whether a player can explain a party decision, change something in the Hub and see the consequence on a second expedition. The confirmed scope now includes the full Directive editor, the provisional opening encounter baseline and Hub autosaves. Technical choices below remain recommendations for implementation. Existing milestone commitments still live in Prototypes. The [Phase 1 report](Phase-1-Combat.md) records what is implemented and tested.
 
 ## Recommended playtest
 
@@ -58,7 +58,7 @@ Review dependencies earlier when an opening encounter requires them.
 
 **Deliberate simplifications for review.** Only implement the Light starter in the first test. The full game grants each school's starter. The universal Strong Strike is confirmed for all three loadouts, including the healer’s Wand. Test its Stamina use and Wand/Focus XP when healing demand is low. Keep Bulwark Slam and Bellow out of routine level-one access. The opening team must function without purchases. Other trees still accrue XP. One pair cannot test the eventual cost of competing trees.
 
-**Approved provisional tuning baseline.** Use the [first-playable encounter sheet](First-Playable-Fixture.md) with starting attributes and gear, mitigation and defensive coefficients, attack ranges, regeneration, cast costs and interruption/refund points, enemy Health, damage, cadence, telegraph radius and lead time, grace refresh, between-fight recovery, skill thresholds and award values. Keep the GCD at its existing provisional 1.2 s. Establish whether the selected attack can finish before the next event. Give the player time to walk out of the hazard at base speed. Use a controlled targeting case to exercise healer movement without hard-coding the party role into enemy AI. None of the proposed numbers above have been playtested.
+**Approved provisional tuning baseline.** Use the [first-playable encounter sheet](First-Playable-Fixture.md) with starting attributes and gear, mitigation and defensive coefficients, attack ranges, regeneration, cast costs and interruption/refund points, enemy Health, damage, cadence, telegraph radius and lead time, grace refresh, between-fight recovery, skill thresholds and award values. Keep the GCD at its existing provisional 1.2 s. Establish whether the selected attack can finish before the next event. Give the player time to walk out of the hazard at base speed. Use a controlled targeting case to exercise healer movement without hard-coding the party role into enemy AI. The Brute has been simulated. The rest of the mission and controller playtesting remain ahead.
 
 ## Proposed Godot architecture
 
@@ -112,4 +112,4 @@ Use separate totals for effective healing, overhealing, generated threat and for
 
 1. Staged ability review and the opening subset/encounter tuning baseline are approved. Treat agreed tuning as replaceable fixtures. Later ability batches require their own reviews.
 2. Hub autosaves are confirmed. Resolve routine fixture and implementation details within the approved design.
-3. Begin Godot only on request. Use the build checks to determine when to expand. Review cost and playtest evidence before revising any release target.
+3. Phase 1 began on request. Use the build checks to determine when to expand. Review cost and playtest evidence before revising any release target.

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://laboratory.gd" id="1"]
+[ext_resource type="Resource" path="res://content/brute.tres" id="2"]
+
+[node name="CombatLaboratory" type="Node"]
+script = ExtResource("1")
+fixture = ExtResource("2")

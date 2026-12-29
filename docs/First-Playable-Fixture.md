@@ -2,7 +2,7 @@
 
 [First playable review](First-Playable-Review.md) · [Status](STATUS.md) · [Bellworks](bellworks/README.md)
 
-**Approved provisional starting baseline.** These are reproducible starting values for implementation and playtesting. They do not establish final-game balance. Use the approved combat behavior and existing formulas. Values that fill gaps below are provisional, editable in Resources or TuningConfig. No Godot playtest has established viability yet. Open implementation details and future systems remain subject to review.
+**Approved provisional starting baseline.** These are reproducible starting values for implementation and playtesting. They do not establish final-game balance. Use the approved combat behavior and existing formulas. Values that fill gaps below are provisional, editable in Resources or TuningConfig. See the [headless Brute results](Phase-1-Combat.md) for the first simulated encounter. Open implementation details and future systems remain subject to review.
 
 ## Starting party
 
@@ -93,4 +93,4 @@ Missing Wages uses the existing route 06 → 07 → 02 → 03 with optional 02 �
 - Check the values above against the confirmed mechanical owners. Author any remaining schema-specific constraints before implementing affected features. No procedural item generator, full recruitment generation, further mission content or production assets are required for this initial fixture.
 - Run seeded headless encounter tests first. Inspect elapsed attack intervals, resolved outcomes, threat switches, resource transactions, practice and skill reveals. Permit survival without Taunt; no guaranteed victory is implied.
 - Repeat on controller with the same roster. Use player-authored directives and explicit orders to vary spell timing and priorities. Compare baseline and changed choices in the same seeded snapshot, then exercise the continuous two-run progression loop.
-- Open fixture-specific choices for review: automatic re-engagement after range loss; exact Taunt practice and useful-effect eligibility; which opening statuses need an explicitly authored bypass; final reward/chest item data; retention of performance history. [Hub autosaves](Hub-&-Persistence.md#hub-autosaves) are confirmed. No values here have been playtested.
+- Open fixture-specific choices for review: automatic re-engagement after range loss; exact Taunt practice and useful-effect eligibility; which opening statuses need an explicitly authored bypass; final reward/chest item data; retention of performance history. [Hub autosaves](Hub-&-Persistence.md#hub-autosaves) are confirmed. The full two-encounter loop remains untested.

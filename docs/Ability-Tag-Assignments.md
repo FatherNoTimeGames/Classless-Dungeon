@@ -2,7 +2,7 @@
 
 # Ability Tag Assignments
 
-This page maps existing ability content to the role-separated vocabulary in [Ability Tags & Authoring](Ability-Tags-&-Authoring.md) and records the ability-review queue. [Ability List](Ability-List.md) owns costs, thresholds, and behavior; [Combat Resolution](Combat-Resolution.md) owns attack resolution. These are documentation assignments, not implemented Resource assets. Final schema field names remain open.
+This page maps existing ability content to the role-separated vocabulary in [Ability Tags & Authoring](Ability-Tags-&-Authoring.md) and records the ability-review queue. [Ability List](Ability-List.md) owns costs, thresholds, and behavior; [Combat Resolution](Combat-Resolution.md) owns attack resolution. This is the design catalog. Only the [Phase 1 subset](Phase-1-Combat.md) has executable definitions so far. Final schema field names remain open.
 
 **Coverage:** The eight skill tables contain 23 named entries and one unfilled Perception starting slot. Strong Strike appears twice but is one shared behavior; adding universal Auto-Attack gives **23 distinct named abilities in that count**. Shield Charge is additionally mapped as a later unlock. The placeholder and later concepts below are not complete abilities. The three unassigned candidates are outside that count.
 

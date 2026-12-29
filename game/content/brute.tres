@@ -1,0 +1,178 @@
+[gd_resource type="Resource" script_class="EncounterSpec" format=3]
+
+[ext_resource type="Script" path="res://data/encounter.gd" id="1"]
+[ext_resource type="Script" path="res://data/tuning.gd" id="2"]
+[ext_resource type="Script" path="res://data/unit.gd" id="3"]
+[ext_resource type="Script" path="res://data/weapon.gd" id="4"]
+[ext_resource type="Script" path="res://data/ability.gd" id="5"]
+[ext_resource type="Script" path="res://data/rule.gd" id="6"]
+
+[sub_resource type="Resource" id="tuning"]
+script = ExtResource("2")
+
+[sub_resource type="Resource" id="auto"]
+script = ExtResource("5")
+id = "attack"
+
+[sub_resource type="Resource" id="strike"]
+script = ExtResource("5")
+id = "strong_strike"
+behavior = "modifier"
+stamina = 10.0
+magnitude = 1.2
+
+[sub_resource type="Resource" id="light"]
+script = ExtResource("5")
+id = "mending_light"
+behavior = "heal"
+school = "light_magic"
+mana = 15.0
+reach = 12.0
+cast_seconds = 1.5
+magnitude = 30.0
+
+[sub_resource type="Resource" id="taunt"]
+script = ExtResource("5")
+id = "taunt"
+behavior = "taunt"
+required_skill = "shield"
+required_level = 2
+point_cost = 1
+stamina = 10.0
+cooldown = 8.0
+reach = 10.0
+xp_factor = 1.5
+forced_seconds = 0.0
+
+[sub_resource type="Resource" id="bulwark"]
+script = ExtResource("5")
+id = "reinforced_bulwark"
+behavior = "bulwark"
+required_skill = "shield"
+required_level = 2
+point_cost = 1
+magnitude = 10.0
+
+[sub_resource type="Resource" id="sword"]
+script = ExtResource("4")
+id = "sword"
+skill = "sword"
+interval = 1.4
+
+[sub_resource type="Resource" id="greatsword"]
+script = ExtResource("4")
+id = "greatsword"
+skill = "sword"
+interval = 2.4
+reach = 2.5
+damage = Vector2(18, 26)
+
+[sub_resource type="Resource" id="wand"]
+script = ExtResource("4")
+id = "wand"
+skill = "wand"
+interval = 1.0
+reach = 12.0
+damage = Vector2(6, 10)
+primary = "wis"
+secondary = "int"
+pockets = {"magic": 1.0}
+
+[sub_resource type="Resource" id="hammer"]
+script = ExtResource("4")
+id = "hammer"
+skill = "blunt"
+interval = 2.8
+damage = Vector2(22, 28)
+pockets = {"blunt": 1.0}
+
+[sub_resource type="Resource" id="recover"]
+script = ExtResource("6")
+id = "recover"
+action = "taunt"
+condition = {"targeting_other": true}
+
+[sub_resource type="Resource" id="emergency"]
+script = ExtResource("6")
+id = "emergency"
+action = "mending_light"
+interrupt = true
+target = "lowest"
+condition = {"hp_below": 25.0}
+
+[sub_resource type="Resource" id="protect"]
+script = ExtResource("6")
+id = "protect"
+action = "mending_light"
+target = "tank"
+condition = {"hp_below": 60.0}
+
+[sub_resource type="Resource" id="triage"]
+script = ExtResource("6")
+id = "triage"
+action = "mending_light"
+target = "lowest"
+condition = {"hp_below": 70.0}
+
+[sub_resource type="Resource" id="power"]
+script = ExtResource("6")
+id = "power"
+action = "strong_strike"
+
+[sub_resource type="Resource" id="swing"]
+script = ExtResource("6")
+id = "swing"
+action = "attack"
+
+[sub_resource type="Resource" id="tank"]
+script = ExtResource("3")
+id = "tank"
+spawn = Vector2(-2, 0)
+attributes = {"str":9, "dex":6, "vit":9, "agi":5, "int":3, "wis":5, "lck":5}
+weapon = SubResource("sword")
+support = "shield"
+armor = "heavy"
+family = "iron"
+ratings = PackedInt32Array(10,22,17,8,8)
+preset = Array[ExtResource("6")]([SubResource("recover"), SubResource("power"), SubResource("swing")])
+
+[sub_resource type="Resource" id="healer"]
+script = ExtResource("3")
+id = "healer"
+spawn = Vector2(-7, 0)
+attributes = {"str":3, "dex":5, "vit":5, "agi":6, "int":9, "wis":9, "lck":5}
+weapon = SubResource("wand")
+support = "focus"
+armor = "light"
+family = "weave"
+ratings = PackedInt32Array(3,9,7,3,3)
+preset = Array[ExtResource("6")]([SubResource("emergency"), SubResource("protect"), SubResource("triage"), SubResource("power"), SubResource("swing")])
+
+[sub_resource type="Resource" id="damage"]
+script = ExtResource("3")
+id = "damage"
+spawn = Vector2(-2, 1)
+attributes = {"str":10, "dex":8, "vit":7, "agi":6, "int":3, "wis":3, "lck":5}
+weapon = SubResource("greatsword")
+support = "two_handed"
+armor = "medium"
+family = "hide"
+ratings = PackedInt32Array(6,15,12,5,5)
+preset = Array[ExtResource("6")]([SubResource("power"), SubResource("swing")])
+
+[sub_resource type="Resource" id="brute"]
+script = ExtResource("3")
+id = "brute"
+weapon = SubResource("hammer")
+health = 240.0
+mitigation = 40.0
+dodge = 5.0
+speed = 2.0
+
+[resource]
+script = ExtResource("1")
+tuning = SubResource("tuning")
+party = Array[ExtResource("3")]([SubResource("tank"), SubResource("healer"), SubResource("damage")])
+tank_id = "tank"
+enemy = SubResource("brute")
+abilities = Array[ExtResource("5")]([SubResource("auto"), SubResource("strike"), SubResource("light"), SubResource("taunt"), SubResource("bulwark")])
