@@ -25,7 +25,7 @@ When referring to an activity, mission, expedition, and dungeon run mean the sam
 - Higher-level [Cartography](Cartography.md) can unlock alternative player-chosen entrances. Exact discovery prerequisites and permitted entrances for each mission remain open.
 - [Hub Intel](Hub-Intel.md) describes the selected mission's expected enemies and, at higher progression, boss capabilities and mechanics.
 
-On reaching an available exit, evaluate [withdrawal or successful completion](Recovery-&-Injuries.md#failed-expeditions) using the objective state. Abandonment does not require an exit and forfeits this run’s loot and XP.
+On reaching an available exit, evaluate [withdrawal or successful completion](Recovery-&-Injuries.md#failed-expeditions) using the objective state. Abandonment does not require an exit. Like a wipe, it forfeits this run’s loot and preserves earned XP.
 
 ## Fixed Geography and Variable Missions
 

@@ -17,17 +17,15 @@ Support repeated dungeon runs from a Hub, with consequential, recoverable setbac
 - A character still downed when the run ends is extracted into a Hub recovery state and cannot deploy until recovery is complete. The initial recovery duration is two days, as specified below.
 - Characters returning without being downed regain full Health and resources. This restoration does not remove persistent curses or untreated injuries.
 
-Resurrection restores a character during a run; Hub recovery treats a character extracted while downed. See the provisional [failed expedition rules](#failed-expeditions) for party wipes.
+Resurrection restores a character during a run; Hub recovery treats a character extracted while downed. See the [failed expedition rules](#failed-expeditions) for party wipes.
 
 ## Failed expeditions
 
-**Confirmed withdrawal and abandonment.** A party can voluntarily withdraw by reaching a valid mission exit before completing its objectives. Keep all collected loot and earned XP, but grant no unearned completion rewards. Abandoning the run without reaching an exit forfeits all loot and XP earned during that expedition. The player keeps pre-expedition progression.
+**Confirmed outcomes.** Voluntary withdrawal requires reaching a valid mission exit before completing the objectives. Keep collected loot and earned XP, and grant no unearned completion rewards. Abandonment without reaching an exit and a total party wipe use the same failure outcome. Both forfeit all loot acquired during the expedition while retaining earned character XP, skill XP, levels, attribute gains and ability purchases. Preserve the existing roster and equipment brought into the dungeon.
 
-**Proposed accounting test.** Characters can [level and spend points mid-run](Abilities-&-Spells.md#mid-run-leveling). Track gains separately from pre-run progression so that abandonment removes character XP, skill XP and their resulting levels, growth and new Ability Points consistently. Verify purchased abilities remain legal after forfeiture. Preserve the player’s current Party Directives and role assignments. Handling purchases made with previously banked points, equipment and resource changes, and injury or time costs remains open.
+**Validation.** Gain character and skill levels, purchase an ability and collect an item during a run. Compare withdrawal, abandonment and a wipe. All three retain progression and purchase history. Only the withdrawal retains the item. Failure grants no completion rewards. Track carried-in equipment separately from new loot so equipping a newly acquired item cannot bypass forfeiture.
 
-**Provisional.** On a total party wipe, retain earned character XP and individual skill XP, including levels already gained. Lose some or all loot collected during that expedition but not extracted. Unsuccessful objectives grant no completion XP or completion rewards. Preserve the existing roster and equipment brought into the dungeon.
-
-**Open.** Determine which expedition loot is lost, any other resource consequences, and how the existing recovery and calendar rules apply. The voluntary abandonment rule is separate from the provisional wipe rule. For the first playable, test a whole-party downing and return to planning with retained progression. Do not implement further penalties until they have been reviewed.
+**Open.** Define how failure interacts with recovery, injury, calendar time, resource expenditure and player-owned salvage or other processing of loot. No additional failure penalties are adopted yet.
 
 ### Resource State
 
@@ -123,7 +121,7 @@ Upgrade costs/availability, authored curse durations, and treatment upgrades rem
 - Resurrection ability roster and authored costs, restrictions, Health/resource restoration, and interruption behavior.
 - Clarify persistent-curse exceptions to downed-target buff/debuff cleanup and the behavior of an aura provider going down. Source-owned DoT/HoT continuation and threat are settled above; minions and other source-owned effect types remain separate decisions.
 - Test the initial one-day minor-injury and two-day downed-recovery durations, unlimited patient capacity, and time-only routine treatment. Define upgrade costs/availability, curse-specific durations/eligibility, and treatment upgrades.
-- Major-injury escalation and limb loss/prosthetics remain deferred. Exact wipe consequences remain open under the provisional failure rule.
+- Major-injury escalation and limb loss/prosthetics remain deferred. Recovery and calendar consequences remain open under the failure rule.
 - Engineering and the Tinkerer: explore a relationship analogous to [Cartography](Cartography.md) and [Hub Intel](Hub-Intel.md) in a separate discussion; no ownership or progression structure is selected.
 - Assign a version number to the party/downed milestone and its end-of-version-or-later injury test. Other calendar/recovery implementation milestones and any eventual permanent-death rules remain open.
 
