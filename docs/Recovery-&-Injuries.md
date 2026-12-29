@@ -25,7 +25,9 @@ Resurrection restores a character during a run; Hub recovery treats a character 
 
 **Validation.** Gain character and skill levels, purchase an ability and collect an item during a run. Compare withdrawal, abandonment and a wipe. All three retain progression and purchase history. Only the withdrawal retains the item. Failure grants no completion rewards. Track carried-in equipment separately from new loot so equipping a newly acquired item cannot bypass forfeiture.
 
-**Open.** Define how failure interacts with recovery, injury, calendar time, resource expenditure and player-owned salvage or other processing of loot. No additional failure penalties are adopted yet.
+**Confirmed.** Abandonment and wipes advance the [calendar](Calendar.md#day-advancement) by one day and retain injuries already sustained.
+
+**Deferred.** The injury mechanic as a whole needs a later design and implementation pass. Prefer no new injury solely because a player abandons a run, subject to that review. Existing injury definitions remain available for discussion. Recovery details, resource expenditure and player-owned salvage or other processing of forfeited loot remain open.
 
 ### Resource State
 

@@ -6,7 +6,7 @@ This page owns day advancement and calendar-driven availability. [Recovery & Inj
 
 ## Day Advancement
 
-- One expedition costs one day. Mission, expedition, and dungeon run refer to the same activity; a contract is a separate objective. A dungeon can also mean the fixed location supporting different runs, as described in [Dungeon & Mission Design](Dungeon-&-Mission-Design.md).
+- One expedition costs one day, including successful extraction, voluntary withdrawal, abandonment and a party wipe. Mission, expedition, and dungeon run refer to the same activity; a contract is a separate objective. A dungeon can also mean the fixed location supporting different runs, as described in [Dungeon & Mission Design](Dungeon-&-Mission-Design.md).
 - The player can manually pass a day in the Hub. This advances the same calendar as an expedition.
 - Calendar time advances recovery and scheduled mission, contract, shop, and recruitment availability. Individual schedules and expiration rules remain to be authored; this does not make every offer expire daily.
 - Passing time alone does not award combat XP, activity-earned skill XP, mission rewards, or contract completion. Existing away-party Training Grounds progression is separate; whether manual day advancement qualifies for that training remains open.
@@ -36,8 +36,7 @@ The initial natural shop restock interval is **three days**, open to testing. Bo
 - Ordering of other calendar events, such as restocks and availability changes, at the day transition. Return-day recovery start and treatment completion timing are settled above.
 - Mission, contract, recruitment, and shop scheduling details and advance-time previews.
 - Passive training eligibility when time is advanced manually.
-- Calendar interactions with abandoned runs and party wipes, to be discussed separately.
-- Calendar implementation milestones; documentation does not add this system to V1.
+- Include a basic day counter in the first playable. Defer treatment schedules, restocks and other calendar-driven availability to their relevant milestones.
 
 ## Related Pages
 

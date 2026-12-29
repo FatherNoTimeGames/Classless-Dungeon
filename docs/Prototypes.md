@@ -28,7 +28,7 @@ Smart drop weighting is removed from all prototype scopes. Drop selection does n
 
 ### Injury Test Dependency
 
-Implement and verify party mechanics and the downed state before introducing the initial minor-injury test pool. Schedule that pool at the end of the version containing those mechanics, or in a subsequent version. The party/downed milestone's exact version number is not yet assigned; this dependency does not add injuries or downing to V1 automatically.
+**Deferred.** Exclude injury implementation from the first playable and revisit its scope in a later update. Implement and verify party mechanics and the downed state before introducing the initial minor-injury test pool. Schedule that pool at the end of the version containing those mechanics, or in a subsequent version. The party/downed milestone's exact version number is not yet assigned; this dependency does not add injuries or downing to V1 automatically.
 
 The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum Mana −10%) and **Concussion** (damage dealt −10%, healing done −10%), with equal selection weight (50% each). Separate injury instances add their penalties, with combined injury reductions capped at 50% per affected combat value as an initial safeguard. Equal weights and comparable practical severity remain the goal for the expanded pool. [Recovery & Injuries](Recovery-&-Injuries.md) owns the definitions, treatment, and remaining decisions. These are test baselines, not a completed final injury catalog. Major injuries remain outside this test commitment.
 
@@ -46,7 +46,7 @@ The agreed initial entries are **Bruised Ribs** (maximum Health −10%, maximum 
 1. Review the starting party, equipment, abilities and assigned [Directives](Tactical-Directives.md) in the [Hub](Hub-&-Persistence.md).
 2. Dispatch the party. Observe autonomous traversal, engagement and combat in a limited section of the shared dungeon.
 3. Allow tactical pause and explicit orders. On completion or expiry, resume the character’s routine. A run must be possible without intervention.
-4. Show earned loot, shared [character XP](Core-Stats-&-Progression.md#character-xp) and individual [practice](Skill-XP.md). Preserve rewards into the Hub. Show [expedition results](Combat-Feedback.md#expedition-results) and support [adjustable XP rates](Tuning-&-Validation.md#expedition-xp-rates).
+4. Show earned loot, shared [character XP](Core-Stats-&-Progression.md#character-xp) and individual [practice](Skill-XP.md). Preserve rewards into the Hub. Advance the [day counter](Calendar.md#day-advancement) once on every expedition conclusion. Show [expedition results](Combat-Feedback.md#expedition-results) and support [adjustable XP rates](Tuning-&-Validation.md#expedition-xp-rates).
 5. Review the outcome, adjust the party and dispatch again. Keep the same characters and earned progress.
 
 **Expansion check.** Complete two consecutive runs. Let the first proceed without navigation input. On the second, trace a decision to a Directive, verify an override and resumption, then confirm that a Hub change affects the next run. A lost fight must also provide a way back to planning. Review the results before adding breadth.
