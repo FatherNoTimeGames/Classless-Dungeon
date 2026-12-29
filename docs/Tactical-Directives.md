@@ -104,7 +104,15 @@ Both approaches follow [tank pickup](#pulling-and-tank-pickup). Normal [pursuit 
 
 With the tank at 45% and the greatsword user at 20%, rule 1 selects the greatsword user. If the latter recovers to 35% and the tank remains at 45%, rule 2 selects the tank on the next evaluation. Show the matched rule and target in the log.
 
-**Open.** Decide how to resolve exact ties and whether a character may reposition for a target outside range or line of sight.
+**Open.** Decide how to resolve exact ties.
+
+### Repositioning
+
+**Design target.** In ordinary encounters the healer should generally be able to cover both the tank and damage dealers. If healing one routinely pulls the healer out of reach of the other, review party spacing, pursuit, ability ranges and encounter layout before adding player settings.
+
+**Provisional direction.** Allow movement preferences per Directive with useful defaults. Test normal repositioning first. A healer can take a short step around an obstruction to restore [line of sight](Combat-Timing-&-Actions.md#positioning--facing) while keeping the tank in reach. Respect explicit Hold Position orders. The exact controls and limits on pursuit remain open.
+
+**Proposed test.** Observe the starting trio through a routine pull without movement overrides. Separately test a distant ally and a blocked sight line. Record when the healer loses coverage, why and for how long. Treat repeated separation on routine pulls as a design issue.
 
 ## Established Rules
 

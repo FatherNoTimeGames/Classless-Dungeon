@@ -14,6 +14,8 @@ Dungeons should support multiple routes, possibilities, entrances, and exits. Di
 
 **Provisional pacing.** Ramp the danger quickly, aiming for meaningful threat management by the second dungeon. That expedition may contain the first boss. Test naturally earned threat tools, including the optional [Shield Taunt](Threat-&-Targeting.md#early-threat-access), before introducing encounters that punish uncontrolled targeting. The exact XP curve, boss placement and encounter values remain open.
 
+Use the [party positioning target](Tactical-Directives.md#repositioning) when assessing ordinary encounter layouts and healing range.
+
 ## Dungeon and Mission Roles
 
 When referring to an activity, mission, expedition, and dungeon run mean the same thing; each costs one day under [Calendar](Calendar.md). A contract is a separate objective. "Dungeon" also names the fixed location that supports multiple runs, as used below.
