@@ -8,6 +8,12 @@ Dungeons should support multiple routes, possibilities, entrances, and exits. Di
 
 **Reference:** Blackrock Depths (BRD) in World of Warcraft, as a model for a dungeon supporting varied routes and purposes. This is a structural reference, not a requirement to copy its content or scale.
 
+## Opening difficulty
+
+**Confirmed direction.** Level-one encounters should be forgiving enough that maintaining threat is unnecessary for success. Generate and display threat normally. Let the player experience initial skill gains, ability reveals and Ability Point purchases before threat control becomes important.
+
+**Provisional pacing.** Ramp the danger quickly, aiming for meaningful threat management by the second dungeon. That expedition may contain the first boss. Test naturally earned threat tools, including the optional [Shield Taunt](Threat-&-Targeting.md#early-threat-access), before introducing encounters that punish uncontrolled targeting. The exact XP curve, boss placement and encounter values remain open.
+
 ## Dungeon and Mission Roles
 
 When referring to an activity, mission, expedition, and dungeon run mean the same thing; each costs one day under [Calendar](Calendar.md). A contract is a separate objective. "Dungeon" also names the fixed location that supports multiple runs, as used below.
