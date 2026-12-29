@@ -84,7 +84,7 @@ Example future behavior:
 
 Pause is a tactical tool for issuing immediate corrections. It is not a free-cast cheat and it does not bypass core combat legality.
 
-When the game is paused, a Command Menu opens automatically. The same pause button cancels or backs out of the menu.
+[Tactical pause](Interface-Design.md#expedition-hud) opens the Command Menu automatically. The same pause button cancels or backs out of the menu.
 
 ### Command Flow
 

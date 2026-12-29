@@ -23,13 +23,17 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 
 **Confirmed for the prototype.** Give every party member the same status display and selection behavior, including the starting character. All members follow Tactical Directives. Omit a dedicated player-only health and resource panel. Use this equal treatment as the [working direction](Design-Principles.md) for subsequent interface design.
 
-**Controller-first controls.** Use Dragon Age, Final Fantasy XII and Kingdom Hearts as control references. The camera follows the selected party member. Selection keeps Tactical Directives running. Support party selection, inspection, [paused commands](Combat-Timing-&-Actions.md#pause-commands) and targeting entirely by controller. Direct player control is deferred.
+**Controller-first controls.** Use Dragon Age, Final Fantasy XII, Kingdom Hearts and Tactics Ogre: Reborn as control references. Prioritize D-pad navigation throughout the interface. Start opens tactical pause and Select opens the game menu. The camera follows the selected party member. Highlighting or targeting an ally or enemy leaves the camera with that member so browsing targets keeps the battlefield stable. Selection keeps Tactical Directives running. Support party selection, inspection, [paused commands](Combat-Timing-&-Actions.md#pause-commands) and targeting entirely by controller. Direct player control is deferred.
 
 **Prototype.** Always display the floating name, health and relevant resources of each visible ally and enemy, including undamaged enemies. Show cast bars while casting and buffs and debuffs on selection. Test a crowded melee with a full-health enemy casting behind the tank. Keep [combat telegraphs](Combat-Feedback.md#telegraphs--readability) readable.
 
 **Full game.** Allow separate ally and enemy settings for names, health and resources. Each offers Always, When damaged and Never. Default to Always for allies and When damaged for enemies. Show cast bars while casting and buffs and debuffs on selection. Hovering or selecting temporarily reveals the full display regardless of visibility preferences. Controller users must have equivalent inspection access.
 
-**Open.** Choose indicator placement, exact button mappings and behavior while browsing targets.
+**Proposed controller layout.** Use D-pad directions to navigate menus, move between units by screen position and place ground orders. In a list, use up/down for rows and left/right for adjacent tabs or fields. On the field, highlight a unit first and confirm party selection explicitly. During a command, narrow navigation to valid targets. A confirms, B backs up one step, X inspects and Y opens the Character Sheet. Bumpers cycle party members in observation mode or valid targets during targeting. Keep sticks optional for fine positioning and camera movement.
+
+**Test.** Follow the healer, pause, target a wounded tank, inspect the target, confirm a heal and resume using only digital inputs. Verify the camera remains with the healer. Repeat with two overlapping targets and a ground movement order.
+
+**Open.** Choose indicator placement and test the remaining button mappings. Consider letting Start resume from any command depth with B handling Back. Resolve treatment of unfinished orders before changing the [pause rules](Combat-Timing-&-Actions.md#pause-commands).
 
 ## Character Sheet
 

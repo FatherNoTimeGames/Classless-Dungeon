@@ -6,7 +6,7 @@ The Hub is the between-expedition base for party management, equipment, training
 
 ## Core Functions
 
-- **Party Management:** Hire, dismiss, and select the directly controlled character before departure. See [opening party progression](Classless-Characters.md#opening-party-progression) for the first companion and hire. See [Classless Characters](Classless-Characters.md).
+- **Party Management:** Hire, dismiss and arrange the active party before departure. See [opening party progression](Classless-Characters.md#opening-party-progression) for the first companion and hire. See [Classless Characters](Classless-Characters.md).
 - **Equipment Management:** Equip and unequip gear and manage the shared party inventory. See [Equipment & Build Synergy](Equipment-&-Build-Synergy.md).
 - **Ability Mastery:** Learn discovered abilities and spend the relevant owner's general-use Ability Points. Character purchases are also available mid-run through the Character Sheet; the Hub is not an exclusive character-learning gate. See [Abilities & Spells](Abilities-&-Spells.md).
 - **Training Grounds:** Recruits left behind can passively gain Skill XP in a chosen weapon or armor skill. See [Skills & Proficiencies](Skills-&-Proficiencies.md).
@@ -22,7 +22,7 @@ Review the current [Party Directives and role assignments](Tactical-Directives.m
 
 ## Party Swapping
 
-Choose the directly controlled character and change the active party in the Hub between expeditions. Do not swap the directly controlled character mid-fight if they die, are downed, or become mind-controlled. Use pause commands and, once implemented, [Tactical Directives](Tactical-Directives.md) to manage the remaining party.
+Change the active party in the Hub between expeditions. The [earlier direct-control rules](Classless-Characters.md#direct-control--the-party) remain under review. During the management prototype every party member follows [Tactical Directives](Tactical-Directives.md).
 
 Five characters is the active-party limit, not the total roster limit. One or more benched characters can support alternative builds, Hub training, and treatment absences. [Classless Characters](Classless-Characters.md) owns this small-roster direction; no exact total roster cap is selected.
 
