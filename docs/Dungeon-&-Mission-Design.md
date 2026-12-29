@@ -33,6 +33,10 @@ The dungeon's physical geography is fixed. Placements, objectives, and available
 
 [Cartography](Cartography.md) retains discovered geography across missions in the same dungeon. The [Encyclopedia](Encyclopedia.md) holds that map knowledge. Current enemy/chest placements, objectives, and active entrances/exits are mission-specific state, not remembered spawn coordinates. Exact marker update rules and entrance-selection eligibility remain open.
 
+## Travel pacing
+
+**Provisional target from the tablet playtest.** Reduce the time spent traveling between encounters and interactions to roughly half the current prototype duration. Measure travel separately from combat; do not double combat speed or arbitrarily shorten casts, cooldowns or mission interactions to meet this target. The exact movement, regrouping and route pacing adjustments remain open to testing. See the [playtest findings](Phase-3-Playtest-Feedback.md) and [current baseline](Phase-3-Traversal.md#findings).
+
 ## Progression and Difficulty
 
 Missions scale with party progression and offer Easy, Normal, and Hard with different expected rewards. Average active-party character level at launch supplies the initial progression reference; Normal is the baseline for balancing progression. Enemy presets use the shared actor stat framework, and the selected progression/difficulty baseline persists for the whole mission. Equipment and temporary effects do not directly raise this level-based reference. See [Enemy Generation](Enemy-Generation.md) and [Loot Generation](Loot-Generation.md).

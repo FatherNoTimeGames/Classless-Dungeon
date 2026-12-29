@@ -17,6 +17,8 @@ Open [game/project.godot](../game/project.godot) in Godot 4.8. Press F5, then **
 
 ## Findings
 
+The [tablet playtest feedback](Phase-3-Playtest-Feedback.md) records subsequent ability, threat, UI, pacing and scope concerns. The schematic view and baseline timings below describe the current implementation, not the revised presentation or pacing target.
+
 The first test starts a fresh trio with default rules, seed 1 and no purchases. The party handles both encounters at normal rates. The optional leg adds 24.07 seconds. Both routes earn 35 character XP per encounter and 40 on completion, reaching level 2 with 10 XP toward the next level. Individual practice follows actual actions.
 
 | Exploration | Visited rooms in order | Elapsed | Combat | Extracted |
