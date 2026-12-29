@@ -35,3 +35,10 @@ Use a separate diagnostic inspector where needed to investigate simulation decis
 **Confirmed.** Individual ability purchases and refunds in the Hub take effect immediately without an additional confirmation dialog. Purchases during expeditions require confirmation because they cannot be reversed there. Reset All Ability Points always requires confirmation. Display the selected character and cost or returned points when applicable. The [ability rules](Abilities-&-Spells.md#ability-point-refunds) govern when purchases and refunds are allowed.
 
 **Open.** Decide how to arrange independent ability purchases and indicate availability. The remaining Character Sheet tab arrangement is provisional.
+
+
+### Equipment Management
+
+**Confirmed.** Provide two complementary workflows: select an equipment slot on the Character Sheet to browse compatible items, or select an item in the shared inventory to compare it against equipment worn by any party member. Both use the same equipment rules and show predicted changes to attributes, derived stats, armor coverage and mastery benefits, and set bonuses where applicable.
+
+**Confirmed.** In the Hub, compatible equipment currently worn by another party member is available for direct transfer. Identify the current wearer and allow a transfer without a separate manual unequip operation. Respect [equipment access and compatibility](Equipment-&-Build-Synergy.md#equipment-access), [gear slots](Gear-Slots-&-Silhouette.md), and [Hub restrictions](Hub-&-Persistence.md). The presentation of the source character's resulting loadout and the exact transfer interaction remain open.
