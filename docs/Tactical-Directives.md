@@ -103,11 +103,15 @@ This changes the character’s own behavior. It grants no ability to disrupt an 
 
 **Proposed safeguards.** Before cancelling, check whether the new action could start immediately after cancellation. Preserve an ongoing cast that already performs the requested action on the same target. Test a healer finishing a routine heal as the same patient drops below the emergency threshold, then repeat with a different patient in danger. Log the originating and replacement rules.
 
-**Open.** Decide whether a single emergency rule can switch targets mid-cast and how to handle actions requiring repositioning.
+**Open.** Decide how to handle Interrupts requiring repositioning.
 
 ### Target selection
 
 **Confirmed.** Conditions and exclusions narrow the candidate group. Use a single targeting priority to choose among eligible candidates. A fixed target such as the Main Tank needs no ranking. Express additional priorities as separate ordered Directives so the player can inspect and rearrange each decision. If nobody qualifies, continue to the next rule.
+
+**Confirmed target commitment.** Once a targeted action starts, its Directive keeps the selected target until the action completes, fails or is interrupted. A change in candidate ranking alone cannot restart or redirect the action. This applies to healing, attacks, crowd control and other targeted actions. A separate [higher-priority Interrupt](#directive-types) can still take over. Reevaluate candidates for the next action. This prevents fluctuating priorities from repeatedly cancelling casts.
+
+**Target commitment test.** An Interrupt selects the lowest-health ally below 30% and starts healing the tank at 25%. The damage dealer falls to 15% during the cast. Finish healing the tank, then evaluate again. Repeat with a separate higher-priority Interrupt for allies below 20%. If eligible, that rule takes over immediately.
 
 **Illustrative healer test.** Each row casts Mending Light. Assume all candidates are in range and the heal is legal. Thresholds are test values.
 
