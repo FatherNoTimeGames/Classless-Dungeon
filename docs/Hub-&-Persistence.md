@@ -4,6 +4,8 @@
 
 The Hub is the between-expedition base for party management, equipment, training, information gathering, recovery, and trade. [Calendar](Calendar.md) owns the day-based loop; [Recovery & Injuries](Recovery-&-Injuries.md) owns the agreed recovery framework. Detailed persistence and interface rules remain open.
 
+See [Hub interface](Interface-Design.md#hub-interface) for the illustrated settlement direction and service NPC presentation. The prototype scope below remains unchanged.
+
 ## Core Functions
 
 - **Party Management:** Hire, dismiss and arrange the active party before departure. See [opening party progression](Classless-Characters.md#opening-party-progression) for the first companion and hire. See [Classless Characters](Classless-Characters.md).

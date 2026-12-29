@@ -19,6 +19,12 @@ The prototype exposes the systems that are actually playable at its current mile
 
 Use a separate diagnostic inspector where needed to investigate simulation decisions. Player-facing explanations of stats and combat events should remain useful in the full game.
 
+## Hub interface
+
+**Confirmed direction.** Present the full-game Hub as an illustrated settlement with selectable locations and direct menu access to its services. Keep D-pad navigation available without requiring traversal. In the management prototype, use the same functional navigation with a neutral background and only implemented services. Keep the illustration replaceable.
+
+**Confirmed design goal.** Make service NPCs feel like characters with their own identities and progression. Their interfaces should communicate the individual behind a service and make relevant NPC-owned skills inspectable. Respect the existing separation of recruit, player and Hub NPC progression in [Hub Economy & Crafting](Hub-Economy-&-Crafting.md). Detailed NPC presentation and access to their progression remain open.
+
 ## Expedition HUD
 
 **Confirmed for the prototype.** Give every party member the same status display and selection behavior, including the starting character. All members follow Tactical Directives. Omit a dedicated player-only health and resource panel. Use this equal treatment as the [working direction](Design-Principles.md) for subsequent interface design.
