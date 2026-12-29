@@ -84,7 +84,7 @@ A quick reference for design terminology. Linked system pages contain the full r
 
 - **[Hand Share XP](Skill-XP.md#hand-share-xp)** divides qualifying weapon XP equally between weapon and support. Mixed weapon families share the weapon half.
 
-- **[Healer Threat Grace](Threat-&-Targeting.md):** A provisional 1–2 second window that delays enemy target switches caused by healing while healing threat accumulates normally. Show a visible UI indicator; trigger/refresh details remain open.
+- **[Healer Threat Grace](Threat-&-Targeting.md):** A non-refreshing window (provisionally 1.5 seconds) that delays enemy target switches caused by healing while healing threat accumulates normally. See the linked threat rules for the trigger and expiry.
 
 - **[Hub](Hub-&-Persistence.md):** Between-mission base for managing party, upgrading equipment, training skills.
 

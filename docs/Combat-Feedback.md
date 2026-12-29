@@ -149,7 +149,7 @@ Directive Rule #2 matched: Ally Health < 40%.
 
 ## Healing Grace Feedback
 
-Show a visible indicator for the provisional 1–2 second healer threat grace window. Healing threat accrues normally; grace delays enemy target switches caused by healing. Log relevant start/end events and delayed target switches so the outcome is inspectable. Trigger and refresh rules remain open in [Combat Overview](Combat-Overview.md).
+Show a visible indicator for the [healer threat grace window](Threat-&-Targeting.md#healer-threat-grace), initially 1.5 seconds and tunable. Healing threat accrues normally; grace delays enemy target switches caused by healing without refreshing on further heals. Log relevant start/end events and delayed target switches so the outcome is inspectable.
 
 ## Periodic, Mitigation, Auto-Attack, and Stealth Examples
 

@@ -45,11 +45,13 @@ Threat is the combat system's targeting pressure layer. It is exposed to [Tactic
 
 ### Healer Threat Grace
 
-Use a **1–2 second healer threat grace period**, with a visible UI indicator. Duration is provisional tuning.
+Use a tunable healer threat grace period, with a visible UI indicator. Start at **1.5 seconds** and allow zero for comparison.
 
 **Confirmed behavior:** Delay enemy target switches caused by healing. Healing threat accumulates normally during the window: 1.5 threat per point of effective healing, split across engaged enemies, with no threat from overhealing. Grace does not defer threat generation, erase threat, or grant damage immunity.
 
-**Still open:** The exact trigger, refresh behavior, per-enemy scope, and interaction with Sticky Aggro and explicit targeting overrides need specification.
+**Confirmed trigger and refresh.** Each enemy starts its timer when healing-generated threat would otherwise cause an ordinary target switch under Sticky Aggro. Continue accumulating threat normally. Further healing does not refresh the active timer. At expiration, reevaluate accumulated threat under normal targeting rules without restarting the grace window for the same pending switch. Taunt and explicit targeting effects can bypass grace. Grace only delays healing-caused switches; other targeting legality and threat rules remain in force.
+
+**Validation.** With a tank at 100 threat and a healer outside melee range at 120, a 10-point effective heal adds 15 threat and crosses the 30% switch threshold. Start the 1.5-second timer. A further heal after 0.5 seconds adds threat without extending the timer. Compare the outcome at 1.5 seconds with a trial in which the tank recovers threat in time, and a zero-duration trial. Test independent enemy tables and a Taunt during the timer.
 
 The UI and combat log should identify the grace window and healing-caused target switches that it delays. See [Combat Feedback](Combat-Feedback.md) and [Enemy Overview](Enemy-Overview.md).
 
@@ -66,7 +68,7 @@ Players generate Threat per [Combat Overview](Combat-Overview.md). This section 
 
 ### Healing Grace Interaction
 
-The **1–2 second healer threat grace period** delays enemy target switches caused by healing while healing threat accumulates normally. Show a visible UI indicator. Exact trigger/refresh behavior and interaction with Sticky Aggro remain open in [Combat Overview](Combat-Overview.md). Grace does not erase threat or cause ordinary threat to decay.
+Follow [Healer Threat Grace](#healer-threat-grace) for the confirmed trigger, non-refreshing timer and expiry. Grace does not erase threat or cause ordinary threat to decay.
 
 ### Leashing
 
