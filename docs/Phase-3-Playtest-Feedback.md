@@ -8,6 +8,7 @@
 
 | Finding | Current evidence and desired check |
 | --- | --- |
+| The character sheet has no distinct Skills & Abilities tab. Ability information is too sparse to understand Reinforced Bulwark, Taunt, Strong Strike or other abilities without outside documentation. | The current sheet is a flat list of purchase options and skills with earned practice, not the confirmed [combined Skills & Abilities tab](Interface-Design.md#skills--abilities). Treat this as a missing confirmed feature, not a new scope request. Restore the grouped skill browser and detail view, make all authored skills and abilities inspectable (including starting/universal and already learned abilities), and expose their actual effects and requirements. |
 | The tank purchased Reinforced Bulwark, but it was not in Tactical Directives or Issue order. | The approved [ability](Ability-List.md#4-shield-support) is passive and both action pickers deliberately exclude its behavior. Confirm that buying it increases the displayed and actual Block Mitigation, and make its passive status and effect unmistakable on the sheet. Do not turn it into an activated ability without a design decision. |
 | Taunt did not appear in Issue order, and no Taunt was evident in the combat log. The player could not tell whether it had been used. | Verify which ability was purchased, remaining AP and the selected character. Inspect learned abilities, enabled rules, stamina, cooldown, range, target conditions, action-picker filtering and actual execution. A learned active ability should remain available to select even after use, with the appropriate eligibility feedback. Check both manual and autonomous use after Shield 2, including across the next encounter. |
 | The log displayed “power skipped” for the tank and at another point for the DPS. | The opening preset uses the internal rule ID `power` for Strong Strike; Taunt's rule ID is `recover`. Follow the actual action and skip reason in the event stream. The player-facing log should name the ability and explain the reason, not require knowledge of implementation IDs. Verify that useful Taunt eligibility failures and actual uses are visible. |
@@ -30,8 +31,9 @@ The authoritative changes are recorded in the following design pages; implementa
 
 ## Suggested follow-up checks (not yet performed)
 
-1. Reproduce the reported character's purchase and menu behavior, including whether Taunt itself was learned. Verify passive bonuses and active ability availability without conflating the two.
-2. Run the same tank/DPS pairing with and without Taunt. Compare generated threat, threat adjustments, actual target history and resource/eligibility messages. Verify manual Taunt as well as the default Directive.
-3. Check descending meter order and direct combat-log access with touch, mouse and controller-compatible navigation.
-4. Compare measured travel-only times and verify that the party enters and leaves combat in the same view with uninterrupted selection and camera follow.
-5. Present the scope-gap review before deciding how to sequence corrections, richer prototype work and the existing Phase 4 Hub milestone.
+1. Check that a new level-one character can browse the full currently authored skill/ability list, understand both active and passive effects, and see what changes after purchase; no external documentation or raw IDs should be needed. Check touch, mouse and controller access.
+2. Reproduce the reported character's purchase and menu behavior, including whether Taunt itself was learned. Verify passive bonuses and active ability availability without conflating the two.
+3. Run the same tank/DPS pairing with and without Taunt. Compare generated threat, threat adjustments, actual target history and resource/eligibility messages. Verify manual Taunt as well as the default Directive.
+4. Check descending meter order and direct combat-log access with touch, mouse and controller-compatible navigation.
+5. Compare measured travel-only times and verify that the party enters and leaves combat in the same view with uninterrupted selection and camera follow.
+6. Present the scope-gap review before deciding how to sequence corrections, richer prototype work and the existing Phase 4 Hub milestone.
