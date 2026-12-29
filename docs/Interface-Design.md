@@ -8,6 +8,8 @@ The prototype exposes the systems that are actually playable at its current mile
 
 **Party-based CRPG working direction.** Plan the interface around a shared overhead or angled view of the party and nearby combat. Keep the battlefield readable while checking party status, selecting targets and issuing paused orders. Use the same character and party management screens in the Hub and during expeditions. Preserve autonomous play in the [management prototype](Prototypes.md#playable-format). The final camera, 2D or 3D presentation and direct controls remain open.
 
+**Confirmed window model.** Use console-style navigation with one primary window open at a time. Opening another primary window closes the previous one, including service interfaces. Keep contextual tooltips, item details and confirmations within the current window. Navigation and contextual inspection must work on controller. The effect of opening each window on tactical pause remains open.
+
 ## Principal screens
 
 **Confirmed direction.** The first playable management loop uses these principal interfaces:
@@ -102,11 +104,21 @@ Let players independently toggle target lines, movement paths, current ability i
 
 **Confirmed.** In the Hub, compatible equipment currently worn by another party member is available for direct transfer. Identify the current wearer and allow a transfer without a separate manual unequip operation. Respect [equipment access and compatibility](Equipment-&-Build-Synergy.md#equipment-access), [gear slots](Gear-Slots-&-Silhouette.md), and [Hub restrictions](Hub-&-Persistence.md). The presentation of the source character's resulting loadout and the exact transfer interaction remain open.
 
+**Confirmed equipment inspection.** Use the same contextual tooltip or dropdown for equipment inspection and comparison in inventory, loot and other equipment lists. Reveal it on selection, controller inspection or mouse hover. Compare with one character at a time, with controls to cycle characters in place. Preserve the same gear compatibility and predicted stat delta rules across contexts.
+
 ## Shared Inventory
 
 **Agreed direction, subject to usability testing.** Use a sortable list with item icons, names, tier, and wearer when equipped. Show the party's owned items including equipped gear by default, with a filter to hide equipped gear. Provide category and slot filters, tier and equipped-status filters, and sorting by name, tier, value and acquisition order. Select an item to inspect its properties or compare equipment through the Character Sheet workflows above.
 
 Support an item lock or favorite protection against accidental destructive actions; exact interaction remains open. Support multi-selection for batch selling and, when its player-facing functionality is in scope, [Salvaging](Salvaging.md). The shared view does not expand where gear changes or destructive operations are legal. Preserve the [loot collection rules](Loot-Overview.md#collecting-loot) and distinguish owned inventory from unextracted expedition rewards.
+
+## Expedition results
+
+**Confirmed direction.** Present Summary, Loot and Party Performance tabs. Place Next immediately to the left of Return to Hub. Next advances to the following tab. Return to Hub is accessible on every tab. The Loot tab uses the shared equipment inspection and comparison behavior. The Party Performance tab opens the shared performance view already focused on the expedition being reviewed. See [Combat Feedback](Combat-Feedback.md#expedition-results) for the underlying data.
+
+## Party Performance
+
+**Confirmed.** Provide a live Party Performance window accessible through the regular UI throughout the Hub and expeditions. Reuse the same window within Expedition Results with its scope set to that run. Support party-wide aggregate views, individual views and comparisons of two or three selected characters. Support totals, averages, per-second rates, lifetime and individual expedition views. Data and aggregation rules belong to [Combat Feedback](Combat-Feedback.md#party-performance-records). Do not require separate windows for individual comparisons.
 
 ## Tactical Directives editor
 

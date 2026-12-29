@@ -14,6 +14,12 @@ The combat log exists to support tactical readability, AI debugging, build verif
 
 **Proposed breakdown.** Start with damage dealt and taken, effective healing and threat changes. Display the [test XP rates](Tuning-&-Validation.md#expedition-xp-rates) alongside rewards to make accelerated runs recognizable.
 
+## Party Performance records
+
+**Confirmed direction.** Use shared combat and progression records for the live [Party Performance window](Interface-Design.md#party-performance) and [expedition results](#expedition-results). Support party totals, individual breakdowns and comparison of selected characters. Include damage dealt and received, effective healing and overhealing, defensive outcomes, threat generation and aggro duration, individual skill gains, attribute growth and Ability Points awarded. Distinguish shared character XP from individual skill practice.
+
+Provide views for totals, averages, per-second rates, current and completed expeditions, and lifetime statistics. Update the current expedition view during play. Preserve data needed for lifetime and run-to-run comparisons. **Open.** Define event aggregation, rate denominators, who is included in each lifetime scope, detailed history retention, and implementation staging beyond the first playable summary. The ten-run history limit remains a candidate.
+
 ## Entry Fields
 
 Each combat log entry should include enough data to support filtering, sorting, tooltips, and explanation.
